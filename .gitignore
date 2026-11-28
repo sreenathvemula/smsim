@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.prof
+*.out.prof
+p.out
+
+# compiled Fortran and local builds
+*.exe
+*.o
+*.mod
+reference/harness/build/
+python/benchmarks/build/
+
+# internal porting notes (not part of the release)
+PORTING_GUIDE.md
+EXSIM_GUIDE.md
+MATLAB_GUIDE.md
+
+# added in later commits, once finished and checked
+reference/
+matlab/
+python/smsim/fast/
+python/exsim/fast/
+python/tests/test_fast_*.py
+python/tests/_fast_common.py
+python/tests/exsim/test_fast_*.py
+python/tests/test_fast_audit*.py
+python/benchmarks/
+python/examples/run_fast.py
+python/examples/*_fast.py
+compare_rv_psa.png
+.coverage

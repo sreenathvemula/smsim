@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below and cite the papers and programs of David M. Boore."
+title: "smsim: Python and MATLAB ports of Boore's SMSIM and EXSIM_DMB"
+type: software
+authors:
+  - given-names: "Sreenath"
+    family-names: "Vemula"
+    orcid: "https://orcid.org/0000-0003-0819-6266"
+license: MIT
+version: 1.0.0
+date-released: "DATE_RELEASED_PLACEHOLDER"
+repository-code: "https://github.com/sreenathvemula/smsim"
+references:
+  - type: article
+    authors:
+      - family-names: Boore
+        given-names: "D. M."
+    title: "Simulation of ground motion using the stochastic method"
+    journal: "Pure and Applied Geophysics"
+    year: 2003
+    volume: 160
+    start: 635
+    end: 676
+  - type: article
+    authors:
+      - family-names: Boore
+        given-names: "D. M."
+    title: "Comparing stochastic point-source and finite-source ground-motion simulations: SMSIM and EXSIM"
+    journal: "Bulletin of the Seismological Society of America"
+    year: 2009
+    volume: 99
+    issue: 6
+    start: 3202
+    end: 3216
+    doi: "10.1785/0120090056"
+  - type: article
+    authors:
+      - family-names: Motazedian
+        given-names: "D."
+      - family-names: Atkinson
+        given-names: "G. M."
+    title: "Stochastic finite-fault modeling based on a dynamic corner frequency"
+    journal: "Bulletin of the Seismological Society of America"
+    year: 2005
+    volume: 95
+    start: 995
+    end: 1010
+  - type: report
+    authors:
+      - family-names: Boore
+        given-names: "D. M."
+    title: "SMSIM -- Fortran programs for simulating ground motions from earthquakes: Version 2.3 -- A revision of OFR 96-80-A"
+    institution:
+      name: "U.S. Geological Survey"
+    notes: "A modified version of OFR 00-509, describing the program as of 15 August 2005 (version 2.30)."

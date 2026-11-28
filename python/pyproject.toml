@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smsim"
+version = "0.0.1"
+description = "Python ports of D. M. Boore's SMSIM stochastic point-source and EXSIM_DMB stochastic finite-fault ground-motion simulation programs"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+# Packages smsim (with its subpackage smsim.fast) and exsim. The example scripts in examples/ are not installed.
+[tool.setuptools.packages.find]
+include = ["smsim", "smsim.*", "exsim", "exsim.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
