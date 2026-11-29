@@ -1,5 +1,7 @@
 # smsim: Python and MATLAB ports of SMSIM and EXSIM_DMB
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640975.svg)](https://doi.org/10.5281/zenodo.24640975)
+
 This repository holds Python and MATLAB ports of two Fortran programs by David M. Boore. SMSIM (version 2026-03-26) simulates ground motion from a stochastic point source. It gives Fourier amplitude spectra, peak ground motion and response spectra by random-vibration theory, and acceleration time series with their peak values and response spectra. EXSIM_DMB (version 2024-09-25) is Boore's version of EXSIM, a stochastic finite-fault method that sums the records of many subfaults. The ports read the same input files as the Fortran programs and reproduce their output files. Every output file was compared with the file of a gfortran build of the original source.
 
 SMSIM, M 6.0 at 20 km (ENA parameters, fixed seed): the Python acceleration series against the Fortran series. The largest difference is 5.4e-5 of the PGA, the rounding of the 5 printed digits in the .smc file.
@@ -220,7 +222,7 @@ Transparency: the translation of the Fortran into Python and MATLAB, the unit an
 
 ## Citing
 
-Cite this repository through its Zenodo DOI, which is added here after the first release. The file `CITATION.cff` holds the metadata, and GitHub shows it under "Cite this repository". Cite Boore's papers and programs listed above as well.
+Cite this repository through its Zenodo DOI, [10.5281/zenodo.24640975](https://doi.org/10.5281/zenodo.24640975). This DOI covers all versions. Version 1.0.0 has its own DOI, [10.5281/zenodo.24640976](https://doi.org/10.5281/zenodo.24640976). The file `CITATION.cff` holds the metadata, and GitHub shows it under "Cite this repository". Cite Boore's papers and programs listed above as well.
 
 ## License
 

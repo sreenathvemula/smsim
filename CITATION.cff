@@ -9,6 +9,7 @@ authors:
 license: MIT
 version: 1.0.0
 date-released: "2026-11-29"
+doi: "10.5281/zenodo.24640975"
 repository-code: "https://github.com/sreenathvemula/smsim"
 references:
   - type: article
