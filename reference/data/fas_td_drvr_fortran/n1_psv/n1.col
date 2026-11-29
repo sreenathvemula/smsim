@@ -1,0 +1,5 @@
+ Program file: FAS_TD_DRVR
+ Parameter file: ena_n1.params
+    M      r   f_ff   rmod      per     freq sd:n1______ psv:n1______ psa:n1______ psa(g):n1______ sem/psv:n1______
+ 5.00  25.00   2.10  25.09   0.200    5.000   4.526E-02    1.422E+00    4.467E+01       4.553E-02        0.000E+00
+ 5.00  25.00   2.10  25.09   1.000    1.000   1.831E-01    1.151E+00    7.230E+00       7.370E-03        0.000E+00

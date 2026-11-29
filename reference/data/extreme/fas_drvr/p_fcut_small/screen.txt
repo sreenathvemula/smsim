@@ -1,0 +1,24 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" = fas_drvr.params; ctl-brk to quit): 
+ Enter name of summary file ("Enter" = fas_drvr.x_fcut_small.sum):
+ Enter individual frequencies? (y/n): 
+ Enter nfreqs: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+ Compute response spectrum? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods (max of   4): 
+    Enter oscillator period: 
+ Rrup: 
+ amag: 
+ Enter name of column file for FAS results ("Enter" = x_fcut_small.m5.00rps0020.1_fs.col):
+  Patience! Computing displacement spectrum
+
++ Patience! Computing response spectra number   1 out of   1 periods.
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 

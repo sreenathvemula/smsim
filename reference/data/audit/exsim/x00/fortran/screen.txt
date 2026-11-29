@@ -1,0 +1,16 @@
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+  amag, stress =    6.84999990       151.800003    
+ Working on Site #           1  -91.4199982       79.1999969    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           9  -4.00311661       39.9099998       0.00000000       4.00311661       120.889328    
+  Working on hypocenter #            1
+  located at i0, j0 =            2           1
+  Working on hypocenter #            2
+  located at i0, j0 =            2           1
+ Working on Site #           2   71.0500031       86.1699982    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           2   111.499809       39.9099998       0.00000000       71.5898132       6.41594315    
+  Working on hypocenter #            1
+  located at i0, j0 =            2           1
+  Working on hypocenter #            2
+  located at i0, j0 =            1           1

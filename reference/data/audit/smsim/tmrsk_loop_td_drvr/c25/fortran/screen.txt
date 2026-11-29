@@ -1,0 +1,35 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: case.ctl
+ Desired summary file: case.sum
+ params file: case.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =   0.100000001       6.59999990       18.2000008       18.2124977       27.1449776       32.6886063       0.00000000       1.16600003E-02
+
++ Compute accelerogram #    1 of    5 and rs at    3 periods.
++ Compute accelerogram #    2 of    5 and rs at    3 periods.
++ Compute accelerogram #    3 of    5 and rs at    3 periods.
++ Compute accelerogram #    4 of    5 and rs at    3 periods.
++ Compute accelerogram #    5 of    5 and rs at    3 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =   0.100000001       6.90000010       18.2000008       18.2014656       34.1571465       38.7040558       0.00000000       1.16600003E-02
+
++ Compute accelerogram #    1 of    5 and rs at    3 periods.
++ Compute accelerogram #    2 of    5 and rs at    3 periods.
++ Compute accelerogram #    3 of    5 and rs at    3 periods.
++ Compute accelerogram #    4 of    5 and rs at    3 periods.
++ Compute accelerogram #    5 of    5 and rs at    3 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =   0.100000001       6.59999990       18.2000008       18.2124977       27.1449776       32.6886063       0.00000000       3.10600009E-02
+
++ Compute accelerogram #    1 of    5 and rs at    3 periods.
++ Compute accelerogram #    2 of    5 and rs at    3 periods.
++ Compute accelerogram #    3 of    5 and rs at    3 periods.
++ Compute accelerogram #    4 of    5 and rs at    3 periods.
++ Compute accelerogram #    5 of    5 and rs at    3 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =   0.100000001       6.90000010       18.2000008       18.2014656       34.1571465       38.7040558       0.00000000       3.10600009E-02
+
++ Compute accelerogram #    1 of    5 and rs at    3 periods.
++ Compute accelerogram #    2 of    5 and rs at    3 periods.
++ Compute accelerogram #    3 of    5 and rs at    3 periods.
++ Compute accelerogram #    4 of    5 and rs at    3 periods.
++ Compute accelerogram #    5 of    5 and rs at    3 periods.

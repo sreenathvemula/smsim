@@ -1,0 +1,12 @@
+ log pga(cm/s/s)
+ Date: 2026/11/29
+ Time Start: 02:36:52.950
+ file with input parameters: case.params         
+ maglow, maghigh, dmag, nmag:
+    3.90  5.70  0.90   3
+ rlow, rhigh, dlogr, ndist:
+      4.0   57.8    0.6   3
+     Rxh logRxh    h       R  logR   f_ff    rmod       3.90 logPSA       4.80 logPSA       5.70 logPSA
+    4.00   0.60  7.6    8.59  0.93    5.19   10.03  4.256E+00  0.629  1.408E+01  1.149  3.555E+01  1.551
+   15.21   1.18  7.6   17.00  1.23    5.19   17.77  1.683E+00  0.226  5.746E+00  0.759  1.533E+01  1.186
+   57.80   1.76  7.6   58.30  1.77    5.19   58.53  4.297E-01 -0.367  1.524E+00  0.183  4.367E+00  0.640

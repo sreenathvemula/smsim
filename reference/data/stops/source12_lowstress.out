@@ -1,0 +1,4 @@
+  WARNING: for source 12, stress =    9.99999978E-03
+  is less than the minimum stress of    7.67640018    
+  for fa and eps =   0.555904388      0.216271758    
+  QUITTING because fb is undefined!!!

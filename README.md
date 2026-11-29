@@ -1,17 +1,27 @@
 # smsim: Python and MATLAB ports of SMSIM and EXSIM_DMB
 
-This repository holds Python ports of two Fortran programs by David M. Boore. SMSIM (version 2026-03-26) simulates ground motion from a stochastic point source. It gives Fourier amplitude spectra, peak ground motion and response spectra by random-vibration theory, and acceleration time series with their peak values and response spectra. EXSIM_DMB (version 2024-09-25) is Boore's version of EXSIM, a stochastic finite-fault method that sums the records of many subfaults. The ports read the same input files as the Fortran programs and reproduce their output files. Every output file was compared with the file of a gfortran build of the original source.
+This repository holds Python and MATLAB ports of two Fortran programs by David M. Boore. SMSIM (version 2026-03-26) simulates ground motion from a stochastic point source. It gives Fourier amplitude spectra, peak ground motion and response spectra by random-vibration theory, and acceleration time series with their peak values and response spectra. EXSIM_DMB (version 2024-09-25) is Boore's version of EXSIM, a stochastic finite-fault method that sums the records of many subfaults. The ports read the same input files as the Fortran programs and reproduce their output files. Every output file was compared with the file of a gfortran build of the original source.
+
+SMSIM, M 6.0 at 20 km (ENA parameters, fixed seed): the Python acceleration series against the Fortran series. The largest difference is 5.4e-5 of the PGA, the rounding of the 5 printed digits in the .smc file.
+
+![SMSIM: Python against Fortran](figures/compare_td_m6.png)
+
+EXSIM_DMB, Boore's sample run (M 7.0, site 1): the acceleration series and the average PSA of the Python port equal the Fortran output to every printed digit.
+
+![EXSIM_DMB: Python against Fortran](figures/compare_exsim_run_check.png)
 
 ## Install
 
-The code needs Python 3.9 or later (`requires-python` in `python/pyproject.toml`), numpy and scipy.
+The code needs Python 3.9 or later (`requires-python` in `python/pyproject.toml`), numpy, scipy and numba.
 
 ```
-git clone <repository-url>
-cd <repository>
-pip install numpy scipy
+git clone https://github.com/sreenathvemula/smsim
+cd smsim
+pip install numpy scipy numba
 pip install ./python
 ```
+
+With a conda environment, activate it before running the code. A conda numpy built on MKL loads its linear-algebra library from the environment's `Library/bin` folder, which is on PATH only in an activated environment. Without it, `numpy.linalg` stops the process.
 
 The command installs the packages `smsim` (with its subpackage `smsim.fast`) and `exsim`. It does not install the example scripts in `python/examples/`. These add their parent folder to `sys.path` themselves, so they run from a clone without installation.
 
@@ -120,7 +130,22 @@ Measured on one Windows machine, with the same inputs for both programs:
 | `a_ts_drvr`, 100 simulations | 1.3 s | 29.8 s |
 | `gm_rv_drvr`, logsp case | 0.23 s | 2.2 s |
 
-Speed of the fast code: FAST_SPEED_TABLE
+Speed of the fast code, measured on the same machine against gfortran -O2 builds of the original sources (times in milliseconds; Fortran is the whole process, including a process start of 19.5 ms; Python is in process, without the 4 to 6 s that a new Python process needs for its imports and the numba cache). The fast code is faster than the Fortran program in 32 of the 36 cases measured and slower in `tbl_rv_drvr` (1.5 to 8 times) and in one case of the Sea22 program (1.45 times). `python/smsim/fast/README_fast.md` has the table of all 36 cases and the accuracy of every program.
+
+| Program, case | gfortran -O2 | exact Python | fast Python | fast / Fortran | fast / (Fortran - start) | fast, whole process |
+|---|---|---|---|---|---|---|
+| `a_ts_drvr` ENA 131072 samples, 1 simulation | 137 | 395 | 37.5 | 0.27 | 0.32 | 6213 |
+| `a_ts_drvr` ENA 131072 samples, 100 simulations | 1434 | 18409 | 433 | 0.30 | 0.31 | - |
+| `a_ts_drvr` ENA 131072 samples, 1000 simulations | 13137 | 193695 | 3477 | 0.26 | 0.27 | - |
+| `gm_rv_drvr` ENA 100 periods, M 6 R 20 | 59.3 | 7677 | 36.2 | 0.61 | 0.91 | 4707 |
+| `gm_rv_drvr` ENA 6 periods, 2 M and R | 37.6 | 1184 | 20.4 | 0.54 | 1.13 | - |
+| `tmrsk_loop_rv_drvr` 27 T x 3 M x 3 R = 243 points | 104 | 20060 | 93.0 | 0.90 | 1.10 | - |
+| `gm_td_drvr` ENA 100 simulations, 91 periods | 343 | - | 81.2 | 0.24 | 0.25 | - |
+| `fas_td_drvr` ENA 100 simulations, 91 periods | 350 | - | 105 | 0.30 | 0.32 | - |
+| `tmrsk_loop_td_drvr` ENA 100 simulations, 9 T x 3 M x 3 R x 2 k0 x 2 stress | 3907 | - | 1779 | 0.46 | 0.46 | - |
+| `tbl_rv_drvr` 3 M x 20 R x (pga, pgv, 4 periods) | 118 | - | 944 | 8.03 | 9.63 | - |
+
+Reproduce with `python/benchmarks/bench_fast.py`.
 
 ## Precision and platforms
 

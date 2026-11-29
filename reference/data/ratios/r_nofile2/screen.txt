@@ -1,0 +1,17 @@
+At line 460 of file smsim_util_subs.for (unit = 95, file = 'missing_file2.col')
+Fortran runtime error: End of file
+
+Error termination. Backtrace:
+#0  0x751114bf in finalize_transfer
+	at ../../../libgfortran/io/transfer.c:4491
+#1  0x900717aa in ???
+#2  0x900735a9 in ???
+#3  0x90074754 in ???
+#4  0x900712fd in __tmainCRTStartup
+	at crt/crtexe.c:267
+#5  0x90071415 in mainCRTStartup
+	at crt/crtexe.c:188
+#6  0x1f4cdda6 in ???
+#7  0x20c99c5b in ???
+#8  0xffffffff in ???
+Enter name of control file (cr=ratios_of_loop_program_output.ctl; ctl-brk to quit): 

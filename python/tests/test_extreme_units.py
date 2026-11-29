@@ -17,6 +17,7 @@ cl68_numrcl_int with xi = 0 has an integrand that is exactly 0 for every z, so t
 import json
 import math
 import re
+import os
 from dataclasses import replace
 from functools import lru_cache
 from pathlib import Path
@@ -116,7 +117,13 @@ def check_exit(cid, skip_reasons):
 
 # ------------------------------------------------------------------------------------------------ spect_amp
 def _params(label, tdflag):
-    return read_params(PARAMS / f"x_{label}.params", tdflag=tdflag)
+    # the params files name the pars files without a folder: read them with the working folder that holds the copies
+    cwd = os.getcwd()
+    os.chdir(HARNESS.parents[1] / "data" / "smsim_inputs" / "run_ena")
+    try:
+        return read_params(PARAMS / f"x_{label}.params", tdflag=tdflag)
+    finally:
+        os.chdir(cwd)
 
 
 @pytest.mark.parametrize("cid,args", cases("spect"), ids=ids("spect"))

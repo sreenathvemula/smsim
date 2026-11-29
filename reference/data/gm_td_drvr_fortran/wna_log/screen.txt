@@ -1,0 +1,24 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = wna.gmtd.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping, perlow, perhigh, nper: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = wna.m7.00r043.2_rs.td.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file for to contain pga, pgv, pgd ("Enter" = wna.m7.00r040.0_pavd.td.col):
+  tl, th, tdiv, t_pgd(1,2)=   1.00000000       10.0000000       1.77827942       5.62341309       10.0000000    
+ Save acc & vel time series? (y/n): 
+
++ Compute accelerogram #    1 of    3 and rs at    3 periods.
++ Compute accelerogram #    2 of    3 and rs at    3 periods.
++ Compute accelerogram #    3 of    3 and rs at    3 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 

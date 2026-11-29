@@ -1,0 +1,46 @@
+         modeling parameters     
+Fault Strike              =     0.00
+Fault dip                 =    90.00
+Fault depth to upper edge =     0.00
+Fault Length              =    29.40
+Fault Width               =     9.00
+FaultLat                  =     0.00
+FaultLon                  =     0.00
+For site   1 siteLocation coordinates 1&2 =      1.00    45.00
+For site   2 siteLocation coordinates 1&2 =      1.33    45.00
+For site   3 siteLocation coordinates 1&2 =      1.78    45.00
+For site   4 siteLocation coordinates 1&2 =      2.37    45.00
+For site   5 siteLocation coordinates 1&2 =      3.16    45.00
+For site   6 siteLocation coordinates 1&2 =      4.22    45.00
+For site   7 siteLocation coordinates 1&2 =      5.62    45.00
+For site   8 siteLocation coordinates 1&2 =      7.50    45.00
+For site   9 siteLocation coordinates 1&2 =     10.00    45.00
+For site  10 siteLocation coordinates 1&2 =     13.34    45.00
+For site  11 siteLocation coordinates 1&2 =     17.78    45.00
+For site  12 siteLocation coordinates 1&2 =     23.71    45.00
+For site  13 siteLocation coordinates 1&2 =     31.62    45.00
+For site  14 siteLocation coordinates 1&2 =     42.17    45.00
+For site  15 siteLocation coordinates 1&2 =     56.23    45.00
+For site  16 siteLocation coordinates 1&2 =     74.99    45.00
+For site  17 siteLocation coordinates 1&2 =    100.00    45.00
+For site  18 siteLocation coordinates 1&2 =    133.35    45.00
+For site  19 siteLocation coordinates 1&2 =    177.83    45.00
+For site  20 siteLocation coordinates 1&2 =    237.14    45.00
+No.of subs along strike   =       19
+No.of subs along dip      =        6
+subfault length           =     1.55
+subfault width            =     1.50
+-----------------------------------------------
+Mag.                      =     7.00
+-----------------------------------------------
+stress parameter (bars)   =   140.00
+-----------------------------------------------
+ qr1, s1, ft1, ft2, fr2, qr2, s2, c_q = 
+   1000.00000       0.00000000       1.42420006       1.42420006       1.00000000       893.000000      0.319999993       3.70000005    
+ fq = 
+   10.0000000    
+-----------------------------------------------
+ i, nsprd_segs, r_ref, rlow, a_s, b_s, m_s
+           1           3   1.00000000       1.00000000      -1.29999995       0.00000000       6.50000000    
+           2           3   1.00000000       70.0000000      0.200000003       0.00000000       6.50000000    
+           3           3   1.00000000       140.000000     -0.500000000       0.00000000       6.50000000    

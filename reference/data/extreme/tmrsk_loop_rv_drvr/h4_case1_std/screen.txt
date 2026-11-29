@@ -1,0 +1,16 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =            1   171.899994    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.20    0.0    0.3    8.0  3.00   171.90 0.006
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.20   10.0    0.3   12.8  3.00   171.90 0.006
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.20    0.0    2.1    6.3  5.00   171.90 0.006
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.20   10.0    2.1   11.8  5.00   171.90 0.006
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.20    0.0   52.5   52.5  9.50   171.90 0.006
+  In drms_dex_f, m is out of range: m, j,  m4bt12osc = 
+   9.50000000              13   2.00000000       2.50000000       3.00000000       3.50000000       4.00000000       4.50000000       5.00000000       5.50000000       6.00000000       6.50000000       7.00000000       7.50000000       8.00000000    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.20   10.0   52.5   53.4  9.50   171.90 0.006
+  In drms_dex_f, m is out of range: m, j,  m4bt12osc = 
+   9.50000000              13   2.00000000       2.50000000       3.00000000       3.50000000       4.00000000       4.50000000       5.00000000       5.50000000       6.00000000       6.50000000       7.00000000       7.50000000       8.00000000    

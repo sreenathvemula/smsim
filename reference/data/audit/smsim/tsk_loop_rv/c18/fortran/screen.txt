@@ -1,0 +1,15 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = TSKfromLoop.MRfromFile.rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =           13   0.00000000    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.29    1.5    0.5    7.3  4.90     0.00 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    2.09    1.5    0.5    7.3  4.90    79.81 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.44    1.5    0.5    7.3  4.90    79.81 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.29   82.3    0.4   82.6  4.00    79.81 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    2.09   82.3    0.4   82.6  4.00    61.28 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.44   82.3    0.4   82.6  4.00    61.28 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.29  298.6    1.7  298.6  7.70    61.28 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    2.09  298.6    1.7  298.6  7.70    44.37 0.033
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.44  298.6    1.7  298.6  7.70    44.37 0.033

@@ -1,0 +1,14 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_longper.ctl
+ Desired summary file: td_longper.sum
+ params file: ena_td5.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.00000000       20.0000000       20.1271458       5.61299896       20.8951607       171.899994       6.00000005E-03
+
++ Compute accelerogram #    1 of    5 and rs at    3 periods.
++ Compute accelerogram #    2 of    5 and rs at    3 periods.
++ Compute accelerogram #    3 of    5 and rs at    3 periods.
++ Compute accelerogram #    4 of    5 and rs at    3 periods.
++ Compute accelerogram #    5 of    5 and rs at    3 periods.

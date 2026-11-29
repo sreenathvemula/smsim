@@ -1,0 +1,12 @@
+ log Sd(cm), T, damp =   3.0000  0.10
+ Date: 2026/11/29
+ Time Start: 02:50:01.955
+ file with input parameters: wna.params          
+ maglow, maghigh, dmag, nmag:
+    6.00  6.50  0.50   2
+ rlow, rhigh, dlogr, ndist:
+      1.0  100.0    1.0   3
+     Rxh logRxh    h       R  logR   f_ff    rmod       6.00 logPSA       6.50 logPSA
+    1.00   0.00  5.0    5.10  0.71   11.15   12.26  6.020E+00  0.780  1.765E+01  1.247
+   10.00   1.00  5.0   11.18  1.05   11.15   15.79  4.578E+00  0.661  1.335E+01  1.125
+  100.00   2.00  5.0  100.12  2.00   11.15  100.74  7.687E-01 -0.114  2.285E+00  0.359

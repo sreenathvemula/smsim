@@ -1,0 +1,11 @@
+ log psv(cm/s), T, damp =   1.0000  0.05
+ Date: 2026/11/29
+ Time Start: 02:50:06.346
+ file with input parameters: ena_src3.params     
+ maglow, maghigh, dmag, nmag:
+    5.50  6.50  1.00   2
+ rlow, rhigh, dlogr, ndist:
+     10.0  100.0    1.0   2
+     Rxh logRxh    h       R  logR   f_ff    rmod       5.50 logPSA       6.50 logPSA
+   10.00   1.00  2.0   10.20  1.01    8.70   13.40  3.903E+00  0.591  1.628E+01  1.212
+  100.00   2.00  2.0  100.02  2.00    8.70  100.40  3.707E-01 -0.431  1.686E+00  0.227

@@ -1,0 +1,51 @@
+!! Control file for program tmrsk_loop_rv_drvr
+!! Revision date of the control file:
+   03/03/23
+!! Name of Summary File:
+x.sum
+!! Comment:
+<comment>
+!! Name of file with SMSIM input parameters:
+x_base.params
+!! Name of Output Column File:
+x.col
+!! Write a subset of usual output information:
+Y
+!! Character tag:
+tmrs
+!! Fractional damping:
+0.05
+!! Order of loops:
+KTMRS
+!! log-spaced periods (0) or individual periods (1):
+1
+!! compute pgv and pga also if log-spaced? (Y/N):
+Y
+!! periods:
+1 0.2
+!! magnitudes: individual (1) or linearly spaced (0):
+1
+!! magnitudes:
+2 -1.0 9.5
+!! k0 from params (-1), log (0), individual (1):
+-1
+!! k0 line:
+1
+!! log-spaced distances (0) or individual (1):
+1
+!! distances:
+2 0.0 100000.0
+!! case h4rjb2rrup:
+0
+!! mech:
+1
+!! case 1 parameters:
+3.75  8.0
+ 0.0 -1.706666667 0.303407407
+ 7.50  0.0
+!! stress from params (-1), log (0), individual (1):
+1
+!! stress line:
+2 0.001 100000.0
+
+Stop

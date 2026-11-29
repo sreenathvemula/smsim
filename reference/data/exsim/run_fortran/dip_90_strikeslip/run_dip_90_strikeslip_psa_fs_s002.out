@@ -1,0 +1,27 @@
+**********************************************
+*******  Average PSA and Fourier spectrum over      2 simulations and     2 hypocenters *******
+*******     Site #   2
+damping:   5%
+   8 samples
+Mag.                               =     5.60
+Type of site location (1=lat,long; 2=R,Az; 3=N,E): 2
+Site coordinates:   2.000E+01  3.000E+02
+depth                              =     0.50
+distance from fault origin to site =    20.00
+azimuth from fault origin to site  =   300.00
+fault Dis.(km)                     =    17.78
+Input Parameters file =  run_dip_90_strikeslip_parameters.out                                                                                    
+ data format: (1x,f10.3, 1p, 1x,e11.4, 5x,e11.4, 2x,e11.4, 1x,e11.4)
+   freq(Hz)     per(s) FAS(cm/sec) avgPSA(cm/s**2) avgPSV(cm/s)   avgSD(cm)        minY        maxY
+     -1.000        NaN         NaN             NaN   2.2898E+00         NaN
+    999.900      0.000         NaN      7.6838E+01          NaN         NaN  5.7997E+01  7.4639E+01
+      0.200      5.000  4.5709E-01      5.9628E-01   4.7450E-01  3.7760E-01
+      0.386      2.590  9.1702E-01      2.7433E+00   1.1307E+00  4.6605E-01
+      0.746      1.341  3.0969E+00      1.2579E+01   2.6855E+00  5.7330E-01
+      1.439      0.695  4.3492E+00      3.1352E+01   3.4667E+00  3.8332E-01
+      2.779      0.360  3.7728E+00      5.3600E+01   3.0697E+00  1.7581E-01
+      5.365      0.186  4.8082E+00      9.5234E+01   2.8249E+00  8.3797E-02
+     10.359      0.097  5.7281E+00      1.6002E+02   2.4586E+00  3.7774E-02
+     20.000      0.050  2.9569E+00      1.7105E+02   1.3611E+00  1.0832E-02
+
+

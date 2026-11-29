@@ -1,0 +1,16 @@
+audit
+case.params
+
+n
+0.402 21.9 12
+y
+n
+0.072 0.05 4.4 2
+9.4
+5.0
+fas.col
+y
+1.7
+4.5
+fas1.col
+n

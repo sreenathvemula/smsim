@@ -1,0 +1,26 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters (press "Enter" to quit): 
+ ******* FILE DOES NOT EXIST ******* 
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = ena_src11.gmtd.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena_src11.m5.50r008.7_rs.td.col):
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    3)? 
+    Enter file name for time series ("Enter" = ena_src11.m5.50r008.7_avd.td.col):
+
++ Compute accelerogram #    1 of    3 and rs at    2 periods.
++ Compute accelerogram #    2 of    3 and rs at    2 periods.
++ Compute accelerogram #    3 of    3 and rs at    2 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 

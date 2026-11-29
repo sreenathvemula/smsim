@@ -1,0 +1,9 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = fmrsk_loop_fas_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =            2   122.000000    
+  freq, amag, r, f_ff, rmod, stress, k0 =   0.147732303       3.90000010       29.3988667      0.219375759       29.6182423       122.000000       1.23600001E-02
+  freq, amag, r, f_ff, rmod, stress, k0 =    20.8333378       3.90000010       29.3988667      0.219375759       29.6182423       122.000000       1.23600001E-02
+  freq, amag, r, f_ff, rmod, stress, k0 =   0.147732303       3.90000010       29.3988667      0.219375759       29.6182423       122.000000       4.70100008E-02
+  freq, amag, r, f_ff, rmod, stress, k0 =    20.8333378       3.90000010       29.3988667      0.219375759       29.6182423       122.000000       4.70100008E-02

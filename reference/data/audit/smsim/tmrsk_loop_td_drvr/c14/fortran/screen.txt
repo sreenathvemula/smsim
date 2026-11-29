@@ -1,0 +1,55 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: case.ctl
+ Desired summary file: case.sum
+ params file: case.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   4.80000019       55.7000008       56.0744705       2.20800519       56.1179237       111.199997       1.85800008E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   4.80000019       61.2000008       61.5410156       2.20800519       61.5806122       111.199997       1.85800008E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.59999990       55.7000008       55.7121010       13.1219997       57.2365685       111.199997       1.85800008E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.59999990       61.2000008       61.2110176       13.1219997       62.6017189       111.199997       1.85800008E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   4.80000019       55.7000008       56.0744705       2.20800519       56.1179237       111.199997       3.95999998E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   4.80000019       61.2000008       61.5410156       2.20800519       61.5806122       111.199997       3.95999998E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.59999990       55.7000008       55.7121010       13.1219997       57.2365685       111.199997       3.95999998E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.59999990       61.2000008       61.2110176       13.1219997       62.6017189       111.199997       3.95999998E-02
+
++ Compute accelerogram #    1 of    4 and rs at    1 periods.
++ Compute accelerogram #    2 of    4 and rs at    1 periods.
++ Compute accelerogram #    3 of    4 and rs at    1 periods.
++ Compute accelerogram #    4 of    4 and rs at    1 periods.

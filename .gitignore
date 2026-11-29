@@ -21,17 +21,7 @@ PORTING_GUIDE.md
 EXSIM_GUIDE.md
 MATLAB_GUIDE.md
 
-# added in later commits, once finished and checked
-reference/
-matlab/
-python/smsim/fast/
-python/exsim/fast/
-python/tests/test_fast_*.py
-python/tests/_fast_common.py
-python/tests/exsim/test_fast_*.py
-python/tests/test_fast_audit*.py
-python/benchmarks/
-python/examples/run_fast.py
-python/examples/*_fast.py
+# local files
 compare_rv_psa.png
 .coverage
+*.asv

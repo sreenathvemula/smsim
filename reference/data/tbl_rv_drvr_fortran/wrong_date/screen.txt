@@ -1,0 +1,2 @@
+ Enter name of control file (cr = tbl_rv_drvr.ctl; ctl-brk to quit): 
+ The control file has the wrong date; STOP!

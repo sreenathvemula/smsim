@@ -1,0 +1,22 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" to quit): 
+ Enter name of summary file ("Enter" = case.fas_td_drvr.sum):
+ Compute response spectrum? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra: ("Enter" = case.fas_td_drvr_rs.col):
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    4)? 
+    Enter file name for time series (cr=fas_td_drvr_avd_time_series.col): 
+
++ Patience! Computing accelerogram #     1 of     4 and rs at     3 periods.
+  ERROR IN FS_TD: fas_td_cabs <= 0 for ifas_td =         7837 ; QUITTING!!!
+ npw2, nnyq, nfreqdb, fas_td_cabs:   16384   8193   8192  0.000E+00

@@ -1,0 +1,3 @@
+ Parameter file: x_rv_cut1.params
+! No Rjb to Rrup conversion
+  damp      T:tmrs      F:tmrs      M     Rjb     h    Rrup     F_FF     Rps     k0 numsource   S:tmrs gmim_V76(useDK80eq2)(g) gmim_V76(useDK80eq2)(cgs)

@@ -1,0 +1,4 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+Enter name of control file (cr = a_ts_drvr.ctl; ctl_brk to quit):  ******* Parameter file nonexistent.params does not exist; QUITTING!!! ******* 

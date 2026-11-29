@@ -1,0 +1,5 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr_for_random_samples_of_Sea22_Q_params.ctl; ctl-brk to quit): 
+ ******* SAMPLES FILE missing_samples.csv DOES NOT EXIST, QUITTING !!! ******* 

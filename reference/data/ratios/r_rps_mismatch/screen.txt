@@ -1,0 +1,2 @@
+Enter name of control file (cr=ratios_of_loop_program_output.ctl; ctl-brk to quit):   ERROR:  rps_f2, rps_f1  not within epsilon; QUIT
+  n_tmrs, rps_f2, rps_f1 =            1   11.3800001       12.3699999    

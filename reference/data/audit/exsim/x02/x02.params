@@ -1,0 +1,86 @@
+!Parameter file for program exsim_dmb
+! Revision of program involving a change in the control file on this date:
+   08/16/24
+!
+!Title
+  Small EXSIM_DMB test run 
+!rho, beta, prtitn, radpat, fs:
+    2.79 3.88 0.707 0.55 2.0
+!gsprd: r_ref, nsegs, (rlow(i), a_s, b_s, m_s(i))
+    1.0
+    1
+      1.0 -0.7794 0 6.5
+!q: fr1, Qr1, s1, ft1, ft2, fr2, qr2, s2, c_q
+   1.0 505 0.4313 1.71 5.947 1.0 510 0.2545 3.87   
+!path duration (ndur_hinges, 
+! (rdur(i), dur(i), i = 1, ndur_hinges), durslope)
+    4
+    0.0 0.0
+    19.9 1.8
+    54.2 5.5
+    130.2 6.7
+  0.05689
+!site diminution parameters: fmax, kappa_0, dkappadmag, amagkref
+    0.0 0.02409 0 6.423
+!low-cut filter corner, nslope
+ 0.0 8
+!window params
+    1 0.08635 0.2341 0.0526 2.285 2.478
+!tpadl, tpadt, dt, seed, nsims
+ 5.9 2.6 0.02 89347.0 1
+!M, Stress
+  6.04 179.2
+!lat and lon of corner on upper edge of fault
+  35.0 -118.0
+!strike,dip, depth of corner on upper edge of fault: 
+  297.5 39.3 4.503
+!fault type
+  R
+!fault length and width, dl, dw, stress_ref
+  12.61  7.61  2.1 1.9 67.23
+!vrup/beta 
+  0.8038
+!hypo location information
+ -1.0 -1.0 -1
+!Enter type of risetime (1=original, 2=1/f0)
+ 2
+!DynamicFlag (0=no), PulsingPercent
+  1   100
+!iflagscalefactor
+  2
+!islipweight
+  1
+! Text file containing matrix of slip weights
+  slipw.txt
+!deterministic flag (0=no deterministic pulse),gama,nu,t0, impulse peak
+  1   1.161  61.2  5.21  14.8
+!Name of crustal amplification file:
+  crust.txt
+!Name of site amplification file:
+  siteamp.txt
+!iflagfas_avg
+  3
+!iflagpsa_avg_over_sims
+  2
+!iflagpsa_avg_over_hypos
+  1
+!Write acc, psa, husid files for each site?
+ N
+!Output file names stem:
+ run_x02
+! %damping of response spectra
+ 5
+!# of f and Min and Max F for response spectra
+  14 0.3086   22.61
+!no. of frequencies for summary output (10 max):
+ 3 
+!frequency (-1.0, 99.0 for pgv, pga):
+ -1.0 99.0 0.5
+!Site coord flag (1=lat,long; 2=R,Az; 3=N,E)
+  1
+!Special purpose: site locations relative to midpoint or far end of a fault with a strike of 0.0.
+ N
+!Coordinates of each site (siteLocation(1), siteLocation(2)):
+  34.419 -116.506
+  35.422 -118.641
+ stop

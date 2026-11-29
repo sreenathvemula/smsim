@@ -1,0 +1,27 @@
+**********************************************
+*******  Average PSA and Fourier spectrum over      2 simulations and     2 hypocenters *******
+*******     Site #   2
+damping:   5%
+   8 samples
+Mag.                               =     5.60
+Type of site location (1=lat,long; 2=R,Az; 3=N,E): 2
+Site coordinates:   4.000E+01  9.000E+01
+depth                              =     1.00
+distance from fault origin to site =    40.00
+azimuth from fault origin to site  =    90.00
+fault Dis.(km)                     =    38.26
+Input Parameters file =  run_kappa_and_fmax_parameters.out                                                                                       
+ data format: (1x,f10.3, 1p, 1x,e11.4, 5x,e11.4, 2x,e11.4, 1x,e11.4)
+   freq(Hz)     per(s) FAS(cm/sec) avgPSA(cm/s**2) avgPSV(cm/s)   avgSD(cm)        minY        maxY
+     -1.000        NaN         NaN             NaN   4.8755E-01         NaN
+    999.900      0.000         NaN      9.4865E+00          NaN         NaN  1.0167E+01  1.0795E+01
+      0.200      5.000  1.7178E-01      2.1662E-01   1.7238E-01  1.3718E-01
+      0.386      2.590  3.3743E-01      8.3422E-01   3.4384E-01  1.4172E-01
+      0.746      1.341  9.5048E-01      3.4331E+00   7.3290E-01  1.5646E-01
+      1.439      0.695  1.1908E+00      7.8340E+00   8.6623E-01  9.5781E-02
+      2.779      0.360  1.3284E+00      1.3525E+01   7.7458E-01  4.4361E-02
+      5.365      0.186  1.4824E+00      2.2823E+01   6.7700E-01  2.0082E-02
+     10.359      0.097  1.0954E+00      2.7310E+01   4.1959E-01  6.4465E-03
+     20.000      0.050  1.1415E-01      1.2007E+01   9.5553E-02  7.6038E-04
+
+

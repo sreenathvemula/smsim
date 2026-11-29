@@ -1,0 +1,22 @@
+**********************************************
+*******  Average PSA and Fourier spectrum over      2 simulations and     1 hypocenters *******
+*******     Site #   1
+damping:   6%
+   3 samples
+Mag.                               =     6.70
+Type of site location (1=lat,long; 2=R,Az; 3=N,E): 1
+Site coordinates:   3.407E+01 -1.191E+02
+depth                              =     1.13
+distance from fault origin to site =   144.66
+azimuth from fault origin to site  =   224.56
+fault Dis.(km)                     =   144.23
+Input Parameters file =  run_x23_parameters.out                                                                                                  
+ data format: (1x,f10.3, 1p, 1x,e11.4, 5x,e11.4, 2x,e11.4, 1x,e11.4)
+   freq(Hz)     per(s) FAS(cm/sec) avgPSA(cm/s**2) avgPSV(cm/s)   avgSD(cm)        minY        maxY
+     -1.000        NaN         NaN             NaN   5.2535E+00         NaN
+    999.900      0.000         NaN      7.3573E+01          NaN         NaN  6.7366E+01  7.9780E+01
+      0.211      4.737  8.5252E+00      1.1611E+01   8.7540E+00  6.5999E+00
+      2.000      0.500  1.5820E+01      8.0511E+01   6.4066E+00  5.0980E-01
+     18.950      0.053  2.9609E+00      1.4092E+02   1.1835E+00  9.9400E-03
+
+

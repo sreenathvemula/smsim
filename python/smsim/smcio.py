@@ -54,6 +54,11 @@ def default_heads():
     return ["*"] * 11, [INT_NULL] * 48, np.full(50, REAL_NULL, dtype=_f32)
 
 
+def series_lines(y, width, dec, per_line):
+    """The lines of the series: per_line values of ES<width>.<dec>E1 each. smsim.fast replaces this by a compiled formatter."""
+    return ["".join(fortran_es(v, width, dec, 1) for v in y[k:k + per_line]) for k in range(0, len(y), per_line)]
+
+
 def smc_write(path, y, char_head, itype, int_head, real_head, comments, precision="standard", nu_out=99):
     """Write series y to an SMC file. Ports SMCWrite.
 
@@ -101,8 +106,7 @@ def smc_write(path, y, char_head, itype, int_head, real_head, comments, precisio
         out.append(c.ljust(80)[:80])
     y = np.where(np.abs(y) < _f32(1.0e-9), _f32(0.0), y)
     width, dec, per_line = (14, 7, 5) if high else (10, 4, 8)
-    for k in range(0, npts, per_line):
-        out.append("".join(fortran_es(v, width, dec, 1) for v in y[k:k + per_line]))
+    out += series_lines(y, width, dec, per_line)
     with open(path, "w") as fh:
         fh.write("\n".join(out) + "\n")
     return ch, ih, rh

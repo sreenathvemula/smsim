@@ -1,0 +1,5 @@
+ Parameter file: x_amp_neg.params
+    M    Rrup   F_FF     Rps  Freq(Hz)    Per(s) fds:x_______ fvs:x_______ fas:x_______   ln_fas  FAS_OSCD_T000.500 FAS_OSCV_T000.500 FAS_OSCA_T000.500
+ 5.00   20.00   2.10   20.11 1.000E-02 1.000E+02          NaN          NaN          NaN      NaN                NaN               NaN               NaN
+ 5.00   20.00   2.10   20.11 1.000E+00 1.000E+00          NaN          NaN          NaN      NaN                NaN               NaN               NaN
+ 5.00   20.00   2.10   20.11 3.000E+01 3.333E-02          NaN          NaN          NaN      NaN                NaN               NaN               NaN

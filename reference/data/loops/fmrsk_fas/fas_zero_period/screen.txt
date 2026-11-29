@@ -1,0 +1,5 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = fmrsk_loop_fas_drvr.ctl; ctl-brk to quit): 
+ period =   0.000E+00 is not allowed; QUITTING!!!

@@ -1,0 +1,17 @@
+extreme case
+x_base.params
+x.sum
+y
+3
+0.1
+1.0
+10.0
+y
+y
+1.0 2
+0.1
+2.0
+20.0
+5.0
+x.col
+n

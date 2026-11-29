@@ -5,7 +5,7 @@ import dataclasses
 import numpy as np
 import pytest
 
-from _ref import REF, SMSIM, read_name_values
+from _ref import HARNESS, REF, RUN_ENA, SMSIM, read_name_values
 from smsim.params import Params, read_params
 
 PARAMS = SMSIM / "params_and_pars_files"
@@ -108,7 +108,8 @@ VARIANT_LABELS = sorted(p.name[len("get_params_"):-4] for p in REF.glob("get_par
 @pytest.mark.parametrize("label", VARIANT_LABELS)
 def test_read_params_variants_match_fortran(label, monkeypatch):
     name, mode = label[2:].rsplit("_", 1)  # v_<variant>_<td|rv>
-    monkeypatch.chdir(SMSIM / "run_ena")
+    # the working folder of the Fortran run (build_get_params_variants.sh): the copy of run_ena, or reference/harness for rv_* variants
+    monkeypatch.chdir(HARNESS if name.startswith("rv_") else RUN_ENA)
     p = read_params(REF / "variants" / f"{name}.params", tdflag=(mode == "td"))
     ref = read_name_values(REF / f"get_params_{label}.txt")
     names = {f.name for f in dataclasses.fields(Params)}

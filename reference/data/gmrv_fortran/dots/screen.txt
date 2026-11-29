@@ -1,0 +1,69 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = ena.v2.test.gmrv.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods: 
+    Enter oscillator periods (space or comma separated, single or multiple lines): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.v2.test.m5.00r005.4_rs.rv.col):
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   2 periods.
++ Computing response spectra number   2 out of   2 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.v2.test.m5.00r050.0_rs.rv.col):
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   2 periods.
++ Computing response spectra number   2 out of   2 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.v2.test.m6.00r300.1_rs.rv.col):
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   2 periods.
++ Computing response spectra number   2 out of   2 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.v2.test.m6.00r02000_rs.rv.col):
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   2 periods.
+  In drms_dex_f, logr is out of range: r, logr, k,  logr4bt12osc = 
+   2000.00793       3.30103183              15  0.301030010      0.501059294      0.700703740      0.900913060       1.10105932       1.30103004       1.50105929       1.70104969       1.90102220       2.10105944       2.30105162       2.50105929       2.70105839       2.90105486       3.10105944    
++ Computing response spectra number   2 out of   2 periods.
+  In drms_dex_f, logr is out of range: r, logr, k,  logr4bt12osc = 
+   2000.00793       3.30103183              15  0.301030010      0.501059294      0.700703740      0.900913060       1.10105932       1.30103004       1.50105929       1.70104969       1.90102220       2.10105944       2.30105162       2.50105929       2.70105839       2.90105486       3.10105944    
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.v2.test.m5.00r12000_rs.rv.col):
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   2 periods.
+  In drms_dex_f, logr is out of range: r, logr, k,  logr4bt12osc = 
+   12000.0000       4.07918119              15  0.301030010      0.501059294      0.700703740      0.900913060       1.10105932       1.30103004       1.50105929       1.70104969       1.90102220       2.10105944       2.30105162       2.50105929       2.70105839       2.90105486       3.10105944    
++ Computing response spectra number   2 out of   2 periods.
+  In drms_dex_f, logr is out of range: r, logr, k,  logr4bt12osc = 
+   12000.0000       4.07918119              15  0.301030010      0.501059294      0.700703740      0.900913060       1.10105932       1.30103004       1.50105929       1.70104969       1.90102220       2.10105944       2.30105162       2.50105929       2.70105839       2.90105486       3.10105944    
+ Compute results for another r and M? (y/n;"Enter"=quit): 

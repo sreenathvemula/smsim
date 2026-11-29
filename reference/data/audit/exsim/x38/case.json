@@ -1,0 +1,18 @@
+{
+ "mag": 6.28,
+ "stress": 199.3,
+ "dt": 0.02,
+ "nsims": 2,
+ "seed": 98330,
+ "nl": 3,
+ "nw": 3,
+ "ftype": "U",
+ "hypo": " 7.468 4.568 1",
+ "papa": "  0   1.0  90.0  4.0  10.",
+ "coordflag": 1,
+ "nsites": 3,
+ "slipw": 1,
+ "scale": "  2",
+ "rise": " 2",
+ "dyn": "  1   20"
+}

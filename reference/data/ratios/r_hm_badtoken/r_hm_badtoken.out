@@ -1,0 +1,4 @@
+   Input file 1 = hm_bad1.col
+   Input file 2 = hm_bad1.col
+  damp          per         freq    m  Rjb_f1  Rjb_f2    h_f1    h_f2 Rrup_f1 Rrup_f2  FFF_f1  FFF_f2  Rps_f1  Rps_f2 k0_f1 k0_f2 numsrc_f1 numsrc_f2  stress_f1  stress_f2         y_f1         y_f2      f1/f2      f2/f1  (f1/f2)^2  (f2/f1)^2
+ 0.050  2.00000E-01  5.00000E+00 6.00   10.00   10.00    5.00    5.00   11.18   11.18    5.61    5.61   12.51   12.51 0.010 0.010         1         1      80.00      80.00  3.00000E+00  3.00000E+00     1.0000     1.0000     1.0000     1.0000

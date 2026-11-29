@@ -1,0 +1,3 @@
+ Enter name of control file (Enter = crustal_amps_interpolate.ctl; ctl-brk to quit): 
+ The control file has the wrong date (date_ctl_in(1:nc_date_ctl_in))
+ The correct date is (date_ctl_correct(1:nc_date_ctl_correct)); STOP!

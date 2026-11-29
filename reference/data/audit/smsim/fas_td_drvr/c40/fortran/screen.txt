@@ -1,0 +1,20 @@
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0xcf8b87f3
+#1  0xcf821cb3
+#2  0xca2ebe81
+#3  0x1e2f1d1e
+#4  0x20d3ab3e
+#5  0x20c96984
+#6  0x20d3a47d
+#7  0xca2cc1a8
+#8  0xca2cde69
+#9  0xca2e0bbe
+#10  0xca2e2bac
+#11  0xca2c12fd
+#12  0xca2c1415
+#13  0x1f4cdda6
+#14  0x20c99c5b
+#15  0xffffffff

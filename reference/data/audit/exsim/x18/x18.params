@@ -1,0 +1,83 @@
+!Parameter file for program exsim_dmb
+! Revision of program involving a change in the control file on this date:
+   08/16/24
+!
+!Title
+  Small EXSIM_DMB test run 
+!rho, beta, prtitn, radpat, fs:
+    3.03 3.39 0.707 0.55 2.0
+!gsprd: r_ref, nsegs, (rlow(i), a_s, b_s, m_s(i))
+    1.0
+    1
+      1.0 -1.125 -0.1 6.5
+!q: fr1, Qr1, s1, ft1, ft2, fr2, qr2, s2, c_q
+   1.0 585 0.4406 1.743 3.574 1.0 872 0.2806 3.603   
+!path duration (ndur_hinges, 
+! (rdur(i), dur(i), i = 1, ndur_hinges), durslope)
+    2
+    0.0 0.0
+    36.5 2.2
+  0.06083
+!site diminution parameters: fmax, kappa_0, dkappadmag, amagkref
+    0.0 0.02905 0 5.079
+!low-cut filter corner, nslope
+ 0.1778 12
+!window params
+    0 0.05543 0.1705 0.03891 2.219 1.21
+!tpadl, tpadt, dt, seed, nsims
+ 3.5 3.9 0.005 27140.0 1
+!M, Stress
+  4.79 108.8
+!lat and lon of corner on upper edge of fault
+  35.0 -118.0
+!strike,dip, depth of corner on upper edge of fault: 
+  194.5 66.3 2.192
+!fault type
+  U
+!fault length and width, dl, dw, stress_ref
+  2.81  2.41  1.4 0.6 119.9
+!vrup/beta 
+  0.7624
+!hypo location information
+ -1.0 -1.0 -2
+!Enter type of risetime (1=original, 2=1/f0)
+ 1
+!DynamicFlag (0=no), PulsingPercent
+  1   50
+!iflagscalefactor
+  1
+!islipweight
+  1
+! Text file containing matrix of slip weights
+  slipw.txt
+!deterministic flag (0=no deterministic pulse),gama,nu,t0, impulse peak
+  0   1.0  90.0  4.0  10.
+!Name of crustal amplification file:
+  crust.txt
+!Name of site amplification file:
+  siteamp.txt
+!iflagfas_avg
+  3
+!iflagpsa_avg_over_sims
+  1
+!iflagpsa_avg_over_hypos
+  3
+!Write acc, psa, husid files for each site?
+ Y
+!Output file names stem:
+ run_x18
+! %damping of response spectra
+ 5
+!# of f and Min and Max F for response spectra
+  3 0.3461   20.92
+!no. of frequencies for summary output (10 max):
+ 2 
+!frequency (-1.0, 99.0 for pgv, pga):
+ -1.0 99.0
+!Site coord flag (1=lat,long; 2=R,Az; 3=N,E)
+  1
+!Special purpose: site locations relative to midpoint or far end of a fault with a strike of 0.0.
+ N
+!Coordinates of each site (siteLocation(1), siteLocation(2)):
+  34.482 -117.790
+ stop

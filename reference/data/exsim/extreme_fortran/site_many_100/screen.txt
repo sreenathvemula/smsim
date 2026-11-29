@@ -1,0 +1,502 @@
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+  amag, stress =    5.59999990       120.000000    
+ Working on Site #           1   10.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.07106829       1.39999998       0.00000000       5.67106819       7.07106733    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           2   11.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.64124250       1.39999998       0.00000000       6.24124241       7.91273785    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           3   12.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.18398094       1.39999998       0.00000000       6.78398085       8.77624416    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           4   13.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.69869709       1.39999998       0.00000000       7.29869699       9.66088295    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           5   14.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.18482590       1.39999998       0.00000000       7.78482580       10.5659332    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           6   15.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.64181423       1.39999998       0.00000000       8.24181461       11.4906664    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           7   16.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.0691271       1.39999998       0.00000000       8.66912746       12.4343348    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           8   17.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.0208149       1.39999998       0.00000000       10.6208153       12.0208149    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           9   18.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.5038509       1.39999998       0.00000000       11.1038513       12.9481163    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          10   19.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.9579687       1.39999998       0.00000000       11.5579691       13.8957205    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          11   10.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.69130564       1.39999998       0.00000000       5.29130554       7.43144941    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          12   11.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.21664906       1.39999998       0.00000000       5.81664896       8.30180454    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          13   12.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.71345091       1.39999998       0.00000000       6.31345081       9.19253349    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          14   13.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.18116570       1.39999998       0.00000000       6.78116560       10.1028967    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          15   14.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.89949512       1.39999998       0.00000000       8.49949551       9.89949512    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          16   15.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.4198761       1.39999998       0.00000000       9.01987648       10.7900972    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          17   16.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.9119740       1.39999998       0.00000000       9.51197433       11.7016592    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          18   17.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.3752193       1.39999998       0.00000000       9.97521973       12.6334629    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          19   18.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.8090630       1.39999998       0.00000000       10.4090633       13.5847721    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          20   19.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.2129650       1.39999998       0.00000000       10.8129654       14.5548449    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          21   10.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.29320431       1.39999998       0.00000000       4.89320421       7.77145910    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          22   11.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.77817392       1.39999998       0.00000000       6.37817383       7.77817392    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          23   12.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.33590126       1.39999998       0.00000000       6.93590117       8.63207722    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          24   13.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.86597919       1.39999998       0.00000000       7.46597910       9.50759792    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          25   14.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.36782837       1.39999998       0.00000000       7.96782827       10.4040279    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          26   15.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.84088516       1.39999998       0.00000000       8.44088554       11.3206434    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          27   16.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.2846022       1.39999998       0.00000000       8.88460255       12.2567110    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          28   17.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.6984472       1.39999998       0.00000000       9.29844761       13.2114811    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          29   18.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.7279215       1.39999998       0.00000000       11.3279219       12.7279215    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          30   19.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   13.1985092       1.39999998       0.00000000       11.7985096       13.6674557    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          31   10.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.81998348       1.39999998       0.00000000       5.41998339       7.31353760    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          32   11.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.36043644       1.39999998       0.00000000       5.96043634       8.17459393    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          33   12.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.87270832       1.39999998       0.00000000       6.47270823       9.05651474    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          34   13.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.35623932       1.39999998       0.00000000       6.95623922       9.95857811    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          35   14.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.81048584       1.39999998       0.00000000       7.41048574       10.8800430    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          36   15.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.6066017       1.39999998       0.00000000       9.20660210       10.6066017    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          37   16.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.1145344       1.39999998       0.00000000       9.71453476       11.5094366    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          38   17.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.5939722       1.39999998       0.00000000       10.1939726       12.4330130    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          39   18.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.0443497       1.39999998       0.00000000       10.6443501       13.3766079    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          40   19.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.4651213       1.39999998       0.00000000       11.0651217       14.3394804    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          41   10.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.42787647       1.39999998       0.00000000       5.02787638       7.66044426    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          42   11.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.92252541       1.39999998       0.00000000       5.52252531       8.54860497    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          43   12.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.48528099       1.39999998       0.00000000       7.08528090       8.48528099    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          44   13.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.03055954       1.39999998       0.00000000       7.63055944       9.35141754    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          45   14.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.54797745       1.39999998       0.00000000       8.14797783       10.2389517    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          46   15.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.0369587       1.39999998       0.00000000       8.63695908       11.1471729    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          47   16.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.4969444       1.39999998       0.00000000       9.09694481       12.0753527    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          48   17.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.9273901       1.39999998       0.00000000       9.52739048       13.0227556    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          49   18.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.3277683       1.39999998       0.00000000       9.92776871       13.9886274    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          50   19.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   13.4350290       1.39999998       0.00000000       12.0350294       13.4350290    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          51   10.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.94658327       1.39999998       0.00000000       5.54658318       7.19339848    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          52   11.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.50198174       1.39999998       0.00000000       6.10198164       8.04489040    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          53   12.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.02956676       1.39999998       0.00000000       6.62956667       8.91773796    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          54   13.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.52876759       1.39999998       0.00000000       7.12876749       9.81122398    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          55   14.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.99902725       1.39999998       0.00000000       7.59902716       10.7246218    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          56   15.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.43980694       1.39999998       0.00000000       8.03980732       11.6571884    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          57   16.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.3137083       1.39999998       0.00000000       9.91370869       11.3137083    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          58   17.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.8091927       1.39999998       0.00000000       10.4091930       12.2287760    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          59   18.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.2759705       1.39999998       0.00000000       10.8759708       13.1643667    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          60   19.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.7134809       1.39999998       0.00000000       11.3134813       14.1197529    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          61   10.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.56059027       1.39999998       0.00000000       5.16059017       7.54709578    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          62   11.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.07066441       1.39999998       0.00000000       5.67066431       8.42648888    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          63   12.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.55184555       1.39999998       0.00000000       6.15184546       9.32575130    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          64   13.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.19238758       1.39999998       0.00000000       7.79238749       9.19238758    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          65   14.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.72521782       1.39999998       0.00000000       8.32521820       10.0707569    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          66   15.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.2299757       1.39999998       0.00000000       8.82997608       10.9703054    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          67   16.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.7060890       1.39999998       0.00000000       9.30608940       11.8903179    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          68   17.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.1530037       1.39999998       0.00000000       9.75300407       12.8300619    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          69   18.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.5701771       1.39999998       0.00000000       10.1701775       13.7888002    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          70   19.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.9570885       1.39999998       0.00000000       10.5570889       14.7657719    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          71   10.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.07106829       1.39999998       0.00000000       5.67106819       7.07106733    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          72   11.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.64124250       1.39999998       0.00000000       6.24124241       7.91273785    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          73   12.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.18398094       1.39999998       0.00000000       6.78398085       8.77624416    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          74   13.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.69869709       1.39999998       0.00000000       7.29869699       9.66088295    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          75   14.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.18482590       1.39999998       0.00000000       7.78482580       10.5659332    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          76   15.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.64181423       1.39999998       0.00000000       8.24181461       11.4906664    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          77   16.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.0691271       1.39999998       0.00000000       8.66912746       12.4343348    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          78   17.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.0208149       1.39999998       0.00000000       10.6208153       12.0208149    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          79   18.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.5038509       1.39999998       0.00000000       11.1038513       12.9481163    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          80   19.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.9579687       1.39999998       0.00000000       11.5579691       13.8957205    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          81   10.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.69130564       1.39999998       0.00000000       5.29130554       7.43144941    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          82   11.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.21664906       1.39999998       0.00000000       5.81664896       8.30180454    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          83   12.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.71345091       1.39999998       0.00000000       6.31345081       9.19253349    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          84   13.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.18116570       1.39999998       0.00000000       6.78116560       10.1028967    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          85   14.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.89949512       1.39999998       0.00000000       8.49949551       9.89949512    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          86   15.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.4198761       1.39999998       0.00000000       9.01987648       10.7900972    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          87   16.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.9119740       1.39999998       0.00000000       9.51197433       11.7016592    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          88   17.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.3752193       1.39999998       0.00000000       9.97521973       12.6334629    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          89   18.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   11.8090630       1.39999998       0.00000000       10.4090633       13.5847721    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          90   19.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.2129650       1.39999998       0.00000000       10.8129654       14.5548449    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          91   10.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   6.29320431       1.39999998       0.00000000       4.89320421       7.77145910    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          92   11.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   7.77817392       1.39999998       0.00000000       6.37817383       7.77817392    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          93   12.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.33590126       1.39999998       0.00000000       6.93590117       8.63207722    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          94   13.0000000       47.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   8.86597919       1.39999998       0.00000000       7.46597910       9.50759792    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          95   14.0000000       48.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.36782837       1.39999998       0.00000000       7.96782827       10.4040279    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          96   15.0000000       49.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   9.84088516       1.39999998       0.00000000       8.44088554       11.3206434    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          97   16.0000000       50.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.2846022       1.39999998       0.00000000       8.88460255       12.2567110    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          98   17.0000000       51.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.6984472       1.39999998       0.00000000       9.29844761       13.2114811    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #          99   18.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   12.7279215       1.39999998       0.00000000       11.3279219       12.7279215    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #         100   19.0000000       46.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   13.1985092       1.39999998       0.00000000       11.7985096       13.6674557    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1

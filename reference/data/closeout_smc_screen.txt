@@ -1,0 +1,2 @@
+  nu_out, Output file name =           99 , ../data/closeout_smc_eq_std.smc
+  nu_out, Output file name =           99 , ../data/closeout_smc_eq_high.smc

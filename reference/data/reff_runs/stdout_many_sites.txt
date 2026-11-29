@@ -1,0 +1,42 @@
+ Enter name of input parameter file (cr = reff.ctl): 
+  Type of coordinates (1=lat,long; 2=R,Az; 3=N,E):           2
+  SiteLat,SiteLon for Site #           1  =    1.00000000       45.0000000    
+  SiteLat,SiteLon for Site #           2  =    1.33352149       45.0000000    
+  SiteLat,SiteLon for Site #           3  =    1.77827942       45.0000000    
+  SiteLat,SiteLon for Site #           4  =    2.37137365       45.0000000    
+  SiteLat,SiteLon for Site #           5  =    3.16227770       45.0000000    
+  SiteLat,SiteLon for Site #           6  =    4.21696520       45.0000000    
+  SiteLat,SiteLon for Site #           7  =    5.62341309       45.0000000    
+  SiteLat,SiteLon for Site #           8  =    7.49894190       45.0000000    
+  SiteLat,SiteLon for Site #           9  =    10.0000000       45.0000000    
+  SiteLat,SiteLon for Site #          10  =    13.3352146       45.0000000    
+  SiteLat,SiteLon for Site #          11  =    17.7827950       45.0000000    
+  SiteLat,SiteLon for Site #          12  =    23.7137375       45.0000000    
+  SiteLat,SiteLon for Site #          13  =    31.6227760       45.0000000    
+  SiteLat,SiteLon for Site #          14  =    42.1696510       45.0000000    
+  SiteLat,SiteLon for Site #          15  =    56.2341309       45.0000000    
+  SiteLat,SiteLon for Site #          16  =    74.9894180       45.0000000    
+  SiteLat,SiteLon for Site #          17  =    100.000000       45.0000000    
+  SiteLat,SiteLon for Site #          18  =    133.352142       45.0000000    
+  SiteLat,SiteLon for Site #          19  =    177.827942       45.0000000    
+  SiteLat,SiteLon for Site #          20  =    237.137375       45.0000000    
+ Working on Site #           1   1.00000000       45.0000000    
+ Working on Site #           2   1.33352149       45.0000000    
+ Working on Site #           3   1.77827942       45.0000000    
+ Working on Site #           4   2.37137365       45.0000000    
+ Working on Site #           5   3.16227770       45.0000000    
+ Working on Site #           6   4.21696520       45.0000000    
+ Working on Site #           7   5.62341309       45.0000000    
+ Working on Site #           8   7.49894190       45.0000000    
+ Working on Site #           9   10.0000000       45.0000000    
+ Working on Site #          10   13.3352146       45.0000000    
+ Working on Site #          11   17.7827950       45.0000000    
+ Working on Site #          12   23.7137375       45.0000000    
+ Working on Site #          13   31.6227760       45.0000000    
+ Working on Site #          14   42.1696510       45.0000000    
+ Working on Site #          15   56.2341309       45.0000000    
+ Working on Site #          16   74.9894180       45.0000000    
+ Working on Site #          17   100.000000       45.0000000    
+ Working on Site #          18   133.352142       45.0000000    
+ Working on Site #          19   177.827942       45.0000000    
+ Working on Site #          20   237.137375       45.0000000    

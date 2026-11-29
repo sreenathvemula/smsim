@@ -1,0 +1,14 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" to quit): 
+ Enter name of summary file ("Enter" = case.fas_td_drvr.sum):
+ Compute response spectrum? (y/n): 
+ amag: 
+ dist: 
+ Save acc & vel time series? (y/n): 
+
++ Patience! Computing accelerogram #     1 of     4 and rs at     0 periods.
+  ERROR IN FS_TD: fas_td_cabs <= 0 for ifas_td =        16543 ; QUITTING!!!
+ npw2, nnyq, nfreqdb, fas_td_cabs:   65536  32769  32768  0.000E+00

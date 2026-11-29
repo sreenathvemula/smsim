@@ -1,0 +1,118 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = case.gmrv.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m7.50r091.9_rs.rv.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file for to contain pga, pgv, pgd ("Enter" = case.m7.50r091.9_pavd.rv.col):
+  tl, th, tdiv, t_pgd(1,2)=   3.99999991E-02   15.0000000       4.40055847       3.40865827       15.0000000    
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of  91 periods.
++ Computing response spectra number   2 out of  91 periods.
++ Computing response spectra number   3 out of  91 periods.
++ Computing response spectra number   4 out of  91 periods.
++ Computing response spectra number   5 out of  91 periods.
++ Computing response spectra number   6 out of  91 periods.
++ Computing response spectra number   7 out of  91 periods.
++ Computing response spectra number   8 out of  91 periods.
++ Computing response spectra number   9 out of  91 periods.
++ Computing response spectra number  10 out of  91 periods.
++ Computing response spectra number  11 out of  91 periods.
++ Computing response spectra number  12 out of  91 periods.
++ Computing response spectra number  13 out of  91 periods.
++ Computing response spectra number  14 out of  91 periods.
++ Computing response spectra number  15 out of  91 periods.
++ Computing response spectra number  16 out of  91 periods.
++ Computing response spectra number  17 out of  91 periods.
++ Computing response spectra number  18 out of  91 periods.
++ Computing response spectra number  19 out of  91 periods.
++ Computing response spectra number  20 out of  91 periods.
++ Computing response spectra number  21 out of  91 periods.
++ Computing response spectra number  22 out of  91 periods.
++ Computing response spectra number  23 out of  91 periods.
++ Computing response spectra number  24 out of  91 periods.
++ Computing response spectra number  25 out of  91 periods.
++ Computing response spectra number  26 out of  91 periods.
++ Computing response spectra number  27 out of  91 periods.
++ Computing response spectra number  28 out of  91 periods.
++ Computing response spectra number  29 out of  91 periods.
++ Computing response spectra number  30 out of  91 periods.
++ Computing response spectra number  31 out of  91 periods.
++ Computing response spectra number  32 out of  91 periods.
++ Computing response spectra number  33 out of  91 periods.
++ Computing response spectra number  34 out of  91 periods.
++ Computing response spectra number  35 out of  91 periods.
++ Computing response spectra number  36 out of  91 periods.
++ Computing response spectra number  37 out of  91 periods.
++ Computing response spectra number  38 out of  91 periods.
++ Computing response spectra number  39 out of  91 periods.
++ Computing response spectra number  40 out of  91 periods.
++ Computing response spectra number  41 out of  91 periods.
++ Computing response spectra number  42 out of  91 periods.
++ Computing response spectra number  43 out of  91 periods.
++ Computing response spectra number  44 out of  91 periods.
++ Computing response spectra number  45 out of  91 periods.
++ Computing response spectra number  46 out of  91 periods.
++ Computing response spectra number  47 out of  91 periods.
++ Computing response spectra number  48 out of  91 periods.
++ Computing response spectra number  49 out of  91 periods.
++ Computing response spectra number  50 out of  91 periods.
++ Computing response spectra number  51 out of  91 periods.
++ Computing response spectra number  52 out of  91 periods.
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
++ Computing response spectra number  53 out of  91 periods.
++ Computing response spectra number  54 out of  91 periods.
++ Computing response spectra number  55 out of  91 periods.
++ Computing response spectra number  56 out of  91 periods.
++ Computing response spectra number  57 out of  91 periods.
++ Computing response spectra number  58 out of  91 periods.
++ Computing response spectra number  59 out of  91 periods.
++ Computing response spectra number  60 out of  91 periods.
++ Computing response spectra number  61 out of  91 periods.
++ Computing response spectra number  62 out of  91 periods.
++ Computing response spectra number  63 out of  91 periods.
++ Computing response spectra number  64 out of  91 periods.
++ Computing response spectra number  65 out of  91 periods.
++ Computing response spectra number  66 out of  91 periods.
++ Computing response spectra number  67 out of  91 periods.
++ Computing response spectra number  68 out of  91 periods.
++ Computing response spectra number  69 out of  91 periods.
++ Computing response spectra number  70 out of  91 periods.
++ Computing response spectra number  71 out of  91 periods.
++ Computing response spectra number  72 out of  91 periods.
++ Computing response spectra number  73 out of  91 periods.
++ Computing response spectra number  74 out of  91 periods.
++ Computing response spectra number  75 out of  91 periods.
++ Computing response spectra number  76 out of  91 periods.
++ Computing response spectra number  77 out of  91 periods.
++ Computing response spectra number  78 out of  91 periods.
++ Computing response spectra number  79 out of  91 periods.
++ Computing response spectra number  80 out of  91 periods.
++ Computing response spectra number  81 out of  91 periods.
++ Computing response spectra number  82 out of  91 periods.
++ Computing response spectra number  83 out of  91 periods.
++ Computing response spectra number  84 out of  91 periods.
++ Computing response spectra number  85 out of  91 periods.
++ Computing response spectra number  86 out of  91 periods.
++ Computing response spectra number  87 out of  91 periods.
++ Computing response spectra number  88 out of  91 periods.
++ Computing response spectra number  89 out of  91 periods.
++ Computing response spectra number  90 out of  91 periods.
++ Computing response spectra number  91 out of  91 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 

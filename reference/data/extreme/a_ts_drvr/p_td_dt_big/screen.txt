@@ -1,0 +1,6 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+Enter name of control file (cr = a_ts_drvr.ctl; ctl_brk to quit):  amag    r =
+  5.00   20.00
+  tw (=    15.1111116     ) < dt (=    100.000000     ); QUIT!!!

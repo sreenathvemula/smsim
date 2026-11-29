@@ -1,0 +1,12 @@
+ log psv(cm/s), T, damp =   0.0350  0.02
+ Date: 2026/11/29
+ Time Start: 02:36:52.825
+ file with input parameters: case.params         
+ maglow, maghigh, dmag, nmag:
+    3.80  3.80  0.60   1
+ rlow, rhigh, dlogr, ndist:
+      1.2  196.5    1.1   3
+     Rxh logRxh    h       R  logR   f_ff    rmod       3.80 logPSA
+    1.20   0.08  4.3    4.46  0.65    0.02    4.46  4.321E-01 -0.364
+   15.36   1.19  4.3   15.95  1.20    0.82   15.97  4.974E-02 -1.303
+  196.50   2.29  4.3  196.55  2.29    0.82  196.55  2.186E-04 -3.660

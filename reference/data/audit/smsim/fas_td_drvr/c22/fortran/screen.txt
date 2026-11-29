@@ -1,0 +1,21 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" to quit): 
+ Enter name of summary file ("Enter" = case.fas_td_drvr.sum):
+ Compute response spectrum? (y/n): 
+ amag: 
+ dist: 
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    4)? 
+    Enter file name for time series (cr=fas_td_drvr_avd_time_series.col): 
+
++ Patience! Computing accelerogram #     1 of     4 and rs at     0 periods.
++ Patience! Computing accelerogram #     2 of     4 and rs at     0 periods.
++ Patience! Computing accelerogram #     3 of     4 and rs at     0 periods.
++ Patience! Computing accelerogram #     4 of     4 and rs at     0 periods.
+ Enter name of column file to contain Fourier spectra (cr = case.m3.60r035.9_fs.td.col):
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 

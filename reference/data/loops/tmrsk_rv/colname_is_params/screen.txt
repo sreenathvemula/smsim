@@ -1,0 +1,10 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+ Desired name of column file is the same as the params file; 
+ rename the column file by appending ".col" to the params file name.
+
+  After call get_params: numsource, stressc =            1   171.899994    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.50   20.0    5.6   20.9  6.00   171.90 0.006

@@ -1,0 +1,20 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" = fas_drvr.params; ctl-brk to quit): 
+ Enter name of summary file ("Enter" = fas_drvr.case.sum):
+ Enter individual frequencies? (y/n): 
+ Enter nfreqs: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+ Compute response spectrum? (y/n): 
+ Rrup: 
+ amag: 
+ Enter name of column file for FAS results ("Enter" = case.m7.60rps0024.9_fs.col):
+  Patience! Computing displacement spectrum
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 

@@ -1,0 +1,5 @@
+ Parameter file: x_base.params
+! Use CY14 Ztor as h4rjb2rrup in Rjb to Rrup conversion
+  damp      T:tmrs      F:tmrs      M     Rjb     h    Rrup     F_FF     Rps     k0 numsource   S:tmrs gmim_V76(useDK80eq2)(g) gmim_V76(useDK80eq2)(cgs)
+ 0.050 2.00000E-01 5.00000E+00  5.000   20.00  7.31   21.29    2.101   21.40 0.0060         1   171.90            6.611814E-02              6.486189E+01
+ 0.050 2.00000E-01 5.00000E+00  7.000   20.00  1.67   20.07   12.748   23.78 0.0060         1   171.90            5.257613E-01              5.157719E+02

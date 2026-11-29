@@ -1,0 +1,12 @@
+Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+ Inside getInputParameters:
+   move_site, FaultStrike = 
+ T   34.2400017    
+  WARNING: Cannot request move site if the fault strike /= 0.0; resetting move site to  F
+  amag, stress =    6.21999979       185.199997    
+ Working on Site #           1  -104.300003      -97.1299973    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           7  -140.874786       20.4099998       0.00000000       0.00000000      -21.6106834    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           3

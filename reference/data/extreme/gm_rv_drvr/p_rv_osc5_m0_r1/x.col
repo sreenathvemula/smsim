@@ -1,0 +1,4 @@
+ Parameter file: x_rv_osc5.params
+  damp      per     freq      M       R    F_FF    Rmod numsource  stress  sd:x_______ psv:x_______ psa:x_______ psa/pga:x_______ domfrqpsv  dursource    durpath      durex       trms
+ 0.050   0.0500   20.000  0.000    1.00    0.01    1.00         1  171.90   -7.950E-02   -9.990E+00   -1.255E+03        1.257E+02   25.4953  2.280E-03  1.734E-01  1.756E-01  1.756E-01
+ 0.050   5.0000    0.200  0.000    1.00    0.01    1.00         1  171.90   -7.950E+00   -9.990E+00   -1.255E+01        1.257E+00   34.3436  2.280E-03  1.734E-01  1.756E-01  1.756E-01

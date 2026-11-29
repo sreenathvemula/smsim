@@ -1,0 +1,26 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = case.gmrv.sum):
+ Compute response spectra? (y/n): 
+ amag: 
+ dist: 
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
+ Compute results for another r and M? (y/n;"Enter"=quit): 

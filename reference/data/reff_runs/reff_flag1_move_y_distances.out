@@ -1,0 +1,3 @@
+    m stress       fl       fw   dip     h  nl  nw isite sitecoord(1) sitecoord(2) isitecoordflag site_lat_degrees site_lon_degrees     d_jb   d_cd2f     reff
+ 7.00  140.0    29.40     9.00  70.0  1.00  19   6     1       34.300     -117.700              1           34.300         -117.700    24.94    26.67    32.15
+ 7.00  140.0    29.40     9.00  70.0  1.00  19   6     2       33.800     -118.400              1           33.800         -118.400    43.10    43.11    52.77

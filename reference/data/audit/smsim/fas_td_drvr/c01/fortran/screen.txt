@@ -1,0 +1,27 @@
+Note: The following floating-point exceptions are signalling: IEEE_DIVIDE_BY_ZERO
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" to quit): 
+ Enter name of summary file ("Enter" = case.fas_td_drvr.sum):
+ Compute response spectrum? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra: ("Enter" = case.fas_td_drvr_rs.col):
+ Save acc & vel time series? (y/n): 
+
++ Patience! Computing accelerogram #     1 of     4 and rs at     4 periods.
++ Patience! Computing accelerogram #     2 of     4 and rs at     4 periods.
++ Patience! Computing accelerogram #     3 of     4 and rs at     4 periods.
++ Patience! Computing accelerogram #     4 of     4 and rs at     4 periods.
+ Enter name of column file to contain Fourier spectra (cr = case.m6.50r023.2_fs.td.col):
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 

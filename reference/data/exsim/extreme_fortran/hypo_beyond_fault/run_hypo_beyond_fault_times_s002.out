@@ -1,0 +1,7 @@
+ nptsTotalWave =      537 npw2TotalWave =     1024
+
+ itr  i0  j0   i   j t_arrive(i0,j0) t_arrive_min t_arrive(i,j) risetime(i,j) risetime_max dur_path(i,j) dur_sub(i,j) t_arrive(i,j)+dur_sub(i,j) imx jmx t_arrive(imax,jmax) dur_sub(imax,jmax) t_arrive(imax,jmax)+dur_sub(imax,jmax) risetime_max t_end_max
+   1  21  21   1   1             0.0         26.6          27.6           1.0          0.0          4.75         5.74                       33.4   1   1                27.6                5.7                                   33.4          0.0      33.4
+   1  21  21   1   2             0.0         26.6          27.1           1.4          0.0          4.64         6.07                       33.2   1   1                27.6                5.7                                   33.4          0.0      33.4
+   1  21  21   2   1             0.0         26.6          27.1           1.4          0.0          4.76         6.20                       33.3   1   1                27.6                5.7                                   33.4          0.0      33.4
+   1  21  21   2   2             0.0         26.6          26.6           1.4          0.0          4.66         6.09                       32.7   1   1                27.6                5.7                                   33.4          0.0      33.4

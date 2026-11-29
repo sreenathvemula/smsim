@@ -1,0 +1,5 @@
+! Parameter file: case.params
+! Use CY14 Ztor as h4rjb2rrup in Rjb to Rrup conversion
+      f:___a      T:___a      M      Rjb     h     Rrup    F_FF      Rps     k0 numsource       S:___a fds(cm-s):___a fas(cm/s):___a fas(g-s):___a       gsprd           Q   gsprd*Qop
+  2.0200E-01  4.9505E+00  4.200  193.300  7.14  193.432    1.22  193.436 0.0103         2  3.44670E+01  2.8262226E-04  4.5526988E-04  4.640875E-07  3.2817E-03  2.3080E+02  2.8028E-03
+  6.6700E-01  1.4993E+00  4.200  193.300  7.14  193.432    1.22  193.436 0.0103         2  3.44670E+01  2.0978882E-04  3.6846288E-03  3.755993E-06  3.2817E-03  3.8442E+02  2.4004E-03

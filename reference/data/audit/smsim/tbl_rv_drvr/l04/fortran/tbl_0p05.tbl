@@ -1,0 +1,11 @@
+ log psa(cm/s/s), T, damp =   0.0520  0.11
+ Date: 2026/11/29
+ Time Start: 02:36:59.620
+ file with input parameters: case.params         
+ maglow, maghigh, dmag, nmag:
+    5.10  5.10  0.60   1
+ rlow, rhigh, dlogr, ndist:
+     18.3  297.4    1.2   2
+     Rxh logRxh    h       R  logR   f_ff    rmod       5.10 logPSA
+   18.30   1.26  5.1   19.00  1.28    0.00   19.00  7.997E+00  0.903
+  297.40   2.47  5.1  297.44  2.47    0.00  297.44  1.300E-01 -0.886

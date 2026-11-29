@@ -143,6 +143,8 @@ def full_runs(tmp_path_factory):
     for name in FULL_CASES:
         tmp = tmp_path_factory.mktemp(name)
         shutil.copy(CTL / f"{name}.ctl", tmp / "a_ts_drvr.ctl")
+        for f in (FORTRAN / name).glob("*.params"):  # the control file names the params file without a folder
+            shutil.copy(f, tmp / f.name)
         runs[name] = (tmp, example.run(tmp / "a_ts_drvr.ctl", tmp))
     return runs
 

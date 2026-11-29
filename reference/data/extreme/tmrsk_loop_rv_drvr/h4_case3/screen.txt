@@ -1,0 +1,6 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =            1   171.899994    
+! Invalid value of case_h4rjb2rrup; QUITTING

@@ -31,6 +31,7 @@ get_params with tdflag = .false. and leaves rrup = 0, as the Fortran does.
 """
 
 import sys
+from contextlib import ExitStack
 from pathlib import Path
 
 import numpy as np
@@ -44,13 +45,20 @@ from smsim.driver_io import date_lines, index_last_dot, is_blank4, mag_dist_name
 from smsim.params import read_params  # noqa: E402
 from smsim.paramsio import write_params  # noqa: E402
 from smsim.site import kappa_f  # noqa: E402
-from smsim.spectrum import setup_run, smsimfas  # noqa: E402
+from smsim.spectrum import gsprd_freq_side_effects, setup_run, smsimfas  # noqa: E402
 
 _f32 = np.float32
 NPERMAX = 4
 
 
 def run_driver(lines, workdir=".", echo=True):
+    """Run the program on the answers in lines. A Fortran STOP keeps the files with the lines written so far, so the files
+    are closed (and flushed) whatever stops the run."""
+    with ExitStack() as stack:
+        _run_driver(lines, workdir, echo, stack)
+
+
+def _run_driver(lines, workdir, echo, stack):
     con = Console(lines, echo)
     wd = Path(workdir)
     pi = _f32(4.0) * np.arctan(_f32(1.0))  # REAL pi of the program
@@ -73,7 +81,7 @@ def run_driver(lines, workdir=".", echo=True):
     con.prompt(' Enter name of summary file ("Enter" = ' + f_suggest + "):")
     f_sum = con.read_line()[:400]
     f_sum = f_suggest if is_blank4(f_sum) else trim_text(f_sum)
-    nout = open(wd / f_sum, "w")
+    nout = stack.enter_context(open(wd / f_sum, "w"))
 
     def wsum(text=""):
         nout.write(text + "\n")
@@ -154,7 +162,7 @@ def run_driver(lines, workdir=".", echo=True):
         con.prompt(' Enter name of column file for FAS results ("Enter" = ' + f_suggest + "):")
         f_col = con.read_line()[:400]
         f_col = f_suggest if is_blank4(f_col) else trim_text(f_col)
-        ncol = open(wd / f_col, "w")
+        ncol = stack.enter_context(open(wd / f_col, "w"))
         ncol.write(" Parameter file: " + f_params + "\n")
 
         colfds = stem_head("fds:", f_col, 12)
@@ -181,19 +189,25 @@ def run_driver(lines, workdir=".", echo=True):
         date, time_start = date_and_time()
         fds = smsimfas(freq[:nfreq], base)  # iaorins = 1, idva = 0
         fds = fds.astype(_f32)
+        if nfreq > 0:
+            gsprd_freq_side_effects(base)  # spect_amp left r_ref = 1 in COMMON (gsprd option 2) for the next smsimfas
+        last = base  # the run whose spect_scale and const_am0_gsprd values stay in COMMON
         psv = np.zeros((nper, nfreq), dtype=_f32)
         for iper in range(nper):
             perosc = per[iper]
             fosc = _f32(1.0) / perosc
             runosc = setup_run(p, float(amag), float(r), rrup=0.0, iaorins=2, idva=0, fosc=float(fosc), damp=float(damp))
             psv[iper] = smsimfas(freq[:nfreq], runosc).astype(_f32)
+            if nfreq > 0:
+                gsprd_freq_side_effects(runosc)
+            last = runosc
 
         wsum()
         wsum(" *********** NEW R AND M ***********")
         wsum(" Rrup, f_ff, Rps, amag, kappa = "
              + "".join(" " + es_(10, 3, v) for v in (r, f_ff, rmod, amag, kappa_f(float(amag), p))))
-        sc = base.scale
-        wsum("  const=  " + es_(10, 3, base.gs.const))
+        sc = last.scale
+        wsum("  const=  " + es_(10, 3, last.gs.const))  # const of the last smsimfas call (r_ref = 1 after the first)
         if p.numsource in (1, 2, 11):
             wsum("  amag, stress, fa, fb= " + "".join(" " + es_(10, 3, v) for v in (amag, sc.stress, sc.fa, sc.fb)))
         else:

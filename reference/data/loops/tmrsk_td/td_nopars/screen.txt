@@ -1,0 +1,7 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_nopars.ctl
+ Desired summary file: td_nopars.sum
+ ******* PARAMS FILE no_such.params DOES NOT EXIST, QUITTING !!! ******* 

@@ -1,0 +1,229 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Summary file: case.sum
+ Control file: case.ctl
+<comment>
+ Parameter file: case.params
+ nmag, amag_in(1:nmag) = 
+           1   5.09999990    
+ ik0flag =    -1
+
+
+ case_h4rjb2rrup =   2
+
+
+ m1, h1, c1, c2, c3, m2, h2 =   3.750E+00  0.000E+00  0.000E+00  0.000E+00  0.000E+00  7.500E+00  0.000E+00
+
+
+ DEBUG: In read ctl, istressflag, nstress:
+          -1           1
+
+ *** Results computed using tmrsk_loop_rv_drvr ***
+
+ Date: 2026/11/29
+ Time Start: 02:37:06.012
+
+ !Title:
+      audit case 26                                                       
+ !rho, beta, prtitn, rtp, fs:
+   2.93  3.27 0.710 0.55 2.00
+ !spectral shape: source number, pf_a, pd_a, pf_b, pd_b
+ !  (1=Single Corner;2=Joyner;3=A93;...;8=Jena;9=AS00;10=A05;11=Generalized multiplicative 2-corner; 12=Generalized additive 2-corner)
+ !  pf, pd (1-corner spectrum = 1/(1+(f/fc)**pf)**pd; 0.0 otherwise)
+ !  (usual model: pf=2.0,pd=1.0; Butterworth: pf=4.0,pd=0.5)
+ !  (Note: power of high freq decay --> pf*pd)
+ !  NOTE: see a params file for more complete description of parameters
+   7 2.00 1.00 0.00 0.00
+ ! stress specification:  istress_model, scoeff01, scoeff02, scoeff03, scoeff04, scoeff05
+ !  (see params file for meaning of params)
+  2  2.6900E+04 -5.0570E+00  6.5200E-01  0.0000E+00  0.0000E+00
+ ! spectral scaling:  c1_fa, c2_fa, amagc4fa, c1_eps, c2_eps, amagc4eps, mag4eps1
+ !  (fbdfa, amagc for Joyner model, usually 4.0, 7.0)
+ !  (not used for srce 3, but placeholders still needed)
+ !  NOTE: see ofr.params for more complete description of parameters
+  0.000E+00  0.000E+00  0.00  0.000E+00  0.000E+00  0.00 0.00
+ !
+ !finite_fault factor specification:
+DeltaM (0 0 0 0 0 0 0 if a finite-fault factor is not to be used)
+ !
+
+ !    If iflag_f_ff = 1: rps = sqrt(r^2 + f_ff^2))
+ !    If iflag_f_ff = 2: rps =  r + f_ff
+ !   Use rps in the calculations (this variable is called rmod in the code; it should be changed to rps to
+ !   reflect my current preferred terminology.  I do not have time to do this now).
+ !  Specification of the finite-fault factor h:
+ !    If nlines = 1
+ !      log10(f_ff) = c1 + c2*amag
+ !    If nlines = 2
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh
+ !      where Mh is determined by the intersection of the two lines
+ !      (this is computed in the program)
+ !    If nlines = 3
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh-DeltaM/2
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh+DeltaM/2
+ !      log10(f_ff) given by a cubic in amag between the two lines (this
+ !        produces a smooth transition over the magnitude range DeltaM
+ !    If nlines = 999, uses a single equation approximation of the nlines=3 spreading function, as discussed in generalize_boore-thompson_2015_finite-fault_factor.v3.pdf, included in the SMSIM distribution file
+ !    If nlines = 1000, implements Staffords equation, with h_a = c1, h_b = c2, h_g = c3, h_d = c4, and h_e = DeltaM
+           1         999  -1.72000003      0.430000007     -0.405000001      0.234999999      0.947600007    
+     mh_f_ff, m1t_f_ff, m2t_f_ff =   6.74  0.95  0.00
+     c0t_f_ff, c1t_f_ff, c2t_f_ff, c3t_f_ff =   0.000E+00  0.000E+00  0.000E+00  0.000E+00
+ i_gsprd_option =  3
+  r1_dmb_gsprd, pgsprd_r_le_r1_lf, pgsprd_r_le_r1_hf, pgsprd_r_gt_r1, ft1_dmb_gsprd, ft2_dmb_gsprd = 
+  10.00  0.00  0.00  0.00  0.00  0.00
+ gsprd: r_ref, nsegs, (rlow(i), a_s, b_s, m_s(i))  (Usually set r_ref = 1.0 km)
+    1.00
+    3
+     1.00 -9.428E-01  1.000E-01 6.50
+    44.60 -6.258E-01  0.000E+00 6.50
+    62.50 -5.154E-01  1.000E-01 6.50
+ q: fr1, Q0, eta_a, eta_b, eta_g, c_q
+ ******  197.70 0.7504 0.0614 5.4170 3.73
+ source duration: weights of 1/fa, 1/fb
+  0.70 0.30
+ path duration: nknots, (rdur(i), dur(i), slope of last segment
+    2
+     0.0   0.00
+   210.6   3.70
+   4.017E-02
+ site amplification: namps, (famp(i), amp(i))
+    8
+    0.001  1.000
+    0.004  1.000
+    0.018  1.000
+    0.075  1.000
+    0.316  1.000
+    1.335  1.000
+    5.630  1.000
+   23.747  1.000
+ site diminution parameters: fm, akappa, dkappadmag, amagkref
+    0.000  5.142E-02 -6.746E-03 6.51
+ low-cut filter parameters: fcut, nslope
+    0.290  8
+ high-cut filter parameters: 
+   itype_hcfilt
+     0=no high-cut filter (but the other parameters are needed as placeholders)
+     1=raised half cycle of cosine
+     2= quarter cycle of a cosine
+     fhc1, fhc2 (low and high frequency
+     eta_hcfilt (power of cosine)
+           0   11.0000000       26.9799995       1.48699999    
+ parameters for rv calcs: zup, eps_int, amp_cutoff, osc_crrctn
+   10.00  1.000E-05  1.000E-02  0
+
+  Obtain k0 from params file; nk0, k0 =    1 0.0514
+
+ DEBUG: After call get_params: numsource, stressc = 
+           7   0.00000000    
+
+
+ use_stress_from_params_file =  T
+
+nper, nmag, nr, nstress, nk0 =
+           5           1           2           1           1
+
+ Start SKMRT loop
+
+ fup calculated in driver =  2.851E+01
+
+ case_h4rjb2rrup, h4rjb2rrup = 
+           2   6.37724113    
+
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  -1.00000000       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02  -1.00000000       5.09999990       2.20000005       6.74605083       6.74605083       2.97164941       7.37156010       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  -1.00000000       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   0.00000000       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02   0.00000000       5.09999990       2.20000005       6.74605083       6.74605083       2.97164941       7.37156010       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   0.00000000       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.100000001       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02  0.100000001       5.09999990       2.20000005       6.74605083       6.74605083       2.97164941       7.37156010       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.100000001       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.435889930       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02  0.435889930       5.09999990       2.20000005       6.74605083       6.74605083       2.97164941       7.37156010       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.435889930       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   1.90000021       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02   1.90000021       5.09999990       2.20000005       6.74605083       6.74605083       2.97164941       7.37156010       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   1.90000021       5.09999990       7.37156010      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ case_h4rjb2rrup, h4rjb2rrup = 
+           2   6.37724113    
+
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  -1.00000000       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02  -1.00000000       5.09999990       143.000000       143.142136       143.142136       2.97164941       143.172974       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  -1.00000000       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   0.00000000       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02   0.00000000       5.09999990       143.000000       143.142136       143.142136       2.97164941       143.172974       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   0.00000000       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.100000001       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02  0.100000001       5.09999990       143.000000       143.142136       143.142136       2.97164941       143.172974       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.100000001       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.435889930       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02  0.435889930       5.09999990       143.000000       143.142136       143.142136       2.97164941       143.172974       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+  0.435889930       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Before call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   1.90000021       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ damp, perosc, amag, rjb, rrup, r, f_ff, rmod, stress = 
+   1.99999996E-02   1.90000021       5.09999990       143.000000       143.142136       143.142136       2.97164941       143.172974       197.554016    
+
+ After call to core: perosc, amag, rmod, stress_in, stressc, akappa, fup = 
+   1.90000021       5.09999990       143.172974      -99.9000015       0.00000000       5.14199995E-02   28.5078011    
+
+ Total elapsed time (sec):   1.562E-02

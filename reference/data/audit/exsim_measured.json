@@ -1,0 +1,142 @@
+{
+ "exact-vs-fortran": {
+  "acc": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "distances_psa": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "h_f0": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "husid": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "hypo_info": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "parameters": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "psa_fs": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "times": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  }
+ },
+ "fast-vs-fortran": {
+  "acc": {
+   "units": 0.0,
+   "peak": 3.649635036495948e-05,
+   "rel": 0.0
+  },
+  "distances_psa": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "h_f0": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "husid": {
+   "units": 0.0,
+   "peak": 1.0000000000065512e-05,
+   "rel": 0.0
+  },
+  "hypo_info": {
+   "units": 1.000000000000023,
+   "peak": 0.0,
+   "rel": 0.002808988764045009
+  },
+  "parameters": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "psa_fs": {
+   "units": 10.000000000003062,
+   "peak": 0.0,
+   "rel": 0.00018488389291530585
+  },
+  "times": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  }
+ },
+ "fast-vs-exact": {
+  "acc": {
+   "units": 0.0,
+   "peak": 3.649635036495948e-05,
+   "rel": 0.0
+  },
+  "distances_psa": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "h_f0": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "husid": {
+   "units": 0.0,
+   "peak": 1.0000000000065512e-05,
+   "rel": 0.0
+  },
+  "hypo_info": {
+   "units": 1.000000000000023,
+   "peak": 0.0,
+   "rel": 0.002808988764045009
+  },
+  "parameters": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  },
+  "psa_fs": {
+   "units": 10.000000000003062,
+   "peak": 0.0,
+   "rel": 0.00018488389291530585
+  },
+  "times": {
+   "units": 0.0,
+   "peak": 0.0,
+   "rel": 0.0
+  }
+ },
+ "pulse cause": {
+  "float32 against float64 MavroPapa": {
+   "units": 0.0,
+   "peak": 3.90853360872997e-05,
+   "rel": 111.25466147820148
+  }
+ },
+ "float32 FORK cause": {
+  "fa fast against exact, float32 and float64 FORK": {
+   "units": 0.0002505731775975238,
+   "peak": 0.0001219161055944371,
+   "rel": 0.4865489066441958
+  }
+ }
+}

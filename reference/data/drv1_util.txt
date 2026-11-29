@@ -1,0 +1,33 @@
+trim   3 |abc|
+trim   5 |a b c|
+trim   0 ||
+trim   1 |x|
+trim   8 |tab lead|
+trim   3 |abc|
+trim  10 |two  words|
+trim   1 |z|
+upstr |HELLO WORLD 123               |
+upstr |ABC-XYZ_ABC                   |
+upstr |ALREADY UPPER                 |
+upstr |A1B2C3 D4E5                   |
+timediff 000000.000 000000.000  0.000000000E+000
+timediff 101530.250 101612.750  4.250000000E+001
+timediff 235959.999 235959.999  0.000000000E+000
+timediff 120000.000 123045.125  1.845125000E+003
+timediff 090000.500 090103.000  6.250000000E+001
+timediff 000000.000 235959.999  8.640000000E+004
+skip  3
+comment |! comment one|
+comment || indented bar|
+comment |!|
+next |data line|
+skip  1
+comment |first line is always taken|
+next |data|
+skip  3
+comment |! leading blank then bang|
+comment |!x|
+comment ||y|
+next ||
+lun  97
+lun  99

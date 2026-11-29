@@ -34,6 +34,7 @@ series. Unlike gm_td, fs_td writes no SD_sims.out.
 """
 
 import sys
+from contextlib import ExitStack
 from pathlib import Path
 
 import numpy as np
@@ -50,12 +51,22 @@ from smsim.params import read_params  # noqa: E402
 from smsim.paramsio import write_params  # noqa: E402
 from smsim.site import kappa_f  # noqa: E402
 from smsim.spectrum import setup_run  # noqa: E402
+from smsim.unitfiles import FortranUnits  # noqa: E402
 from smsim.window import get_npts_for_td_calcs  # noqa: E402
 
 _f32 = np.float32
 
 
 def run_driver(lines, workdir=".", echo=True):
+    """Run the program on the answers in lines. A Fortran STOP keeps the files with the lines written so far, so the files
+    are closed (and flushed) whatever stops the run."""
+    with ExitStack() as stack:
+        _run_driver(lines, workdir, echo, stack)
+
+
+def _run_driver(lines, workdir, echo, stack):
+    units = FortranUnits()  # the units of the Fortran run: the time-series file is never closed (smsim.unitfiles)
+    stack.callback(units.finish)
     con = Console(lines, echo)
     wd = Path(workdir)
     twopi = _f32(TWOPI)
@@ -80,7 +91,8 @@ def run_driver(lines, workdir=".", echo=True):
     con.prompt(' Enter name of summary file ("Enter" = ' + f_suggest + "):")
     f_out = con.read_line()[:2200]
     f_out = f_suggest if is_blank4(f_out) else trim_text(f_out)
-    nout = open(wd / f_out, "w")
+    nout = stack.enter_context(open(wd / f_out, "w"))
+    u_nout = units.open_unit()
 
     def wsum(text=""):
         nout.write(text + "\n")
@@ -148,7 +160,8 @@ def run_driver(lines, workdir=".", echo=True):
             con.prompt(' Enter name of column file to contain response spectra: ("Enter" = ' + f_suggest + "):")
             f_col = con.read_line()[:80]
             f_col = f_suggest if is_blank4(f_col) else trim_text(f_col)
-            ncol = open(wd / f_col, "w")
+            ncol = stack.enter_context(open(wd / f_col, "w"))
+            u_ncol = units.open_unit()
             ncol.write(" Program file: FAS_TD_DRVR\n")
             ncol.write(" Parameter file: " + f_params + "\n")
             colsd = stem_head("sd:", f_col, 11, last_dot=True)
@@ -165,7 +178,8 @@ def run_driver(lines, workdir=".", echo=True):
                     con.prompt(" Enter name of column file to contain pga, pgv, pgd: (cr = " + f_suggest + "):")
                     f_pavd = con.read_line()[:80]
                     f_pavd = f_suggest if is_blank4(f_pavd) else trim_text(f_pavd)
-                    npavd = open(wd / f_pavd, "w")
+                    npavd = stack.enter_context(open(wd / f_pavd, "w"))
+                    u_npavd = units.open_unit()
                     tl, th = per[0], per[nper - 1]
                     tdiv = (th / tl) ** _f32(0.25)
                     t_pga = [tl, tl * tdiv]
@@ -192,10 +206,11 @@ def run_driver(lines, workdir=".", echo=True):
         date, time_start = date_and_time()
         grid = get_npts_for_td_calcs(p, run)
         res = fs_td(p, run, grid, per[:nper], damp, psvcalc == "Y", nacc_save, p.nsims, f_params, con, wd)
+        units.close_unit(units.open_unit())  # fs_td opens and closes the file of Fourier spectra
 
         dt = _f32(p.dt)
         if save_avd == "Y":
-            with open(wd / f_avd, "w") as nuacc:
+            with units.series_file(units.open_unit(), wd / f_avd) as nuacc:  # never closed in Fortran
                 write_avd_series(nuacc, res.acc_save, res.vel_save, res.dis_save, grid.npw2, dt)
 
         nsims = p.nsims
@@ -241,6 +256,7 @@ def run_driver(lines, workdir=".", echo=True):
                            + "   " + es_(10, 3, psv) + "   " + es_(10, 3, w * psv) + "      "
                            + es_(10, 3, w * psv / _f32(981.0)) + "       " + es_(10, 3, sem) + "\n")
             ncol.close()
+            units.close_unit(u_ncol)
             if write_avd == "Y":
                 pgd, pgv, pga = res.pgdsim, res.pgvsim, res.pgasim
                 for i in range(2):
@@ -250,6 +266,7 @@ def run_driver(lines, workdir=".", echo=True):
                     npavd.write("".join(" " + f_(7, 3, t) + " " + es_(10, 3, a) + " " + es_(10, 3, b) + " "
                                         + es_(10, 3, c) for t, a, b, c in parts) + "\n")
                 npavd.close()
+                units.close_unit(u_npavd)
 
         wsum()
         date, time_stop = date_and_time()
@@ -262,6 +279,7 @@ def run_driver(lines, workdir=".", echo=True):
         if is_blank4(buf) or buf[:1] in ("n", "N"):
             break
     nout.close()
+    units.close_unit(u_nout)
 
 
 def main(argv):

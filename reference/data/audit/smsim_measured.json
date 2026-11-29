@@ -1,0 +1,146 @@
+{
+ "fast-vs-fortran a_ts_drvr": {
+  "n_files": 90,
+  "max_rel": 3.822776100001704e-05,
+  "at": "c27/smc_00001.smc",
+  "max_ulps": 0.0
+ },
+ "fast-vs-fortran gm_rv_drvr": {
+  "n_files": 95,
+  "max_rel": 0.8140243902439026,
+  "at": "l05/case.gmrv.sum",
+  "max_ulps": 18031.999999999978
+ },
+ "fast-vs-fortran gm_td_drvr": {
+  "n_files": 122,
+  "max_rel": 0.0036968576709795163,
+  "at": "c23/case.gmtd.sum",
+  "max_ulps": 11.99999999999951
+ },
+ "fast-vs-fortran tbl_rv_drvr": {
+  "n_files": 113,
+  "max_rel": 0.013794833207925804,
+  "at": "l01/tbl_0p21.tbl",
+  "max_ulps": 55.000000000000185
+ },
+ "fast-vs-fortran fas_drvr": {
+  "n_files": 75,
+  "max_rel": 0.0,
+  "at": "c00/fas.col",
+  "max_ulps": 1.0000000000699554
+ },
+ "fast-vs-fortran fas_td_drvr": {
+  "n_files": 140,
+  "max_rel": 0.0277777777777777,
+  "at": "c16/case.fas_td_drvr.sum",
+  "max_ulps": 158.999999999999
+ },
+ "fast-vs-exact a_ts_drvr": {
+  "n_files": 90,
+  "max_rel": 3.822776100001704e-05,
+  "at": "c27/smc_00001.smc",
+  "max_ulps": 0.0
+ },
+ "fast-vs-exact gm_rv_drvr": {
+  "n_files": 95,
+  "max_rel": 0.8140243902439026,
+  "at": "l05/case.gmrv.sum",
+  "max_ulps": 18031.999999999978
+ },
+ "fast-vs-exact gm_td_drvr": {
+  "n_files": 122,
+  "max_rel": 0.0036968576709795163,
+  "at": "c23/case.gmtd.sum",
+  "max_ulps": 11.99999999999951
+ },
+ "fast-vs-exact tbl_rv_drvr": {
+  "n_files": 113,
+  "max_rel": 0.013794833207925804,
+  "at": "l01/tbl_0p21.tbl",
+  "max_ulps": 55.000000000000185
+ },
+ "fast-vs-exact fas_drvr": {
+  "n_files": 75,
+  "max_rel": 0.0,
+  "at": "c00/fas.col",
+  "max_ulps": 1.0000000000699554
+ },
+ "fast-vs-exact fas_td_drvr": {
+  "n_files": 140,
+  "max_rel": 0.0277777777777777,
+  "at": "c16/case.fas_td_drvr.sum",
+  "max_ulps": 158.999999999999
+ },
+ "fast-vs-fortran tmrsk_loop_rv_drvr": {
+  "n_files": 72,
+  "max_rel": 1.0,
+  "at": "l03/case.col",
+  "max_ulps": 469624.0000000002
+ },
+ "fast-vs-fortran tmrsk_loop_td_drvr": {
+  "n_files": 90,
+  "max_rel": 7.611756902149488e-06,
+  "at": "c21/SD_sims.out",
+  "max_ulps": 54.999999998806004
+ },
+ "fast-vs-fortran tsk_loop_rv": {
+  "n_files": 72,
+  "max_rel": 0.5,
+  "at": "l05/case.col",
+  "max_ulps": 199781.99999999974
+ },
+ "fast-vs-fortran fmrsk_loop_fas_drvr": {
+  "n_files": 60,
+  "max_rel": 2.6187112154233036e-06,
+  "at": "c25/case.col",
+  "max_ulps": 248.999999996656
+ },
+ "fast-with-reference-moments-vs-fortran gm_rv_drvr": {
+  "n_files": 95,
+  "max_rel": 0.0008899964400142209,
+  "at": "c29/case.gmrv.sum",
+  "max_ulps": 7.000000000000339
+ },
+ "fast-with-reference-moments-vs-fortran tbl_rv_drvr": {
+  "n_files": 113,
+  "max_rel": 0.0,
+  "at": "c00/tbl.sum",
+  "max_ulps": 0.0
+ },
+ "fast-with-reference-moments-vs-fortran tmrsk_loop_rv_drvr": {
+  "n_files": 72,
+  "max_rel": 0.0006559527714003869,
+  "at": "c03/case.col",
+  "max_ulps": 18.999999999991246
+ },
+ "fast-with-reference-moments-vs-fortran tsk_loop_rv": {
+  "n_files": 72,
+  "max_rel": 0.0006565988181220551,
+  "at": "c20/case.col",
+  "max_ulps": 6.0000000004833955
+ },
+ "fast-vs-exact tmrsk_loop_rv_drvr": {
+  "n_files": 72,
+  "max_rel": 1.0,
+  "at": "l03/case.col",
+  "max_ulps": 469624.0000000002
+ },
+ "fast-vs-exact tmrsk_loop_td_drvr": {
+  "n_files": 90,
+  "max_rel": 7.611756902149488e-06,
+  "at": "c21/SD_sims.out",
+  "max_ulps": 54.999999998806004
+ },
+ "fast-vs-exact tsk_loop_rv": {
+  "n_files": 72,
+  "max_rel": 0.5,
+  "at": "l05/case.col",
+  "max_ulps": 199781.99999999974
+ },
+ "fast-vs-exact fmrsk_loop_fas_drvr": {
+  "n_files": 60,
+  "max_rel": 2.6187112154233036e-06,
+  "at": "c25/case.col",
+  "max_ulps": 248.999999996656
+ }
+}

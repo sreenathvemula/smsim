@@ -1,0 +1,8 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_badperlog.ctl
+ Desired summary file: td_badperlog.sum
+ params file: ena_td5.params
+  per_start <= 0.0, which is not allowed--pga and pgv are always computed; QUITTING

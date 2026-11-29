@@ -22,7 +22,7 @@ from pathlib import Path
 import pytest
 
 from _cmp import compare_text
-from _ref import REF
+from _ref import REF, stage_ena_rv_params
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "examples"))
 import gm_rv_drvr  # noqa: E402
@@ -32,8 +32,10 @@ FORTRAN = REF / "gmrv_fortran"
 
 
 def run_python(name, tmp_path):
-    shutil.copy(REF / "ena_abs_pars.params", tmp_path / "ena.v2.test.params")  # a file name with several dots
+    stage_ena_rv_params(tmp_path)  # a file name with several dots, and the pars files it names (as in the Fortran run folder)
     lines = (CTL / f"{name}.ctl").read_text().splitlines()
+    if name == "long_names":  # the params file of 93 characters named in the control file
+        stage_ena_rv_params(tmp_path, name=lines[1].strip())
     gm_rv_drvr.run_driver(lines, workdir=tmp_path, echo=False)
 
 
@@ -52,6 +54,7 @@ def python_run(tmp_path_factory):
     return get
 
 
+STEM = "ena.long_params_file_name." + "n" * 60
 CASES = {
     "ind": ["ind.sum", "ind_m5.col", "ind_m6.col"],
     "logsp": ["logsp.sum", "logsp_m6.col", "logsp_m6_pavd.col", "logsp_m5.col", "logsp_m5_pavd.col"],
@@ -62,6 +65,9 @@ CASES = {
     "dots": ["ena.v2.test.gmrv.sum", "ena.v2.test.m5.00r005.4_rs.rv.col", "ena.v2.test.m5.00r050.0_rs.rv.col",
              "ena.v2.test.m6.00r300.1_rs.rv.col", "ena.v2.test.m6.00r02000_rs.rv.col",
              "ena.v2.test.m5.00r12000_rs.rv.col"],
+    # a params file name of 93 characters: the default column file name has 108 characters (the file names of the first
+    # version of this test were absolute paths of about that length, which a relative name now replaces)
+    "long_names": [STEM + ".gmrv.sum", STEM + ".m5.00r005.4_rs.rv.col"],
     # the params file name is asked again after a missing file; default names including the pga file
     "retry": ["retry.sum", "ena.v2.test.m6.00r020.8_rs.rv.col", "ena.v2.test.m6.00r020.8_pavd.rv.col"],
 }

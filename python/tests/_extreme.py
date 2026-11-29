@@ -36,6 +36,7 @@ sys.path.insert(0, str(ROOT / "python"))
 sys.path.insert(0, str(EXAMPLES))
 
 from smsim.fortran_io import FortranStop  # noqa: E402
+from _paths import ref_bytes, ref_names  # noqa: E402
 
 TIMING = ("Date:", "Time Start:", "Time Stop:", "Elapsed time", "Total elapsed time")
 INPUTS = {"x.ctl", "screen.txt", "exit.txt"}
@@ -74,7 +75,7 @@ class Fortran:
 def fortran(prog, name):
     d = DATA / prog / name
     params = dict(manifest(prog))[name]
-    files = {f.name: f.read_bytes() for f in d.iterdir() if f.name not in INPUTS and f.name not in params}
+    files = {n: ref_bytes(d / n) for n in ref_names(d) if n not in INPUTS and n not in params}
     return Fortran(int(d.joinpath("exit.txt").read_text().strip()), d.joinpath("screen.txt").read_text(errors="replace"), files)
 
 
@@ -93,6 +94,8 @@ def run_python(prog, name, tmp, runner):
     shutil.copy(src / "x.ctl", tmp / "x.ctl")
     for p in dict(manifest(prog))[name]:
         shutil.copy(HARNESS / "params" / p, tmp / p)
+    for f in (ROOT / "reference" / "data" / "smsim_inputs" / "run_ena").glob("*.pars"):  # the params files name them without a folder
+        shutil.copy(f, tmp / f.name)
     buf = io.StringIO()
     exc = None
     cwd = os.getcwd()
@@ -123,7 +126,7 @@ def run_python(prog, name, tmp, runner):
         kind = "input_error"
     else:
         kind = "other"
-    files = {f.name: f.read_bytes() for f in tmp.iterdir() if f.name not in INPUTS and not f.name.endswith(".params")}
+    files = {f.name: f.read_bytes() for f in tmp.iterdir() if f.name not in INPUTS and not f.name.endswith((".params", ".pars"))}
     return Result(kind, exc, buf.getvalue(), tmp, files)
 
 

@@ -1,0 +1,12 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_ofr.ctl
+ Desired summary file: td_ofr.sum
+ params file: ofr_td3.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       25.0000000       25.0000000       0.00000000       25.0000000       120.000000       2.99999993E-02
+
++ Compute accelerogram #    1 of    3 and rs at    1 periods.
++ Compute accelerogram #    2 of    3 and rs at    1 periods.
++ Compute accelerogram #    3 of    3 and rs at    1 periods.

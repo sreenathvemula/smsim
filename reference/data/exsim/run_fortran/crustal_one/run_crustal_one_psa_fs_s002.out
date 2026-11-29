@@ -1,0 +1,27 @@
+**********************************************
+*******  Average PSA and Fourier spectrum over      2 simulations and     2 hypocenters *******
+*******     Site #   2
+damping:   5%
+   8 samples
+Mag.                               =     5.60
+Type of site location (1=lat,long; 2=R,Az; 3=N,E): 2
+Site coordinates:   4.000E+01  9.000E+01
+depth                              =     1.00
+distance from fault origin to site =    40.00
+azimuth from fault origin to site  =    90.00
+fault Dis.(km)                     =    38.26
+Input Parameters file =  run_crustal_one_parameters.out                                                                                          
+ data format: (1x,f10.3, 1p, 1x,e11.4, 5x,e11.4, 2x,e11.4, 1x,e11.4)
+   freq(Hz)     per(s) FAS(cm/sec) avgPSA(cm/s**2) avgPSV(cm/s)   avgSD(cm)        minY        maxY
+     -1.000        NaN         NaN             NaN   4.5612E-01         NaN
+    999.900      0.000         NaN      1.5159E+01          NaN         NaN  1.3484E+01  1.4561E+01
+      0.200      5.000  1.7311E-01      2.1471E-01   1.7086E-01  1.3597E-01
+      0.386      2.590  3.4073E-01      8.1804E-01   3.3717E-01  1.3897E-01
+      0.746      1.341  9.0537E-01      3.2574E+00   6.9540E-01  1.4846E-01
+      1.439      0.695  1.0571E+00      6.9489E+00   7.6836E-01  8.4959E-02
+      2.779      0.360  1.1652E+00      1.1922E+01   6.8276E-01  3.9102E-02
+      5.365      0.186  1.3478E+00      2.0900E+01   6.1997E-01  1.8390E-02
+     10.359      0.097  1.2542E+00      3.0424E+01   4.6744E-01  7.1818E-03
+     20.000      0.050  6.5884E-01      3.3966E+01   2.7029E-01  2.1509E-03
+
+

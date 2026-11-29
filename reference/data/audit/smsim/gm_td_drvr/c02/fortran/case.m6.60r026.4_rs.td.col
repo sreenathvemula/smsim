@@ -1,0 +1,4 @@
+ Parameter file: case.params
+  damp      per     freq      M       R    F_FF    Rmod numsource  stress  sd:case____ psv:case____ psa:case____ sem/psv:case____  sdgm:case____ psvgm:case____ psagm:case____ sem_psvgm:case____
+ 0.010   0.2590    3.861  6.600   26.40    0.00   26.40        13    0.00    2.392E-01    5.802E+00    1.408E+02        3.633E-02      2.390E-01      5.799E+00      1.407E+02          1.037E+00
+ 0.010   5.1660    0.194  6.600   26.40    0.00   26.40        13    0.00    2.254E+00    2.742E+00    3.335E+00        2.751E-02      2.254E+00      2.741E+00      3.334E+00          1.028E+00

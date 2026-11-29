@@ -1,0 +1,13 @@
+**********************************************
+*******  Husid Time Series ************
+*** Site #   2
+*** trial    1
+Input Parameters file =  run_dt_1e5_parameters.out                                                                                               
+     0 samples
+dt: ****** sec
+data format: (1x,f8.3,1p,2x,e11.4)
+ Arias intensity =  -1.011E-32
+ 75%-5% duration =   0.000E+00
+fault Dis.(km)=   38.67
+Hypo  Dis.(km)=   39.00
+     time       husid

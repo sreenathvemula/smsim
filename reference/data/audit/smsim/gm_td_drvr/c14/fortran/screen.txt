@@ -1,0 +1,35 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = case.gmtd.sum):
+ Compute response spectra? (y/n): 
+ amag: 
+ dist: 
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    5)? 
+    Enter file name for time series ("Enter" = case.m3.90r005.2_avd.td.col):
+
++ Compute accelerogram #    1 of    5 and rs at    0 periods.
++ Compute accelerogram #    2 of    5 and rs at    0 periods.
++ Compute accelerogram #    3 of    5 and rs at    0 periods.
++ Compute accelerogram #    4 of    5 and rs at    0 periods.
++ Compute accelerogram #    5 of    5 and rs at    0 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    5)? 
+    Enter file name for time series ("Enter" = case.m7.20r053.4_avd.td.col):
+
++ Compute accelerogram #    1 of    5 and rs at    0 periods.
++ Compute accelerogram #    2 of    5 and rs at    0 periods.
++ Compute accelerogram #    3 of    5 and rs at    0 periods.
++ Compute accelerogram #    4 of    5 and rs at    0 periods.
++ Compute accelerogram #    5 of    5 and rs at    0 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 

@@ -1,0 +1,6 @@
+ Output of program ratios_from_rv_td_loop_drvr:
+   Control file = r_skip_more.ctl
+   Output file = r_skip_more.out
+ Relative accuracy of periods for equality =   1.000E-03
+   Input file 1 = rv_less_a.col
+   Input file 2 = rv_less_b.col

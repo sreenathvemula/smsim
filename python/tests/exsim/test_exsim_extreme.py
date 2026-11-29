@@ -36,6 +36,7 @@ from pathlib import Path
 import pytest
 
 from _exrun import tokens
+from _paths import ref_names, ref_text
 from exsim.params import read_params
 from exsim.simulate import run_exsim
 
@@ -169,10 +170,10 @@ def test_extreme_case(label):
         from smsim.fortran_io import FortranStop, FortranValueError
         assert isinstance(err, (FortranStop, FortranValueError)), f"{label}: unexpected {err!r}"
 
-    ref_files = sorted(f.name for f in ref.iterdir() if f.name not in ("screen.txt", "status.txt", "chk.txt"))
+    ref_files = sorted(n for n in ref_names(ref) if n not in ("screen.txt", "status.txt", "chk.txt"))
     got_files = written_files(work, inputs)
     assert got_files == ref_files, f"{label}: files written: Python {got_files}, Fortran {ref_files}"
     for name in ref_files:
-        want = tokens((ref / name).read_text(encoding="latin-1"), TIME_LINE)
+        want = tokens(ref_text(ref / name, encoding="latin-1"), TIME_LINE)
         got = tokens((work / name).read_text(encoding="latin-1"), TIME_LINE)
         compare(got, want, f"{label}/{name}")

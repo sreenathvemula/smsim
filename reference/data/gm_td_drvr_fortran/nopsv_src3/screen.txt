@@ -1,0 +1,27 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = ena_src3.gmtd.sum):
+ Compute response spectra? (y/n): 
+ amag: 
+ dist: 
+ Save acc & vel time series? (y/n): 
+
++ Compute accelerogram #    1 of    3 and rs at    0 periods.
++ Compute accelerogram #    2 of    3 and rs at    0 periods.
++ Compute accelerogram #    3 of    3 and rs at    0 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Save acc & vel time series? (y/n): 
+
++ Compute accelerogram #    1 of    3 and rs at    0 periods.
++ Compute accelerogram #    2 of    3 and rs at    0 periods.
++ Compute accelerogram #    3 of    3 and rs at    0 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 

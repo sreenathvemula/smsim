@@ -1,0 +1,6 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = TSKfromLoop.MRfromFile.rv_drvr.ctl; ctl-brk to quit): 
+ The control file has the wrong date (03/03/23); the proper date is 03/02/23
+ STOP!

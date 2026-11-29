@@ -1,0 +1,3 @@
+ Enter name of control file (Enter = crustal_amps_interpolate.ctl; ctl-brk to quit): 
+  Working on file amps_c.txt
+   namps =           30

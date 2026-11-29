@@ -1,0 +1,5 @@
+ Parameter file: ena_td5.params
+! No Rjb to Rrup conversion
+  damp      T:_mrs      F:_mrs      M     Rjb     h    Rrup    F_FF     Rps     k0 numsource   S:_mrs  gmim_dk80(g) gmim_dk80(cgs)
+ 0.050 -1.0000E+00 -1.0000E+00  5.500   15.00  0.00   15.00    3.45   15.39 0.0200         1   171.90  3.961859E+00   3.961859E+00
+ 0.050 0.00000E+00 9.99990E+02  5.500   15.00  0.00   15.00    3.45   15.39 0.0200         1   171.90  9.338113E-02   9.160689E+01

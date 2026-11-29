@@ -1,0 +1,22 @@
+At line 203 of file reference/harness/build/smsim_src/a_ts_drvr.for (unit = 99, file = 'x.ctl')
+Fortran runtime error: Read past ENDFILE record
+
+Error termination. Backtrace:
+#0  0x5e2e842e in list_formatted_read_scalar
+	at ../../../libgfortran/io/list_read.c:2554
+#1  0x5e230a3b in wrap_scalar_transfer
+	at ../../../libgfortran/io/transfer.c:2659
+#2  0x94c7b785 in ???
+#3  0x94c7dd90 in ???
+#4  0x94c612fd in __tmainCRTStartup
+	at crt/crtexe.c:267
+#5  0x94c61415 in mainCRTStartup
+	at crt/crtexe.c:188
+#6  0x1f4cdda6 in ???
+#7  0x20c99c5b in ???
+#8  0xffffffff in ???
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+Enter name of control file (cr = a_ts_drvr.ctl; ctl_brk to quit):  amag    r =
+  5.00   20.00

@@ -1,0 +1,24 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = case.gmtd.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping, perlow, perhigh, nper: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m4.90r005.0_rs.td.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file for to contain pga, pgv, pgd ("Enter" = case.m4.90r004.3_pavd.td.col):
+  tl, th, tdiv, t_pgd(1,2)=  0.150999993       8.75000000       2.75903869       3.17139435       8.75000000    
+ Save acc & vel time series? (y/n): 
+
++ Compute accelerogram #    1 of    2 and rs at   11 periods.
++ Compute accelerogram #    2 of    2 and rs at   11 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 

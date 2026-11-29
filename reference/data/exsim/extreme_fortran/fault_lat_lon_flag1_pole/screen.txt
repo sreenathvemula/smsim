@@ -1,0 +1,13 @@
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+  amag, stress =    5.59999990       120.000000    
+ Working on Site #           1   89.0000000       10.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           7  -143.443436       4.00000000       0.00000000       0.00000000      -6.27510963E-05
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+ Working on Site #           2  -89.0000000       170.000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           7  -25676.3750       4.00000000       0.00000000       0.00000000      -1.06676854E-03
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL

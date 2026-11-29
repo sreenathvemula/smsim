@@ -1,0 +1,28 @@
+         modeling parameters     
+Fault Strike              =     0.00
+Fault dip                 =    90.00
+Fault depth to upper edge =     0.00
+Fault Length              =    29.40
+Fault Width               =     9.00
+FaultLat                  =     0.00
+FaultLon                  =     0.00
+For site   1 siteLocation coordinates 1&2 =     14.70     2.50
+For site   2 siteLocation coordinates 1&2 =     31.90     0.00
+No.of subs along strike   =       19
+No.of subs along dip      =        6
+subfault length           =     1.55
+subfault width            =     1.50
+-----------------------------------------------
+Mag.                      =     7.00
+-----------------------------------------------
+stress parameter (bars)   =   140.00
+-----------------------------------------------
+ qr1, s1, ft1, ft2, fr2, qr2, s2, c_q = 
+   1000.00000       0.00000000       1.42420006       1.42420006       1.00000000       893.000000      0.319999993       3.70000005    
+ fq = 
+   10.0000000    
+-----------------------------------------------
+ i, nsprd_segs, r_ref, rlow, a_s, b_s, m_s
+           1           3   1.00000000       1.00000000      -1.29999995       0.00000000       6.50000000    
+           2           3   1.00000000       70.0000000      0.200000003       0.00000000       6.50000000    
+           3           3   1.00000000       140.000000     -0.500000000       0.00000000       6.50000000    

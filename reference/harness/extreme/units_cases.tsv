@@ -1,0 +1,1156 @@
+spect_base_Mm1p0_R0p0	td	spect base -1.0 0.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_Mm1p0_R0p001	td	spect base -1.0 0.001 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_Mm1p0_R1p0	td	spect base -1.0 1.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_Mm1p0_R100000p0	td	spect base -1.0 100000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_Mm1p0_Rm5p0	td	spect base -1.0 -5.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M0p0_R0p0	td	spect base 0.0 0.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M0p0_R0p001	td	spect base 0.0 0.001 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M0p0_R1p0	td	spect base 0.0 1.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M0p0_R100000p0	td	spect base 0.0 100000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M0p0_Rm5p0	td	spect base 0.0 -5.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M9p5_R0p0	td	spect base 9.5 0.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M9p5_R0p001	td	spect base 9.5 0.001 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M9p5_R1p0	td	spect base 9.5 1.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M9p5_R100000p0	td	spect base 9.5 100000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M9p5_Rm5p0	td	spect base 9.5 -5.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M10p0_R0p0	td	spect base 10.0 0.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M10p0_R0p001	td	spect base 10.0 0.001 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M10p0_R1p0	td	spect base 10.0 1.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M10p0_R100000p0	td	spect base 10.0 100000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M10p0_Rm5p0	td	spect base 10.0 -5.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base	td	spect base 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_base_M9_R1e3	td	spect base 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_lo	td	spect stress_lo 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_lo_M9_R1e3	td	spect stress_lo 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_hi	td	spect stress_hi 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_hi_M9_R1e3	td	spect stress_hi 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_0	td	spect stress_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_0_M9_R1e3	td	spect stress_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_neg	td	spect stress_neg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_neg_M9_R1e3	td	spect stress_neg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_dm5	td	spect stress_dm5 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_stress_dm5_M9_R1e3	td	spect stress_dm5 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_0	td	spect kappa_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_0_M9_R1e3	td	spect kappa_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_1	td	spect kappa_1 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_1_M9_R1e3	td	spect kappa_1 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_neg	td	spect kappa_neg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_neg_M9_R1e3	td	spect kappa_neg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_dk	td	spect kappa_dk 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_kappa_dk_M9_R1e3	td	spect kappa_dk 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fmax_tiny	td	spect fmax_tiny 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fmax_tiny_M9_R1e3	td	spect fmax_tiny 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fmax_kappa	td	spect fmax_kappa 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fmax_kappa_M9_R1e3	td	spect fmax_kappa 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_tiny	td	spect q_tiny 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_tiny_M9_R1e3	td	spect q_tiny 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_huge	td	spect q_huge 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_huge_M9_R1e3	td	spect q_huge 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_zero	td	spect q_zero 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_zero_M9_R1e3	td	spect q_zero 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_s0	td	spect q_s0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_s0_M9_R1e3	td	spect q_s0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_s5	td	spect q_s5 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_s5_M9_R1e3	td	spect q_s5 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_cq0	td	spect q_cq0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_q_cq0_M9_R1e3	td	spect q_cq0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_q0_tiny	td	spect qs_q0_tiny 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_q0_tiny_M9_R1e3	td	spect qs_q0_tiny 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_q0_huge	td	spect qs_q0_huge 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_q0_huge_M9_R1e3	td	spect qs_q0_huge 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_eta0	td	spect qs_eta0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_eta0_M9_R1e3	td	spect qs_eta0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_eta2	td	spect qs_eta2 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_eta2_M9_R1e3	td	spect qs_eta2 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_eta_big	td	spect qs_eta_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_qs_eta_big_M9_R1e3	td	spect qs_eta_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_0	td	spect gs_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_0_M9_R1e3	td	spect gs_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_m3	td	spect gs_m3 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_m3_M9_R1e3	td	spect gs_m3 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_p2	td	spect gs_p2 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_p2_M9_R1e3	td	spect gs_p2 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_rref0	td	spect gs_rref0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_rref0_M9_R1e3	td	spect gs_rref0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_rref_big	td	spect gs_rref_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_rref_big_M9_R1e3	td	spect gs_rref_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_1seg	td	spect gs_1seg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_1seg_M9_R1e3	td	spect gs_1seg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_rlow_big	td	spect gs_rlow_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_rlow_big_M9_R1e3	td	spect gs_rlow_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_m_dep	td	spect gs_m_dep 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gs_m_dep_M9_R1e3	td	spect gs_m_dep 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_rho_lo	td	spect rho_lo 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_rho_lo_M9_R1e3	td	spect rho_lo 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_rho_hi	td	spect rho_hi 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_rho_hi_M9_R1e3	td	spect rho_hi 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_rho_0	td	spect rho_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_rho_0_M9_R1e3	td	spect rho_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_beta_lo	td	spect beta_lo 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_beta_lo_M9_R1e3	td	spect beta_lo 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_beta_hi	td	spect beta_hi 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_beta_hi_M9_R1e3	td	spect beta_hi 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_beta_0	td	spect beta_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_beta_0_M9_R1e3	td	spect beta_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_prtitn_0	td	spect prtitn_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_prtitn_0_M9_R1e3	td	spect prtitn_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_radpat_0	td	spect radpat_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_radpat_0_M9_R1e3	td	spect radpat_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fs_0	td	spect fs_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fs_0_M9_R1e3	td	spect fs_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_ones	td	spect amp_ones 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_ones_M9_R1e3	td	spect amp_ones 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_zeros	td	spect amp_zeros 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_zeros_M9_R1e3	td	spect amp_zeros 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_single	td	spect amp_single 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_single_M9_R1e3	td	spect amp_single 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_single0	td	spect amp_single0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_single0_M9_R1e3	td	spect amp_single0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_narrow	td	spect amp_narrow 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_narrow_M9_R1e3	td	spect amp_narrow 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_neg	td	spect amp_neg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_neg_M9_R1e3	td	spect amp_neg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_f0	td	spect amp_f0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_f0_M9_R1e3	td	spect amp_f0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_big	td	spect amp_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_amp_big_M9_R1e3	td	spect amp_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_above_hcut	td	spect fcut_above_hcut 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_above_hcut_M9_R1e3	td	spect fcut_above_hcut 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_hc_cross	td	spect fcut_hc_cross 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_hc_cross_M9_R1e3	td	spect fcut_hc_cross 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_f1_gt_f2	td	spect hcut_f1_gt_f2 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_f1_gt_f2_M9_R1e3	td	spect hcut_f1_gt_f2 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_f1_eq_f2	td	spect hcut_f1_eq_f2 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_f1_eq_f2_M9_R1e3	td	spect hcut_f1_eq_f2 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_eta0	td	spect hcut_eta0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_eta0_M9_R1e3	td	spect hcut_eta0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut2_eta_big	td	spect hcut2_eta_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut2_eta_big_M9_R1e3	td	spect hcut2_eta_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_zero	td	spect hcut_zero 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_hcut_zero_M9_R1e3	td	spect hcut_zero 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_n0	td	spect fcut_n0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_n0_M9_R1e3	td	spect fcut_n0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_n1	td	spect fcut_n1 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_n1_M9_R1e3	td	spect fcut_n1 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_n100	td	spect fcut_n100 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_n100_M9_R1e3	td	spect fcut_n100 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_neg	td	spect fcut_neg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_neg_M9_R1e3	td	spect fcut_neg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_small	td	spect fcut_small 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_small_M9_R1e3	td	spect fcut_small 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_big	td	spect fcut_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fcut_big_M9_R1e3	td	spect fcut_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_huge	td	spect fff_huge 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_huge_M9_R1e3	td	spect fff_huge 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_neg	td	spect fff_neg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_neg_M9_R1e3	td	spect fff_neg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_none	td	spect fff_none 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_none_M9_R1e3	td	spect fff_none 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_add	td	spect fff_add 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_add_M9_R1e3	td	spect fff_add 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_n3_dm0	td	spect fff_n3_dm0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_fff_n3_dm0_M9_R1e3	td	spect fff_n3_dm0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_pf0	td	spect shape_pf0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_pf0_M9_R1e3	td	spect shape_pf0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_pd0	td	spect shape_pd0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_pd0_M9_R1e3	td	spect shape_pd0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_big	td	spect shape_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_big_M9_R1e3	td	spect shape_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_neg	td	spect shape_neg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_shape_neg_M9_R1e3	td	spect shape_neg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src2_stress0	td	spect src2_stress0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src2_stress0_M9_R1e3	td	spect src2_stress0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src3	td	spect src3 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src3_M9_R1e3	td	spect src3 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src13	td	spect src13 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src13_M9_R1e3	td	spect src13 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src11_zero	td	spect src11_zero 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src11_zero_M9_R1e3	td	spect src11_zero 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src12_eps	td	spect src12_eps 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_src12_eps_M9_R1e3	td	spect src12_eps 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_wsrc_0	td	spect wsrc_0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_wsrc_0_M9_R1e3	td	spect wsrc_0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_wsrc_big	td	spect wsrc_big 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_wsrc_big_M9_R1e3	td	spect wsrc_big 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_dur_zero	td	spect dur_zero 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_dur_zero_M9_R1e3	td	spect dur_zero 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_dur_slope_neg	td	spect dur_slope_neg 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_dur_slope_neg_M9_R1e3	td	spect dur_slope_neg 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt1	td	spect gopt1 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt1_M9_R1e3	td	spect gopt1 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt4_h0	td	spect gopt4_h0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt4_h0_M9_R1e3	td	spect gopt4_h0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt2_extreme	td	spect gopt2_extreme 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt2_extreme_M9_R1e3	td	spect gopt2_extreme 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt2_f12	td	spect gopt2_f12 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt2_f12_M9_R1e3	td	spect gopt2_f12 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt6_gamma0	td	spect gopt6_gamma0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt6_gamma0_M9_R1e3	td	spect gopt6_gamma0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt7_rt0	td	spect gopt7_rt0 5.0 20.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_gopt7_rt0_M9_R1e3	td	spect gopt7_rt0 9.5 1000.0 1.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f0p0001_d0p05	td	spect base 5.0 20.0 0.0001 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f10000p0_d0p05	td	spect base 5.0 20.0 10000.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f1p0_d0p0	td	spect base 5.0 20.0 1.0 0.0 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f1p0_d1p0	td	spect base 5.0 20.0 1.0 1.0 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f0p0001_d0p0	td	spect base 5.0 20.0 0.0001 0.0 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f10000p0_d1p0	td	spect base 5.0 20.0 10000.0 1.0 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f0p0_d0p05	td	spect base 5.0 20.0 0.0 0.05 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f1p0_d5p0	td	spect base 5.0 20.0 1.0 5.0 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+spect_osc_f1p0_dm0p1	td	spect base 5.0 20.0 1.0 -0.1 10 0.0 1e-06 0.001 0.01 1.0 25.0 1000.0 1000000.0 1e+30 -1.0
+acc_td_dt_tiny	td	acc td_dt_tiny 5.0 20.0
+acc_td_dt_big	td	acc td_dt_big 5.0 20.0
+acc_td_dt_med	td	acc td_dt_med 5.0 20.0
+acc_td_dt_0	td	acc td_dt_0 5.0 20.0
+acc_td_dt_neg	td	acc td_dt_neg 5.0 20.0
+acc_td_tshift0	td	acc td_tshift0 5.0 20.0
+acc_td_tshift_neg	td	acc td_tshift_neg 5.0 20.0
+acc_td_tshift_big	td	acc td_tshift_big 5.0 20.0
+acc_td_durf0	td	acc td_durf0 5.0 20.0
+acc_td_durf_small	td	acc td_durf_small 5.0 20.0
+acc_td_durf_neg	td	acc td_durf_neg 5.0 20.0
+acc_td_durf_big	td	acc td_durf_big 5.0 20.0
+acc_td_seed0	td	acc td_seed0 5.0 20.0
+acc_td_seed1	td	acc td_seed1 5.0 20.0
+acc_td_seed_max	td	acc td_seed_max 5.0 20.0
+acc_td_seed_neg	td	acc td_seed_neg 5.0 20.0
+acc_td_seed_big	td	acc td_seed_big 5.0 20.0
+acc_td_seed_frac	td	acc td_seed_frac 5.0 20.0
+acc_td_unif	td	acc td_unif 5.0 20.0
+acc_td_unif_seed0	td	acc td_unif_seed0 5.0 20.0
+acc_td_unif_seed_max	td	acc td_unif_seed_max 5.0 20.0
+acc_td_unif_seed_neg	td	acc td_unif_seed_neg 5.0 20.0
+acc_td_iran2	td	acc td_iran2 5.0 20.0
+acc_td_box	td	acc td_box 5.0 20.0
+acc_td_box_tapr0	td	acc td_box_tapr0 5.0 20.0
+acc_td_box_tapr1	td	acc td_box_tapr1 5.0 20.0
+acc_td_box_tapr_big	td	acc td_box_tapr_big 5.0 20.0
+acc_td_box_tapr_neg	td	acc td_box_tapr_neg 5.0 20.0
+acc_td_exp_eps0	td	acc td_exp_eps0 5.0 20.0
+acc_td_exp_eps1	td	acc td_exp_eps1 5.0 20.0
+acc_td_exp_eps_big	td	acc td_exp_eps_big 5.0 20.0
+acc_td_exp_eta0	td	acc td_exp_eta0 5.0 20.0
+acc_td_exp_eta1	td	acc td_exp_eta1 5.0 20.0
+acc_td_exp_eta_big	td	acc td_exp_eta_big 5.0 20.0
+acc_td_exp_tb2te0	td	acc td_exp_tb2te0 5.0 20.0
+acc_td_exp_tb2te_big	td	acc td_exp_tb2te_big 5.0 20.0
+acc_td_exp_te0	td	acc td_exp_te0 5.0 20.0
+acc_td_exp_te_small	td	acc td_exp_te_small 5.0 20.0
+acc_td_exp_te_big	td	acc td_exp_te_big 5.0 20.0
+acc_td_idx2	td	acc td_idx2 5.0 20.0
+acc_base	td	acc base 5.0 20.0
+acc_stress_lo	td	acc stress_lo 5.0 20.0
+acc_stress_hi	td	acc stress_hi 5.0 20.0
+acc_kappa_1	td	acc kappa_1 5.0 20.0
+acc_q_tiny	td	acc q_tiny 5.0 20.0
+acc_q_huge	td	acc q_huge 5.0 20.0
+acc_gs_m3	td	acc gs_m3 5.0 20.0
+acc_amp_ones	td	acc amp_ones 5.0 20.0
+acc_amp_single	td	acc amp_single 5.0 20.0
+acc_fcut_above_hcut	td	acc fcut_above_hcut 5.0 20.0
+acc_hcut_f1_gt_f2	td	acc hcut_f1_gt_f2 5.0 20.0
+acc_fcut_n0	td	acc fcut_n0 5.0 20.0
+acc_fcut_big	td	acc fcut_big 5.0 20.0
+acc_shape_pf0	td	acc shape_pf0 5.0 20.0
+acc_src13	td	acc src13 5.0 20.0
+acc_fff_none	td	acc fff_none 5.0 20.0
+acc_qs_eta2	td	acc qs_eta2 5.0 20.0
+acc_rho_hi	td	acc rho_hi 5.0 20.0
+acc_beta_hi	td	acc beta_hi 5.0 20.0
+acc_base_Mm1p0_R20p0	td	acc td_dt_med -1.0 20.0
+acc_base_M0p0_R1p0	td	acc td_dt_med 0.0 1.0
+acc_base_M9p5_R20p0	td	acc td_dt_med 9.5 20.0
+acc_base_M10p0_R0p0	td	acc td_dt_med 10.0 0.0
+acc_base_M5p0_R0p001	td	acc td_dt_med 5.0 0.001
+acc_base_M5p0_R1000p0	td	acc td_dt_med 5.0 1000.0
+acc_base_Mm1p0_R0p0	td	acc td_dt_med -1.0 0.0
+acc_base_M9p5_R100000p0	td	acc td_dt_med 9.5 100000.0
+rng_s0p0_i0	td	rng 0.0 0 40
+rng_s0p0_i1	td	rng 0.0 1 40
+rng_s1p0_i0	td	rng 1.0 0 40
+rng_s1p0_i1	td	rng 1.0 1 40
+rng_s2147483646p0_i0	td	rng 2147483646.0 0 40
+rng_s2147483646p0_i1	td	rng 2147483646.0 1 40
+rng_s2147483647p0_i0	td	rng 2147483647.0 0 40
+rng_s2147483647p0_i1	td	rng 2147483647.0 1 40
+rng_s123p0_i0	td	rng 123.0 0 40
+rng_s123p0_i1	td	rng 123.0 1 40
+rng_sm5p0_i0	td	rng -5.0 0 40
+rng_sm5p0_i1	td	rng -5.0 1 40
+rng_s10000000000p0_i0	td	rng 10000000000.0 0 40
+rng_s10000000000p0_i1	td	rng 10000000000.0 1 40
+rng_sm10000000000p0_i0	td	rng -10000000000.0 0 40
+rng_sm10000000000p0_i1	td	rng -10000000000.0 1 40
+rng_s7p9_i0	td	rng 7.9 0 40
+rng_s7p9_i1	td	rng 7.9 1 40
+rng_s3000000000p0_i0	td	rng 3000000000.0 0 40
+rng_s3000000000p0_i1	td	rng 3000000000.0 1 40
+rng_s16807p0_i0	td	rng 16807.0 0 40
+rng_s16807p0_i1	td	rng 16807.0 1 40
+rng_s2147483583p0_i0	td	rng 2147483583.0 0 40
+rng_s2147483583p0_i1	td	rng 2147483583.0 1 40
+gmrv_base_pga	rv	gmrv base 5.0 20.0 1 2 0.0 0.05
+gmrv_base_osc	rv	gmrv base 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_zup0_pga	rv	gmrv rv_zup0 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_zup0_osc	rv	gmrv rv_zup0 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_zup_tiny_pga	rv	gmrv rv_zup_tiny 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_zup_tiny_osc	rv	gmrv rv_zup_tiny 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_zup_big_pga	rv	gmrv rv_zup_big 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_zup_big_osc	rv	gmrv rv_zup_big 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_eps_loose_pga	rv	gmrv rv_eps_loose 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_eps_loose_osc	rv	gmrv rv_eps_loose 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_eps_01_pga	rv	gmrv rv_eps_01 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_eps_01_osc	rv	gmrv rv_eps_01 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_eps_tight_pga	rv	gmrv rv_eps_tight 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_eps_tight_osc	rv	gmrv rv_eps_tight 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_eps_0_pga	rv	gmrv rv_eps_0 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_eps_0_osc	rv	gmrv rv_eps_0 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_cut0_pga	rv	gmrv rv_cut0 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_cut0_osc	rv	gmrv rv_cut0 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_cut1_pga	rv	gmrv rv_cut1 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_cut1_osc	rv	gmrv rv_cut1 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_cut_big_pga	rv	gmrv rv_cut_big 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_cut_big_osc	rv	gmrv rv_cut_big 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_osc0_pga	rv	gmrv rv_osc0 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_osc0_osc	rv	gmrv rv_osc0 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_osc1_pga	rv	gmrv rv_osc1 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_osc1_osc	rv	gmrv rv_osc1 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_osc2_pga	rv	gmrv rv_osc2 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_osc2_osc	rv	gmrv rv_osc2 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_osc3_pga	rv	gmrv rv_osc3 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_osc3_osc	rv	gmrv rv_osc3 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_osc5_pga	rv	gmrv rv_osc5 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_osc5_osc	rv	gmrv rv_osc5 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_osc_neg_pga	rv	gmrv rv_osc_neg 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_osc_neg_osc	rv	gmrv rv_osc_neg 5.0 20.0 2 0 0.2 0.05
+gmrv_rv_osc6_pga	rv	gmrv rv_osc6 5.0 20.0 1 2 0.0 0.05
+gmrv_rv_osc6_osc	rv	gmrv rv_osc6 5.0 20.0 2 0 0.2 0.05
+gmrv_base_Mm1p0_R0p0_pgd	rv	gmrv base -1.0 0.0 1 0 0.0 0.05
+gmrv_base_Mm1p0_R0p0_osc	rv	gmrv base -1.0 0.0 2 0 1.0 0.05
+gmrv_base_Mm1p0_R0p001_pgd	rv	gmrv base -1.0 0.001 1 0 0.0 0.05
+gmrv_base_Mm1p0_R0p001_osc	rv	gmrv base -1.0 0.001 2 0 1.0 0.05
+gmrv_base_Mm1p0_R1000p0_pgd	rv	gmrv base -1.0 1000.0 1 0 0.0 0.05
+gmrv_base_Mm1p0_R1000p0_osc	rv	gmrv base -1.0 1000.0 2 0 1.0 0.05
+gmrv_base_Mm1p0_R100000p0_pgd	rv	gmrv base -1.0 100000.0 1 0 0.0 0.05
+gmrv_base_Mm1p0_R100000p0_osc	rv	gmrv base -1.0 100000.0 2 0 1.0 0.05
+gmrv_base_M0p0_R0p0_pgd	rv	gmrv base 0.0 0.0 1 0 0.0 0.05
+gmrv_base_M0p0_R0p0_osc	rv	gmrv base 0.0 0.0 2 0 1.0 0.05
+gmrv_base_M0p0_R0p001_pgd	rv	gmrv base 0.0 0.001 1 0 0.0 0.05
+gmrv_base_M0p0_R0p001_osc	rv	gmrv base 0.0 0.001 2 0 1.0 0.05
+gmrv_base_M0p0_R1000p0_pgd	rv	gmrv base 0.0 1000.0 1 0 0.0 0.05
+gmrv_base_M0p0_R1000p0_osc	rv	gmrv base 0.0 1000.0 2 0 1.0 0.05
+gmrv_base_M0p0_R100000p0_pgd	rv	gmrv base 0.0 100000.0 1 0 0.0 0.05
+gmrv_base_M0p0_R100000p0_osc	rv	gmrv base 0.0 100000.0 2 0 1.0 0.05
+gmrv_base_M9p5_R0p0_pgd	rv	gmrv base 9.5 0.0 1 0 0.0 0.05
+gmrv_base_M9p5_R0p0_osc	rv	gmrv base 9.5 0.0 2 0 1.0 0.05
+gmrv_base_M9p5_R0p001_pgd	rv	gmrv base 9.5 0.001 1 0 0.0 0.05
+gmrv_base_M9p5_R0p001_osc	rv	gmrv base 9.5 0.001 2 0 1.0 0.05
+gmrv_base_M9p5_R1000p0_pgd	rv	gmrv base 9.5 1000.0 1 0 0.0 0.05
+gmrv_base_M9p5_R1000p0_osc	rv	gmrv base 9.5 1000.0 2 0 1.0 0.05
+gmrv_base_M9p5_R100000p0_pgd	rv	gmrv base 9.5 100000.0 1 0 0.0 0.05
+gmrv_base_M9p5_R100000p0_osc	rv	gmrv base 9.5 100000.0 2 0 1.0 0.05
+gmrv_base_M10p0_R0p0_pgd	rv	gmrv base 10.0 0.0 1 0 0.0 0.05
+gmrv_base_M10p0_R0p0_osc	rv	gmrv base 10.0 0.0 2 0 1.0 0.05
+gmrv_base_M10p0_R0p001_pgd	rv	gmrv base 10.0 0.001 1 0 0.0 0.05
+gmrv_base_M10p0_R0p001_osc	rv	gmrv base 10.0 0.001 2 0 1.0 0.05
+gmrv_base_M10p0_R1000p0_pgd	rv	gmrv base 10.0 1000.0 1 0 0.0 0.05
+gmrv_base_M10p0_R1000p0_osc	rv	gmrv base 10.0 1000.0 2 0 1.0 0.05
+gmrv_base_M10p0_R100000p0_pgd	rv	gmrv base 10.0 100000.0 1 0 0.0 0.05
+gmrv_base_M10p0_R100000p0_osc	rv	gmrv base 10.0 100000.0 2 0 1.0 0.05
+gmrv_base_osc_T0p0001_d0p0	rv	gmrv base 5.0 20.0 2 0 0.0001 0.0
+gmrv_base_osc_T0p0001_d1p0	rv	gmrv base 5.0 20.0 2 0 0.0001 1.0
+gmrv_base_osc_T10000p0_d0p0	rv	gmrv base 5.0 20.0 2 0 10000.0 0.0
+gmrv_base_osc_T10000p0_d1p0	rv	gmrv base 5.0 20.0 2 0 10000.0 1.0
+gmrv_rv_osc2_T0p0001_d0p0	rv	gmrv rv_osc2 5.0 20.0 2 0 0.0001 0.0
+gmrv_rv_osc1_T0p0001_d0p0	rv	gmrv rv_osc1 5.0 20.0 2 0 0.0001 0.0
+gmrv_rv_osc2_T0p0001_d1p0	rv	gmrv rv_osc2 5.0 20.0 2 0 0.0001 1.0
+gmrv_rv_osc1_T0p0001_d1p0	rv	gmrv rv_osc1 5.0 20.0 2 0 0.0001 1.0
+gmrv_rv_osc2_T0p0001_d0p05	rv	gmrv rv_osc2 5.0 20.0 2 0 0.0001 0.05
+gmrv_rv_osc1_T0p0001_d0p05	rv	gmrv rv_osc1 5.0 20.0 2 0 0.0001 0.05
+gmrv_rv_osc2_T10000p0_d0p0	rv	gmrv rv_osc2 5.0 20.0 2 0 10000.0 0.0
+gmrv_rv_osc1_T10000p0_d0p0	rv	gmrv rv_osc1 5.0 20.0 2 0 10000.0 0.0
+gmrv_rv_osc2_T10000p0_d1p0	rv	gmrv rv_osc2 5.0 20.0 2 0 10000.0 1.0
+gmrv_rv_osc1_T10000p0_d1p0	rv	gmrv rv_osc1 5.0 20.0 2 0 10000.0 1.0
+gmrv_rv_osc2_T10000p0_d0p05	rv	gmrv rv_osc2 5.0 20.0 2 0 10000.0 0.05
+gmrv_rv_osc1_T10000p0_d0p05	rv	gmrv rv_osc1 5.0 20.0 2 0 10000.0 0.05
+gmrv_rv_osc2_T0p0_d0p0	rv	gmrv rv_osc2 5.0 20.0 2 0 0.0 0.0
+gmrv_rv_osc1_T0p0_d0p0	rv	gmrv rv_osc1 5.0 20.0 2 0 0.0 0.0
+gmrv_rv_osc2_T0p0_d1p0	rv	gmrv rv_osc2 5.0 20.0 2 0 0.0 1.0
+gmrv_rv_osc1_T0p0_d1p0	rv	gmrv rv_osc1 5.0 20.0 2 0 0.0 1.0
+gmrv_rv_osc2_T0p0_d0p05	rv	gmrv rv_osc2 5.0 20.0 2 0 0.0 0.05
+gmrv_rv_osc1_T0p0_d0p05	rv	gmrv rv_osc1 5.0 20.0 2 0 0.0 0.05
+gmrv_base_ia3_idva0	rv	gmrv base 5.0 20.0 3 0 1.0 0.05
+gmrv_base_ia4_idva0	rv	gmrv base 5.0 20.0 4 0 1.0 0.05
+gmrv_base_ia1_idva3	rv	gmrv base 5.0 20.0 1 3 1.0 0.05
+gmrv_base_ia5_idva0	rv	gmrv base 5.0 20.0 5 0 1.0 0.05
+gmrv_rv_osc0_ia3_idva0	rv	gmrv rv_osc0 5.0 20.0 3 0 1.0 0.05
+gmrv_rv_osc0_ia4_idva0	rv	gmrv rv_osc0 5.0 20.0 4 0 1.0 0.05
+gmrv_rv_osc0_ia1_idva3	rv	gmrv rv_osc0 5.0 20.0 1 3 1.0 0.05
+gmrv_rv_osc0_ia5_idva0	rv	gmrv rv_osc0 5.0 20.0 5 0 1.0 0.05
+gmrv_rv_osc3_ia3_idva0	rv	gmrv rv_osc3 5.0 20.0 3 0 1.0 0.05
+gmrv_rv_osc3_ia4_idva0	rv	gmrv rv_osc3 5.0 20.0 4 0 1.0 0.05
+gmrv_rv_osc3_ia1_idva3	rv	gmrv rv_osc3 5.0 20.0 1 3 1.0 0.05
+gmrv_rv_osc3_ia5_idva0	rv	gmrv rv_osc3 5.0 20.0 5 0 1.0 0.05
+gmrv_rv_osc5_ia3_idva0	rv	gmrv rv_osc5 5.0 20.0 3 0 1.0 0.05
+gmrv_rv_osc5_ia4_idva0	rv	gmrv rv_osc5 5.0 20.0 4 0 1.0 0.05
+gmrv_rv_osc5_ia1_idva3	rv	gmrv rv_osc5 5.0 20.0 1 3 1.0 0.05
+gmrv_rv_osc5_ia5_idva0	rv	gmrv rv_osc5 5.0 20.0 5 0 1.0 0.05
+gmrv_stress_lo_pga	rv	gmrv stress_lo 5.0 20.0 1 2 0.0 0.05
+gmrv_stress_lo_osc	rv	gmrv stress_lo 5.0 20.0 2 0 0.2 0.05
+gmrv_stress_hi_pga	rv	gmrv stress_hi 5.0 20.0 1 2 0.0 0.05
+gmrv_stress_hi_osc	rv	gmrv stress_hi 5.0 20.0 2 0 0.2 0.05
+gmrv_kappa_0_pga	rv	gmrv kappa_0 5.0 20.0 1 2 0.0 0.05
+gmrv_kappa_0_osc	rv	gmrv kappa_0 5.0 20.0 2 0 0.2 0.05
+gmrv_kappa_1_pga	rv	gmrv kappa_1 5.0 20.0 1 2 0.0 0.05
+gmrv_kappa_1_osc	rv	gmrv kappa_1 5.0 20.0 2 0 0.2 0.05
+gmrv_q_tiny_pga	rv	gmrv q_tiny 5.0 20.0 1 2 0.0 0.05
+gmrv_q_tiny_osc	rv	gmrv q_tiny 5.0 20.0 2 0 0.2 0.05
+gmrv_q_huge_pga	rv	gmrv q_huge 5.0 20.0 1 2 0.0 0.05
+gmrv_q_huge_osc	rv	gmrv q_huge 5.0 20.0 2 0 0.2 0.05
+gmrv_q_zero_pga	rv	gmrv q_zero 5.0 20.0 1 2 0.0 0.05
+gmrv_q_zero_osc	rv	gmrv q_zero 5.0 20.0 2 0 0.2 0.05
+gmrv_qs_eta0_pga	rv	gmrv qs_eta0 5.0 20.0 1 2 0.0 0.05
+gmrv_qs_eta0_osc	rv	gmrv qs_eta0 5.0 20.0 2 0 0.2 0.05
+gmrv_qs_eta2_pga	rv	gmrv qs_eta2 5.0 20.0 1 2 0.0 0.05
+gmrv_qs_eta2_osc	rv	gmrv qs_eta2 5.0 20.0 2 0 0.2 0.05
+gmrv_gs_0_pga	rv	gmrv gs_0 5.0 20.0 1 2 0.0 0.05
+gmrv_gs_0_osc	rv	gmrv gs_0 5.0 20.0 2 0 0.2 0.05
+gmrv_gs_m3_pga	rv	gmrv gs_m3 5.0 20.0 1 2 0.0 0.05
+gmrv_gs_m3_osc	rv	gmrv gs_m3 5.0 20.0 2 0 0.2 0.05
+gmrv_rho_lo_pga	rv	gmrv rho_lo 5.0 20.0 1 2 0.0 0.05
+gmrv_rho_lo_osc	rv	gmrv rho_lo 5.0 20.0 2 0 0.2 0.05
+gmrv_beta_lo_pga	rv	gmrv beta_lo 5.0 20.0 1 2 0.0 0.05
+gmrv_beta_lo_osc	rv	gmrv beta_lo 5.0 20.0 2 0 0.2 0.05
+gmrv_amp_zeros_pga	rv	gmrv amp_zeros 5.0 20.0 1 2 0.0 0.05
+gmrv_amp_zeros_osc	rv	gmrv amp_zeros 5.0 20.0 2 0 0.2 0.05
+gmrv_amp_single_pga	rv	gmrv amp_single 5.0 20.0 1 2 0.0 0.05
+gmrv_amp_single_osc	rv	gmrv amp_single 5.0 20.0 2 0 0.2 0.05
+gmrv_amp_ones_pga	rv	gmrv amp_ones 5.0 20.0 1 2 0.0 0.05
+gmrv_amp_ones_osc	rv	gmrv amp_ones 5.0 20.0 2 0 0.2 0.05
+gmrv_fff_huge_pga	rv	gmrv fff_huge 5.0 20.0 1 2 0.0 0.05
+gmrv_fff_huge_osc	rv	gmrv fff_huge 5.0 20.0 2 0 0.2 0.05
+gmrv_fmax_tiny_pga	rv	gmrv fmax_tiny 5.0 20.0 1 2 0.0 0.05
+gmrv_fmax_tiny_osc	rv	gmrv fmax_tiny 5.0 20.0 2 0 0.2 0.05
+gmrv_fcut_above_hcut_pga	rv	gmrv fcut_above_hcut 5.0 20.0 1 2 0.0 0.05
+gmrv_fcut_above_hcut_osc	rv	gmrv fcut_above_hcut 5.0 20.0 2 0 0.2 0.05
+gmrv_shape_pf0_pga	rv	gmrv shape_pf0 5.0 20.0 1 2 0.0 0.05
+gmrv_shape_pf0_osc	rv	gmrv shape_pf0 5.0 20.0 2 0 0.2 0.05
+gmrv_src13_pga	rv	gmrv src13 5.0 20.0 1 2 0.0 0.05
+gmrv_src13_osc	rv	gmrv src13 5.0 20.0 2 0 0.2 0.05
+gmrv_gopt4_h0_pga	rv	gmrv gopt4_h0 5.0 20.0 1 2 0.0 0.05
+gmrv_gopt4_h0_osc	rv	gmrv gopt4_h0 5.0 20.0 2 0 0.2 0.05
+gmrv_hcut_zero_pga	rv	gmrv hcut_zero 5.0 20.0 1 2 0.0 0.05
+gmrv_hcut_zero_osc	rv	gmrv hcut_zero 5.0 20.0 2 0 0.2 0.05
+gmrv_wsrc_0_pga	rv	gmrv wsrc_0 5.0 20.0 1 2 0.0 0.05
+gmrv_wsrc_0_osc	rv	gmrv wsrc_0 5.0 20.0 2 0 0.2 0.05
+gmrv_dur_zero_pga	rv	gmrv dur_zero 5.0 20.0 1 2 0.0 0.05
+gmrv_dur_zero_osc	rv	gmrv dur_zero 5.0 20.0 2 0 0.2 0.05
+gmrv_gs_rref0_pga	rv	gmrv gs_rref0 5.0 20.0 1 2 0.0 0.05
+gmrv_gs_rref0_osc	rv	gmrv gs_rref0 5.0 20.0 2 0 0.2 0.05
+gmrv_stress_0_pga	rv	gmrv stress_0 5.0 20.0 1 2 0.0 0.05
+gmrv_stress_0_osc	rv	gmrv stress_0 5.0 20.0 2 0 0.2 0.05
+gmrv_rho_0_pga	rv	gmrv rho_0 5.0 20.0 1 2 0.0 0.05
+gmrv_rho_0_osc	rv	gmrv rho_0 5.0 20.0 2 0 0.2 0.05
+gmrv_beta_0_pga	rv	gmrv beta_0 5.0 20.0 1 2 0.0 0.05
+gmrv_beta_0_osc	rv	gmrv beta_0 5.0 20.0 2 0 0.2 0.05
+pf_a0p0_q0p0	rv	pf 0.0 0.0 1e-05
+pf_a0p0_q1em06	rv	pf 0.0 1e-06 1e-05
+pf_a0p0_q0p2	rv	pf 0.0 0.2 1e-05
+pf_a0p0_q0p5	rv	pf 0.0 0.5 1e-05
+pf_a0p0_q1p0	rv	pf 0.0 1.0 1e-05
+pf_a0p0_q1p5	rv	pf 0.0 1.5 1e-05
+pf_a0p0_q100p0	rv	pf 0.0 100.0 1e-05
+pf_a0p0_qm0p5	rv	pf 0.0 -0.5 1e-05
+pf_a0p5_q0p0	rv	pf 0.5 0.0 1e-05
+pf_a0p5_q1em06	rv	pf 0.5 1e-06 1e-05
+pf_a0p5_q0p2	rv	pf 0.5 0.2 1e-05
+pf_a0p5_q0p5	rv	pf 0.5 0.5 1e-05
+pf_a0p5_q1p0	rv	pf 0.5 1.0 1e-05
+pf_a0p5_q1p5	rv	pf 0.5 1.5 1e-05
+pf_a0p5_q100p0	rv	pf 0.5 100.0 1e-05
+pf_a0p5_qm0p5	rv	pf 0.5 -0.5 1e-05
+pf_a1p0_q0p0	rv	pf 1.0 0.0 1e-05
+pf_a1p0_q1em06	rv	pf 1.0 1e-06 1e-05
+pf_a1p0_q0p2	rv	pf 1.0 0.2 1e-05
+pf_a1p0_q0p5	rv	pf 1.0 0.5 1e-05
+pf_a1p0_q1p0	rv	pf 1.0 1.0 1e-05
+pf_a1p0_q1p5	rv	pf 1.0 1.5 1e-05
+pf_a1p0_q100p0	rv	pf 1.0 100.0 1e-05
+pf_a1p0_qm0p5	rv	pf 1.0 -0.5 1e-05
+pf_a1p33_q0p0	rv	pf 1.33 0.0 1e-05
+pf_a1p33_q1em06	rv	pf 1.33 1e-06 1e-05
+pf_a1p33_q0p2	rv	pf 1.33 0.2 1e-05
+pf_a1p33_q0p5	rv	pf 1.33 0.5 1e-05
+pf_a1p33_q1p0	rv	pf 1.33 1.0 1e-05
+pf_a1p33_q1p5	rv	pf 1.33 1.5 1e-05
+pf_a1p33_q100p0	rv	pf 1.33 100.0 1e-05
+pf_a1p33_qm0p5	rv	pf 1.33 -0.5 1e-05
+pf_a0p001_q0p0	rv	pf 0.001 0.0 1e-05
+pf_a0p001_q1em06	rv	pf 0.001 1e-06 1e-05
+pf_a0p001_q0p2	rv	pf 0.001 0.2 1e-05
+pf_a0p001_q0p5	rv	pf 0.001 0.5 1e-05
+pf_a0p001_q1p0	rv	pf 0.001 1.0 1e-05
+pf_a0p001_q1p5	rv	pf 0.001 1.5 1e-05
+pf_a0p001_q100p0	rv	pf 0.001 100.0 1e-05
+pf_a0p001_qm0p5	rv	pf 0.001 -0.5 1e-05
+pf_a20p0_q0p0	rv	pf 20.0 0.0 1e-05
+pf_a20p0_q1em06	rv	pf 20.0 1e-06 1e-05
+pf_a20p0_q0p2	rv	pf 20.0 0.2 1e-05
+pf_a20p0_q0p5	rv	pf 20.0 0.5 1e-05
+pf_a20p0_q1p0	rv	pf 20.0 1.0 1e-05
+pf_a20p0_q1p5	rv	pf 20.0 1.5 1e-05
+pf_a20p0_q100p0	rv	pf 20.0 100.0 1e-05
+pf_a20p0_qm0p5	rv	pf 20.0 -0.5 1e-05
+pf_a1000p0_q0p0	rv	pf 1000.0 0.0 1e-05
+pf_a1000p0_q1em06	rv	pf 1000.0 1e-06 1e-05
+pf_a1000p0_q0p2	rv	pf 1000.0 0.2 1e-05
+pf_a1000p0_q0p5	rv	pf 1000.0 0.5 1e-05
+pf_a1000p0_q1p0	rv	pf 1000.0 1.0 1e-05
+pf_a1000p0_q1p5	rv	pf 1000.0 1.5 1e-05
+pf_a1000p0_q100p0	rv	pf 1000.0 100.0 1e-05
+pf_a1000p0_qm0p5	rv	pf 1000.0 -0.5 1e-05
+pf_a1000000p0_q0p0	rv	pf 1000000.0 0.0 1e-05
+pf_a1000000p0_q1em06	rv	pf 1000000.0 1e-06 1e-05
+pf_a1000000p0_q0p2	rv	pf 1000000.0 0.2 1e-05
+pf_a1000000p0_q0p5	rv	pf 1000000.0 0.5 1e-05
+pf_a1000000p0_q1p0	rv	pf 1000000.0 1.0 1e-05
+pf_a1000000p0_q1p5	rv	pf 1000000.0 1.5 1e-05
+pf_a1000000p0_q100p0	rv	pf 1000000.0 100.0 1e-05
+pf_a1000000p0_qm0p5	rv	pf 1000000.0 -0.5 1e-05
+pf_a10000000000p0_q0p0	rv	pf 10000000000.0 0.0 1e-05
+pf_a10000000000p0_q1em06	rv	pf 10000000000.0 1e-06 1e-05
+pf_a10000000000p0_q0p2	rv	pf 10000000000.0 0.2 1e-05
+pf_a10000000000p0_q0p5	rv	pf 10000000000.0 0.5 1e-05
+pf_a10000000000p0_q1p0	rv	pf 10000000000.0 1.0 1e-05
+pf_a10000000000p0_q1p5	rv	pf 10000000000.0 1.5 1e-05
+pf_a10000000000p0_q100p0	rv	pf 10000000000.0 100.0 1e-05
+pf_a10000000000p0_qm0p5	rv	pf 10000000000.0 -0.5 1e-05
+pf_a1e30_q0p0	rv	pf 1e+30 0.0 1e-05
+pf_a1e30_q1em06	rv	pf 1e+30 1e-06 1e-05
+pf_a1e30_q0p2	rv	pf 1e+30 0.2 1e-05
+pf_a1e30_q0p5	rv	pf 1e+30 0.5 1e-05
+pf_a1e30_q1p0	rv	pf 1e+30 1.0 1e-05
+pf_a1e30_q1p5	rv	pf 1e+30 1.5 1e-05
+pf_a1e30_q100p0	rv	pf 1e+30 100.0 1e-05
+pf_a1e30_qm0p5	rv	pf 1e+30 -0.5 1e-05
+pf_am1p0_q0p0	rv	pf -1.0 0.0 1e-05
+pf_am1p0_q1em06	rv	pf -1.0 1e-06 1e-05
+pf_am1p0_q0p2	rv	pf -1.0 0.2 1e-05
+pf_am1p0_q0p5	rv	pf -1.0 0.5 1e-05
+pf_am1p0_q1p0	rv	pf -1.0 1.0 1e-05
+pf_am1p0_q1p5	rv	pf -1.0 1.5 1e-05
+pf_am1p0_q100p0	rv	pf -1.0 100.0 1e-05
+pf_am1p0_qm0p5	rv	pf -1.0 -0.5 1e-05
+pf_tol0p001	rv	pf 20.0 0.2 0.001
+pf_tol1em09	rv	pf 20.0 0.2 1e-09
+pf_tol0p0	rv	pf 20.0 0.2 0.0
+pf_tol1p0	rv	pf 20.0 0.2 1.0
+pf_tol10p0	rv	pf 20.0 0.2 10.0
+pf_tolm1p0	rv	pf 20.0 0.2 -1.0
+pf_tol1em12	rv	pf 20.0 0.2 1e-12
+pdf_p0p0_q0p0_a0p0	rv	pdf 0.0 0.0 0.0
+pdf_p0p0_q0p0_a1p33	rv	pdf 0.0 0.0 1.33
+pdf_p0p0_q0p0_a1000p0	rv	pdf 0.0 0.0 1000.0
+pdf_p0p0_q0p0_a10000000000p0	rv	pdf 0.0 0.0 10000000000.0
+pdf_p0p0_q0p5_a0p0	rv	pdf 0.0 0.5 0.0
+pdf_p0p0_q0p5_a1p33	rv	pdf 0.0 0.5 1.33
+pdf_p0p0_q0p5_a1000p0	rv	pdf 0.0 0.5 1000.0
+pdf_p0p0_q0p5_a10000000000p0	rv	pdf 0.0 0.5 10000000000.0
+pdf_p0p0_q1p0_a0p0	rv	pdf 0.0 1.0 0.0
+pdf_p0p0_q1p0_a1p33	rv	pdf 0.0 1.0 1.33
+pdf_p0p0_q1p0_a1000p0	rv	pdf 0.0 1.0 1000.0
+pdf_p0p0_q1p0_a10000000000p0	rv	pdf 0.0 1.0 10000000000.0
+pdf_p0p0_q100p0_a0p0	rv	pdf 0.0 100.0 0.0
+pdf_p0p0_q100p0_a1p33	rv	pdf 0.0 100.0 1.33
+pdf_p0p0_q100p0_a1000p0	rv	pdf 0.0 100.0 1000.0
+pdf_p0p0_q100p0_a10000000000p0	rv	pdf 0.0 100.0 10000000000.0
+pdf_p1em06_q0p0_a0p0	rv	pdf 1e-06 0.0 0.0
+pdf_p1em06_q0p0_a1p33	rv	pdf 1e-06 0.0 1.33
+pdf_p1em06_q0p0_a1000p0	rv	pdf 1e-06 0.0 1000.0
+pdf_p1em06_q0p0_a10000000000p0	rv	pdf 1e-06 0.0 10000000000.0
+pdf_p1em06_q0p5_a0p0	rv	pdf 1e-06 0.5 0.0
+pdf_p1em06_q0p5_a1p33	rv	pdf 1e-06 0.5 1.33
+pdf_p1em06_q0p5_a1000p0	rv	pdf 1e-06 0.5 1000.0
+pdf_p1em06_q0p5_a10000000000p0	rv	pdf 1e-06 0.5 10000000000.0
+pdf_p1em06_q1p0_a0p0	rv	pdf 1e-06 1.0 0.0
+pdf_p1em06_q1p0_a1p33	rv	pdf 1e-06 1.0 1.33
+pdf_p1em06_q1p0_a1000p0	rv	pdf 1e-06 1.0 1000.0
+pdf_p1em06_q1p0_a10000000000p0	rv	pdf 1e-06 1.0 10000000000.0
+pdf_p1em06_q100p0_a0p0	rv	pdf 1e-06 100.0 0.0
+pdf_p1em06_q100p0_a1p33	rv	pdf 1e-06 100.0 1.33
+pdf_p1em06_q100p0_a1000p0	rv	pdf 1e-06 100.0 1000.0
+pdf_p1em06_q100p0_a10000000000p0	rv	pdf 1e-06 100.0 10000000000.0
+pdf_p0p5_q0p0_a0p0	rv	pdf 0.5 0.0 0.0
+pdf_p0p5_q0p0_a1p33	rv	pdf 0.5 0.0 1.33
+pdf_p0p5_q0p0_a1000p0	rv	pdf 0.5 0.0 1000.0
+pdf_p0p5_q0p0_a10000000000p0	rv	pdf 0.5 0.0 10000000000.0
+pdf_p0p5_q0p5_a0p0	rv	pdf 0.5 0.5 0.0
+pdf_p0p5_q0p5_a1p33	rv	pdf 0.5 0.5 1.33
+pdf_p0p5_q0p5_a1000p0	rv	pdf 0.5 0.5 1000.0
+pdf_p0p5_q0p5_a10000000000p0	rv	pdf 0.5 0.5 10000000000.0
+pdf_p0p5_q1p0_a0p0	rv	pdf 0.5 1.0 0.0
+pdf_p0p5_q1p0_a1p33	rv	pdf 0.5 1.0 1.33
+pdf_p0p5_q1p0_a1000p0	rv	pdf 0.5 1.0 1000.0
+pdf_p0p5_q1p0_a10000000000p0	rv	pdf 0.5 1.0 10000000000.0
+pdf_p0p5_q100p0_a0p0	rv	pdf 0.5 100.0 0.0
+pdf_p0p5_q100p0_a1p33	rv	pdf 0.5 100.0 1.33
+pdf_p0p5_q100p0_a1000p0	rv	pdf 0.5 100.0 1000.0
+pdf_p0p5_q100p0_a10000000000p0	rv	pdf 0.5 100.0 10000000000.0
+pdf_p6p0_q0p0_a0p0	rv	pdf 6.0 0.0 0.0
+pdf_p6p0_q0p0_a1p33	rv	pdf 6.0 0.0 1.33
+pdf_p6p0_q0p0_a1000p0	rv	pdf 6.0 0.0 1000.0
+pdf_p6p0_q0p0_a10000000000p0	rv	pdf 6.0 0.0 10000000000.0
+pdf_p6p0_q0p5_a0p0	rv	pdf 6.0 0.5 0.0
+pdf_p6p0_q0p5_a1p33	rv	pdf 6.0 0.5 1.33
+pdf_p6p0_q0p5_a1000p0	rv	pdf 6.0 0.5 1000.0
+pdf_p6p0_q0p5_a10000000000p0	rv	pdf 6.0 0.5 10000000000.0
+pdf_p6p0_q1p0_a0p0	rv	pdf 6.0 1.0 0.0
+pdf_p6p0_q1p0_a1p33	rv	pdf 6.0 1.0 1.33
+pdf_p6p0_q1p0_a1000p0	rv	pdf 6.0 1.0 1000.0
+pdf_p6p0_q1p0_a10000000000p0	rv	pdf 6.0 1.0 10000000000.0
+pdf_p6p0_q100p0_a0p0	rv	pdf 6.0 100.0 0.0
+pdf_p6p0_q100p0_a1p33	rv	pdf 6.0 100.0 1.33
+pdf_p6p0_q100p0_a1000p0	rv	pdf 6.0 100.0 1000.0
+pdf_p6p0_q100p0_a10000000000p0	rv	pdf 6.0 100.0 10000000000.0
+pdf_p100p0_q0p0_a0p0	rv	pdf 100.0 0.0 0.0
+pdf_p100p0_q0p0_a1p33	rv	pdf 100.0 0.0 1.33
+pdf_p100p0_q0p0_a1000p0	rv	pdf 100.0 0.0 1000.0
+pdf_p100p0_q0p0_a10000000000p0	rv	pdf 100.0 0.0 10000000000.0
+pdf_p100p0_q0p5_a0p0	rv	pdf 100.0 0.5 0.0
+pdf_p100p0_q0p5_a1p33	rv	pdf 100.0 0.5 1.33
+pdf_p100p0_q0p5_a1000p0	rv	pdf 100.0 0.5 1000.0
+pdf_p100p0_q0p5_a10000000000p0	rv	pdf 100.0 0.5 10000000000.0
+pdf_p100p0_q1p0_a0p0	rv	pdf 100.0 1.0 0.0
+pdf_p100p0_q1p0_a1p33	rv	pdf 100.0 1.0 1.33
+pdf_p100p0_q1p0_a1000p0	rv	pdf 100.0 1.0 1000.0
+pdf_p100p0_q1p0_a10000000000p0	rv	pdf 100.0 1.0 10000000000.0
+pdf_p100p0_q100p0_a0p0	rv	pdf 100.0 100.0 0.0
+pdf_p100p0_q100p0_a1p33	rv	pdf 100.0 100.0 1.33
+pdf_p100p0_q100p0_a1000p0	rv	pdf 100.0 100.0 1000.0
+pdf_p100p0_q100p0_a10000000000p0	rv	pdf 100.0 100.0 10000000000.0
+pdf_pm1p0_q0p0_a0p0	rv	pdf -1.0 0.0 0.0
+pdf_pm1p0_q0p0_a1p33	rv	pdf -1.0 0.0 1.33
+pdf_pm1p0_q0p0_a1000p0	rv	pdf -1.0 0.0 1000.0
+pdf_pm1p0_q0p0_a10000000000p0	rv	pdf -1.0 0.0 10000000000.0
+pdf_pm1p0_q0p5_a0p0	rv	pdf -1.0 0.5 0.0
+pdf_pm1p0_q0p5_a1p33	rv	pdf -1.0 0.5 1.33
+pdf_pm1p0_q0p5_a1000p0	rv	pdf -1.0 0.5 1000.0
+pdf_pm1p0_q0p5_a10000000000p0	rv	pdf -1.0 0.5 10000000000.0
+pdf_pm1p0_q1p0_a0p0	rv	pdf -1.0 1.0 0.0
+pdf_pm1p0_q1p0_a1p33	rv	pdf -1.0 1.0 1.33
+pdf_pm1p0_q1p0_a1000p0	rv	pdf -1.0 1.0 1000.0
+pdf_pm1p0_q1p0_a10000000000p0	rv	pdf -1.0 1.0 10000000000.0
+pdf_pm1p0_q100p0_a0p0	rv	pdf -1.0 100.0 0.0
+pdf_pm1p0_q100p0_a1p33	rv	pdf -1.0 100.0 1.33
+pdf_pm1p0_q100p0_a1000p0	rv	pdf -1.0 100.0 1000.0
+pdf_pm1p0_q100p0_a10000000000p0	rv	pdf -1.0 100.0 10000000000.0
+pdf_p1e30_q0p0_a0p0	rv	pdf 1e+30 0.0 0.0
+pdf_p1e30_q0p0_a1p33	rv	pdf 1e+30 0.0 1.33
+pdf_p1e30_q0p0_a1000p0	rv	pdf 1e+30 0.0 1000.0
+pdf_p1e30_q0p0_a10000000000p0	rv	pdf 1e+30 0.0 10000000000.0
+pdf_p1e30_q0p5_a0p0	rv	pdf 1e+30 0.5 0.0
+pdf_p1e30_q0p5_a1p33	rv	pdf 1e+30 0.5 1.33
+pdf_p1e30_q0p5_a1000p0	rv	pdf 1e+30 0.5 1000.0
+pdf_p1e30_q0p5_a10000000000p0	rv	pdf 1e+30 0.5 10000000000.0
+pdf_p1e30_q1p0_a0p0	rv	pdf 1e+30 1.0 0.0
+pdf_p1e30_q1p0_a1p33	rv	pdf 1e+30 1.0 1.33
+pdf_p1e30_q1p0_a1000p0	rv	pdf 1e+30 1.0 1000.0
+pdf_p1e30_q1p0_a10000000000p0	rv	pdf 1e+30 1.0 10000000000.0
+pdf_p1e30_q100p0_a0p0	rv	pdf 1e+30 100.0 0.0
+pdf_p1e30_q100p0_a1p33	rv	pdf 1e+30 100.0 1.33
+pdf_p1e30_q100p0_a1000p0	rv	pdf 1e+30 100.0 1000.0
+pdf_p1e30_q100p0_a10000000000p0	rv	pdf 1e+30 100.0 10000000000.0
+cl68_a0p0_x0p0	rv	cl68 0.0 0.0 10.0
+cl68_a0p0_x1em06	rv	cl68 0.0 1e-06 10.0
+cl68_a0p0_x0p5	rv	cl68 0.0 0.5 10.0
+cl68_a0p0_x0p999	rv	cl68 0.0 0.999 10.0
+cl68_a0p0_x1p0	rv	cl68 0.0 1.0 10.0
+cl68_a0p0_x1p5	rv	cl68 0.0 1.5 10.0
+cl68_a0p0_xm1p0	rv	cl68 0.0 -1.0 10.0
+cl68_a0p5_x0p0	rv	cl68 0.5 0.0 10.0
+cl68_a0p5_x1em06	rv	cl68 0.5 1e-06 10.0
+cl68_a0p5_x0p5	rv	cl68 0.5 0.5 10.0
+cl68_a0p5_x0p999	rv	cl68 0.5 0.999 10.0
+cl68_a0p5_x1p0	rv	cl68 0.5 1.0 10.0
+cl68_a0p5_x1p5	rv	cl68 0.5 1.5 10.0
+cl68_a0p5_xm1p0	rv	cl68 0.5 -1.0 10.0
+cl68_a1p0_x0p0	rv	cl68 1.0 0.0 10.0
+cl68_a1p0_x1em06	rv	cl68 1.0 1e-06 10.0
+cl68_a1p0_x0p5	rv	cl68 1.0 0.5 10.0
+cl68_a1p0_x0p999	rv	cl68 1.0 0.999 10.0
+cl68_a1p0_x1p0	rv	cl68 1.0 1.0 10.0
+cl68_a1p0_x1p5	rv	cl68 1.0 1.5 10.0
+cl68_a1p0_xm1p0	rv	cl68 1.0 -1.0 10.0
+cl68_a1p002_x0p0	rv	cl68 1.002 0.0 10.0
+cl68_a1p002_x1em06	rv	cl68 1.002 1e-06 10.0
+cl68_a1p002_x0p5	rv	cl68 1.002 0.5 10.0
+cl68_a1p002_x0p999	rv	cl68 1.002 0.999 10.0
+cl68_a1p002_x1p0	rv	cl68 1.002 1.0 10.0
+cl68_a1p002_x1p5	rv	cl68 1.002 1.5 10.0
+cl68_a1p002_xm1p0	rv	cl68 1.002 -1.0 10.0
+cl68_a100p0_x0p0	rv	cl68 100.0 0.0 10.0
+cl68_a100p0_x1em06	rv	cl68 100.0 1e-06 10.0
+cl68_a100p0_x0p5	rv	cl68 100.0 0.5 10.0
+cl68_a100p0_x0p999	rv	cl68 100.0 0.999 10.0
+cl68_a100p0_x1p0	rv	cl68 100.0 1.0 10.0
+cl68_a100p0_x1p5	rv	cl68 100.0 1.5 10.0
+cl68_a100p0_xm1p0	rv	cl68 100.0 -1.0 10.0
+cl68_a100000p0_x0p0	rv	cl68 100000.0 0.0 10.0
+cl68_a100000p0_x1em06	rv	cl68 100000.0 1e-06 10.0
+cl68_a100000p0_x0p5	rv	cl68 100000.0 0.5 10.0
+cl68_a100000p0_x0p999	rv	cl68 100000.0 0.999 10.0
+cl68_a100000p0_x1p0	rv	cl68 100000.0 1.0 10.0
+cl68_a100000p0_x1p5	rv	cl68 100000.0 1.5 10.0
+cl68_a100000p0_xm1p0	rv	cl68 100000.0 -1.0 10.0
+cl68_a10000000000p0_x0p0	rv	cl68 10000000000.0 0.0 10.0
+cl68_a10000000000p0_x1em06	rv	cl68 10000000000.0 1e-06 10.0
+cl68_a10000000000p0_x0p5	rv	cl68 10000000000.0 0.5 10.0
+cl68_a10000000000p0_x0p999	rv	cl68 10000000000.0 0.999 10.0
+cl68_a10000000000p0_x1p0	rv	cl68 10000000000.0 1.0 10.0
+cl68_a10000000000p0_x1p5	rv	cl68 10000000000.0 1.5 10.0
+cl68_a10000000000p0_xm1p0	rv	cl68 10000000000.0 -1.0 10.0
+cl68_a1e30_x0p0	rv	cl68 1e+30 0.0 10.0
+cl68_a1e30_x1em06	rv	cl68 1e+30 1e-06 10.0
+cl68_a1e30_x0p5	rv	cl68 1e+30 0.5 10.0
+cl68_a1e30_x0p999	rv	cl68 1e+30 0.999 10.0
+cl68_a1e30_x1p0	rv	cl68 1e+30 1.0 10.0
+cl68_a1e30_x1p5	rv	cl68 1e+30 1.5 10.0
+cl68_a1e30_xm1p0	rv	cl68 1e+30 -1.0 10.0
+cl68_am1p0_x0p0	rv	cl68 -1.0 0.0 10.0
+cl68_am1p0_x1em06	rv	cl68 -1.0 1e-06 10.0
+cl68_am1p0_x0p5	rv	cl68 -1.0 0.5 10.0
+cl68_am1p0_x0p999	rv	cl68 -1.0 0.999 10.0
+cl68_am1p0_x1p0	rv	cl68 -1.0 1.0 10.0
+cl68_am1p0_x1p5	rv	cl68 -1.0 1.5 10.0
+cl68_am1p0_xm1p0	rv	cl68 -1.0 -1.0 10.0
+cl68_zup0p0	rv	cl68 50.0 0.9 0.0
+cl68_zup1p0	rv	cl68 50.0 0.9 1.0
+cl68_zup100p0	rv	cl68 50.0 0.9 100.0
+cl68_zup1000p0	rv	cl68 50.0 0.9 1000.0
+cl68_zup0p05	rv	cl68 50.0 0.9 0.05
+cl68_zupm1p0	rv	cl68 50.0 0.9 -1.0
+fup_f0p0_k0p0_c0p001	rv	fup 0.0 0.0 0.001
+fup_f0p0_k0p0_c0p0	rv	fup 0.0 0.0 0.0
+fup_f0p0_k0p0_c1p0	rv	fup 0.0 0.0 1.0
+fup_f0p0_k0p0_c1000p0	rv	fup 0.0 0.0 1000.0
+fup_f0p0_k0p0_cm1p0	rv	fup 0.0 0.0 -1.0
+fup_f0p0_k0p001_c0p001	rv	fup 0.0 0.001 0.001
+fup_f0p0_k0p001_c0p0	rv	fup 0.0 0.001 0.0
+fup_f0p0_k0p001_c1p0	rv	fup 0.0 0.001 1.0
+fup_f0p0_k0p001_c1000p0	rv	fup 0.0 0.001 1000.0
+fup_f0p0_k0p001_cm1p0	rv	fup 0.0 0.001 -1.0
+fup_f0p0_k1p0_c0p001	rv	fup 0.0 1.0 0.001
+fup_f0p0_k1p0_c0p0	rv	fup 0.0 1.0 0.0
+fup_f0p0_k1p0_c1p0	rv	fup 0.0 1.0 1.0
+fup_f0p0_k1p0_c1000p0	rv	fup 0.0 1.0 1000.0
+fup_f0p0_k1p0_cm1p0	rv	fup 0.0 1.0 -1.0
+fup_f0p0_km0p05_c0p001	rv	fup 0.0 -0.05 0.001
+fup_f0p0_km0p05_c0p0	rv	fup 0.0 -0.05 0.0
+fup_f0p0_km0p05_c1p0	rv	fup 0.0 -0.05 1.0
+fup_f0p0_km0p05_c1000p0	rv	fup 0.0 -0.05 1000.0
+fup_f0p0_km0p05_cm1p0	rv	fup 0.0 -0.05 -1.0
+fup_f0p001_k0p0_c0p001	rv	fup 0.001 0.0 0.001
+fup_f0p001_k0p0_c0p0	rv	fup 0.001 0.0 0.0
+fup_f0p001_k0p0_c1p0	rv	fup 0.001 0.0 1.0
+fup_f0p001_k0p0_c1000p0	rv	fup 0.001 0.0 1000.0
+fup_f0p001_k0p0_cm1p0	rv	fup 0.001 0.0 -1.0
+fup_f0p001_k0p001_c0p001	rv	fup 0.001 0.001 0.001
+fup_f0p001_k0p001_c0p0	rv	fup 0.001 0.001 0.0
+fup_f0p001_k0p001_c1p0	rv	fup 0.001 0.001 1.0
+fup_f0p001_k0p001_c1000p0	rv	fup 0.001 0.001 1000.0
+fup_f0p001_k0p001_cm1p0	rv	fup 0.001 0.001 -1.0
+fup_f0p001_k1p0_c0p001	rv	fup 0.001 1.0 0.001
+fup_f0p001_k1p0_c0p0	rv	fup 0.001 1.0 0.0
+fup_f0p001_k1p0_c1p0	rv	fup 0.001 1.0 1.0
+fup_f0p001_k1p0_c1000p0	rv	fup 0.001 1.0 1000.0
+fup_f0p001_k1p0_cm1p0	rv	fup 0.001 1.0 -1.0
+fup_f0p001_km0p05_c0p001	rv	fup 0.001 -0.05 0.001
+fup_f0p001_km0p05_c0p0	rv	fup 0.001 -0.05 0.0
+fup_f0p001_km0p05_c1p0	rv	fup 0.001 -0.05 1.0
+fup_f0p001_km0p05_c1000p0	rv	fup 0.001 -0.05 1000.0
+fup_f0p001_km0p05_cm1p0	rv	fup 0.001 -0.05 -1.0
+fup_f25p0_k0p0_c0p001	rv	fup 25.0 0.0 0.001
+fup_f25p0_k0p0_c0p0	rv	fup 25.0 0.0 0.0
+fup_f25p0_k0p0_c1p0	rv	fup 25.0 0.0 1.0
+fup_f25p0_k0p0_c1000p0	rv	fup 25.0 0.0 1000.0
+fup_f25p0_k0p0_cm1p0	rv	fup 25.0 0.0 -1.0
+fup_f25p0_k0p001_c0p001	rv	fup 25.0 0.001 0.001
+fup_f25p0_k0p001_c0p0	rv	fup 25.0 0.001 0.0
+fup_f25p0_k0p001_c1p0	rv	fup 25.0 0.001 1.0
+fup_f25p0_k0p001_c1000p0	rv	fup 25.0 0.001 1000.0
+fup_f25p0_k0p001_cm1p0	rv	fup 25.0 0.001 -1.0
+fup_f25p0_k1p0_c0p001	rv	fup 25.0 1.0 0.001
+fup_f25p0_k1p0_c0p0	rv	fup 25.0 1.0 0.0
+fup_f25p0_k1p0_c1p0	rv	fup 25.0 1.0 1.0
+fup_f25p0_k1p0_c1000p0	rv	fup 25.0 1.0 1000.0
+fup_f25p0_k1p0_cm1p0	rv	fup 25.0 1.0 -1.0
+fup_f25p0_km0p05_c0p001	rv	fup 25.0 -0.05 0.001
+fup_f25p0_km0p05_c0p0	rv	fup 25.0 -0.05 0.0
+fup_f25p0_km0p05_c1p0	rv	fup 25.0 -0.05 1.0
+fup_f25p0_km0p05_c1000p0	rv	fup 25.0 -0.05 1000.0
+fup_f25p0_km0p05_cm1p0	rv	fup 25.0 -0.05 -1.0
+fup_f1000000p0_k0p0_c0p001	rv	fup 1000000.0 0.0 0.001
+fup_f1000000p0_k0p0_c0p0	rv	fup 1000000.0 0.0 0.0
+fup_f1000000p0_k0p0_c1p0	rv	fup 1000000.0 0.0 1.0
+fup_f1000000p0_k0p0_c1000p0	rv	fup 1000000.0 0.0 1000.0
+fup_f1000000p0_k0p0_cm1p0	rv	fup 1000000.0 0.0 -1.0
+fup_f1000000p0_k0p001_c0p001	rv	fup 1000000.0 0.001 0.001
+fup_f1000000p0_k0p001_c0p0	rv	fup 1000000.0 0.001 0.0
+fup_f1000000p0_k0p001_c1p0	rv	fup 1000000.0 0.001 1.0
+fup_f1000000p0_k0p001_c1000p0	rv	fup 1000000.0 0.001 1000.0
+fup_f1000000p0_k0p001_cm1p0	rv	fup 1000000.0 0.001 -1.0
+fup_f1000000p0_k1p0_c0p001	rv	fup 1000000.0 1.0 0.001
+fup_f1000000p0_k1p0_c0p0	rv	fup 1000000.0 1.0 0.0
+fup_f1000000p0_k1p0_c1p0	rv	fup 1000000.0 1.0 1.0
+fup_f1000000p0_k1p0_c1000p0	rv	fup 1000000.0 1.0 1000.0
+fup_f1000000p0_k1p0_cm1p0	rv	fup 1000000.0 1.0 -1.0
+fup_f1000000p0_km0p05_c0p001	rv	fup 1000000.0 -0.05 0.001
+fup_f1000000p0_km0p05_c0p0	rv	fup 1000000.0 -0.05 0.0
+fup_f1000000p0_km0p05_c1p0	rv	fup 1000000.0 -0.05 1.0
+fup_f1000000p0_km0p05_c1000p0	rv	fup 1000000.0 -0.05 1000.0
+fup_f1000000p0_km0p05_cm1p0	rv	fup 1000000.0 -0.05 -1.0
+ldreal_special	td	ldreal Infinity -Infinity NaN 0.0 1.0 0.001 1e+30 -1e+30 10000000000.0
+locate_asc_x0p0	td	locate 4 1.0 2.0 3.0 4.0 0.0
+locate_asc_x1p0	td	locate 4 1.0 2.0 3.0 4.0 1.0
+locate_asc_x2p5	td	locate 4 1.0 2.0 3.0 4.0 2.5
+locate_asc_x4p0	td	locate 4 1.0 2.0 3.0 4.0 4.0
+locate_asc_x5p0	td	locate 4 1.0 2.0 3.0 4.0 5.0
+locate_asc_xNaN	td	locate 4 1.0 2.0 3.0 4.0 NaN
+locate_asc_xInfinity	td	locate 4 1.0 2.0 3.0 4.0 Infinity
+locate_asc_xmInfinity	td	locate 4 1.0 2.0 3.0 4.0 -Infinity
+locate_asc_x3p0	td	locate 4 1.0 2.0 3.0 4.0 3.0
+locate_desc_x0p0	td	locate 4 4.0 3.0 2.0 1.0 0.0
+locate_desc_x1p0	td	locate 4 4.0 3.0 2.0 1.0 1.0
+locate_desc_x2p5	td	locate 4 4.0 3.0 2.0 1.0 2.5
+locate_desc_x4p0	td	locate 4 4.0 3.0 2.0 1.0 4.0
+locate_desc_x5p0	td	locate 4 4.0 3.0 2.0 1.0 5.0
+locate_desc_xNaN	td	locate 4 4.0 3.0 2.0 1.0 NaN
+locate_desc_xInfinity	td	locate 4 4.0 3.0 2.0 1.0 Infinity
+locate_desc_xmInfinity	td	locate 4 4.0 3.0 2.0 1.0 -Infinity
+locate_desc_x3p0	td	locate 4 4.0 3.0 2.0 1.0 3.0
+locate_unsorted_x0p0	td	locate 4 3.0 1.0 4.0 2.0 0.0
+locate_unsorted_x1p0	td	locate 4 3.0 1.0 4.0 2.0 1.0
+locate_unsorted_x2p5	td	locate 4 3.0 1.0 4.0 2.0 2.5
+locate_unsorted_x4p0	td	locate 4 3.0 1.0 4.0 2.0 4.0
+locate_unsorted_x5p0	td	locate 4 3.0 1.0 4.0 2.0 5.0
+locate_unsorted_xNaN	td	locate 4 3.0 1.0 4.0 2.0 NaN
+locate_unsorted_xInfinity	td	locate 4 3.0 1.0 4.0 2.0 Infinity
+locate_unsorted_xmInfinity	td	locate 4 3.0 1.0 4.0 2.0 -Infinity
+locate_unsorted_x3p0	td	locate 4 3.0 1.0 4.0 2.0 3.0
+locate_nan_mid_x0p0	td	locate 4 1.0 NaN 3.0 4.0 0.0
+locate_nan_mid_x1p0	td	locate 4 1.0 NaN 3.0 4.0 1.0
+locate_nan_mid_x2p5	td	locate 4 1.0 NaN 3.0 4.0 2.5
+locate_nan_mid_x4p0	td	locate 4 1.0 NaN 3.0 4.0 4.0
+locate_nan_mid_x5p0	td	locate 4 1.0 NaN 3.0 4.0 5.0
+locate_nan_mid_xNaN	td	locate 4 1.0 NaN 3.0 4.0 NaN
+locate_nan_mid_xInfinity	td	locate 4 1.0 NaN 3.0 4.0 Infinity
+locate_nan_mid_xmInfinity	td	locate 4 1.0 NaN 3.0 4.0 -Infinity
+locate_nan_mid_x3p0	td	locate 4 1.0 NaN 3.0 4.0 3.0
+locate_nan_first_x0p0	td	locate 4 NaN 2.0 3.0 4.0 0.0
+locate_nan_first_x1p0	td	locate 4 NaN 2.0 3.0 4.0 1.0
+locate_nan_first_x2p5	td	locate 4 NaN 2.0 3.0 4.0 2.5
+locate_nan_first_x4p0	td	locate 4 NaN 2.0 3.0 4.0 4.0
+locate_nan_first_x5p0	td	locate 4 NaN 2.0 3.0 4.0 5.0
+locate_nan_first_xNaN	td	locate 4 NaN 2.0 3.0 4.0 NaN
+locate_nan_first_xInfinity	td	locate 4 NaN 2.0 3.0 4.0 Infinity
+locate_nan_first_xmInfinity	td	locate 4 NaN 2.0 3.0 4.0 -Infinity
+locate_nan_first_x3p0	td	locate 4 NaN 2.0 3.0 4.0 3.0
+locate_nan_last_x0p0	td	locate 4 1.0 2.0 3.0 NaN 0.0
+locate_nan_last_x1p0	td	locate 4 1.0 2.0 3.0 NaN 1.0
+locate_nan_last_x2p5	td	locate 4 1.0 2.0 3.0 NaN 2.5
+locate_nan_last_x4p0	td	locate 4 1.0 2.0 3.0 NaN 4.0
+locate_nan_last_x5p0	td	locate 4 1.0 2.0 3.0 NaN 5.0
+locate_nan_last_xNaN	td	locate 4 1.0 2.0 3.0 NaN NaN
+locate_nan_last_xInfinity	td	locate 4 1.0 2.0 3.0 NaN Infinity
+locate_nan_last_xmInfinity	td	locate 4 1.0 2.0 3.0 NaN -Infinity
+locate_nan_last_x3p0	td	locate 4 1.0 2.0 3.0 NaN 3.0
+locate_equal_x0p0	td	locate 4 2.0 2.0 2.0 2.0 0.0
+locate_equal_x1p0	td	locate 4 2.0 2.0 2.0 2.0 1.0
+locate_equal_x2p5	td	locate 4 2.0 2.0 2.0 2.0 2.5
+locate_equal_x4p0	td	locate 4 2.0 2.0 2.0 2.0 4.0
+locate_equal_x5p0	td	locate 4 2.0 2.0 2.0 2.0 5.0
+locate_equal_xNaN	td	locate 4 2.0 2.0 2.0 2.0 NaN
+locate_equal_xInfinity	td	locate 4 2.0 2.0 2.0 2.0 Infinity
+locate_equal_xmInfinity	td	locate 4 2.0 2.0 2.0 2.0 -Infinity
+locate_equal_x3p0	td	locate 4 2.0 2.0 2.0 2.0 3.0
+locate_one_x0p0	td	locate 1 5.0 0.0
+locate_one_x1p0	td	locate 1 5.0 1.0
+locate_one_x2p5	td	locate 1 5.0 2.5
+locate_one_x4p0	td	locate 1 5.0 4.0
+locate_one_x5p0	td	locate 1 5.0 5.0
+locate_one_xNaN	td	locate 1 5.0 NaN
+locate_one_xInfinity	td	locate 1 5.0 Infinity
+locate_one_xmInfinity	td	locate 1 5.0 -Infinity
+locate_one_x3p0	td	locate 1 5.0 3.0
+npw2_n0_s1p0	td	npw2 0 1.0
+npw2_n0_sm1p0	td	npw2 0 -1.0
+npw2_n0_s0p0	td	npw2 0 0.0
+npw2_nm1_s1p0	td	npw2 -1 1.0
+npw2_nm1_sm1p0	td	npw2 -1 -1.0
+npw2_nm1_s0p0	td	npw2 -1 0.0
+npw2_nm100_s1p0	td	npw2 -100 1.0
+npw2_nm100_sm1p0	td	npw2 -100 -1.0
+npw2_nm100_s0p0	td	npw2 -100 0.0
+npw2_n1_s1p0	td	npw2 1 1.0
+npw2_n1_sm1p0	td	npw2 1 -1.0
+npw2_n1_s0p0	td	npw2 1 0.0
+npw2_n2_s1p0	td	npw2 2 1.0
+npw2_n2_sm1p0	td	npw2 2 -1.0
+npw2_n2_s0p0	td	npw2 2 0.0
+npw2_n3_s1p0	td	npw2 3 1.0
+npw2_n3_sm1p0	td	npw2 3 -1.0
+npw2_n3_s0p0	td	npw2 3 0.0
+npw2_n1000_s1p0	td	npw2 1000 1.0
+npw2_n1000_sm1p0	td	npw2 1000 -1.0
+npw2_n1000_s0p0	td	npw2 1000 0.0
+npw2_n131072_s1p0	td	npw2 131072 1.0
+npw2_n131072_sm1p0	td	npw2 131072 -1.0
+npw2_n131072_s0p0	td	npw2 131072 0.0
+npw2_n131073_s1p0	td	npw2 131073 1.0
+npw2_n131073_sm1p0	td	npw2 131073 -1.0
+npw2_n131073_s0p0	td	npw2 131073 0.0
+npw2_nm131073_s1p0	td	npw2 -131073 1.0
+npw2_nm131073_sm1p0	td	npw2 -131073 -1.0
+npw2_nm131073_s0p0	td	npw2 -131073 0.0
+rs_o6p28_d0p05_t0p01	td	rs 6.28 0.05 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o0p0_d0p05_t0p01	td	rs 0.0 0.05 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o6p28_d1p0_t0p01	td	rs 6.28 1.0 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o6p28_d1p5_t0p01	td	rs 6.28 1.5 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o6p28_d0p0_t0p01	td	rs 6.28 0.0 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o6p28_d0p05_t0p0	td	rs 6.28 0.05 0.0 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_om6p28_d0p05_t0p01	td	rs -6.28 0.05 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o0p0001_d0p05_t0p01	td	rs 0.0001 0.05 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o10000p0_d0p05_t0p01	td	rs 10000.0 0.05 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o6p28_dm0p05_t0p01	td	rs 6.28 -0.05 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o6p28_d0p999999_t0p01	td	rs 6.28 0.999999 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_o1e30_d0p05_t0p01	td	rs 1e+30 0.05 0.01 8 0.0 1.0 -2.0 3.0 -1.0 0.5 0.0 2.0
+rs_nan_acc	td	rs 6.28 0.05 0.01 4 1.0 NaN 2.0 1.0
+rs_nan_first	td	rs 6.28 0.05 0.01 4 NaN 1.0 2.0 1.0
+rs_one_sample	td	rs 6.28 0.05 0.01 1 1.0
+drms_p1em06_M3p0_R0p0_d0p0	rv	drms base 1e-06 3.0 0.0 0.0
+drms_p1em06_M3p0_R0p0_d0p05	rv	drms base 1e-06 3.0 0.0 0.05
+drms_p1em06_M3p0_R0p0_d1p0	rv	drms base 1e-06 3.0 0.0 1.0
+drms_p1em06_M3p0_R1p0_d0p0	rv	drms base 1e-06 3.0 1.0 0.0
+drms_p1em06_M3p0_R1p0_d0p05	rv	drms base 1e-06 3.0 1.0 0.05
+drms_p1em06_M3p0_R1p0_d1p0	rv	drms base 1e-06 3.0 1.0 1.0
+drms_p1em06_M3p0_R100p0_d0p0	rv	drms base 1e-06 3.0 100.0 0.0
+drms_p1em06_M3p0_R100p0_d0p05	rv	drms base 1e-06 3.0 100.0 0.05
+drms_p1em06_M3p0_R100p0_d1p0	rv	drms base 1e-06 3.0 100.0 1.0
+drms_p1em06_M3p0_R100000p0_d0p0	rv	drms base 1e-06 3.0 100000.0 0.0
+drms_p1em06_M3p0_R100000p0_d0p05	rv	drms base 1e-06 3.0 100000.0 0.05
+drms_p1em06_M3p0_R100000p0_d1p0	rv	drms base 1e-06 3.0 100000.0 1.0
+drms_p1em06_M5p0_R0p0_d0p0	rv	drms base 1e-06 5.0 0.0 0.0
+drms_p1em06_M5p0_R0p0_d0p05	rv	drms base 1e-06 5.0 0.0 0.05
+drms_p1em06_M5p0_R0p0_d1p0	rv	drms base 1e-06 5.0 0.0 1.0
+drms_p1em06_M5p0_R1p0_d0p0	rv	drms base 1e-06 5.0 1.0 0.0
+drms_p1em06_M5p0_R1p0_d0p05	rv	drms base 1e-06 5.0 1.0 0.05
+drms_p1em06_M5p0_R1p0_d1p0	rv	drms base 1e-06 5.0 1.0 1.0
+drms_p1em06_M5p0_R100p0_d0p0	rv	drms base 1e-06 5.0 100.0 0.0
+drms_p1em06_M5p0_R100p0_d0p05	rv	drms base 1e-06 5.0 100.0 0.05
+drms_p1em06_M5p0_R100p0_d1p0	rv	drms base 1e-06 5.0 100.0 1.0
+drms_p1em06_M5p0_R100000p0_d0p0	rv	drms base 1e-06 5.0 100000.0 0.0
+drms_p1em06_M5p0_R100000p0_d0p05	rv	drms base 1e-06 5.0 100000.0 0.05
+drms_p1em06_M5p0_R100000p0_d1p0	rv	drms base 1e-06 5.0 100000.0 1.0
+drms_p1em06_M8p0_R0p0_d0p0	rv	drms base 1e-06 8.0 0.0 0.0
+drms_p1em06_M8p0_R0p0_d0p05	rv	drms base 1e-06 8.0 0.0 0.05
+drms_p1em06_M8p0_R0p0_d1p0	rv	drms base 1e-06 8.0 0.0 1.0
+drms_p1em06_M8p0_R1p0_d0p0	rv	drms base 1e-06 8.0 1.0 0.0
+drms_p1em06_M8p0_R1p0_d0p05	rv	drms base 1e-06 8.0 1.0 0.05
+drms_p1em06_M8p0_R1p0_d1p0	rv	drms base 1e-06 8.0 1.0 1.0
+drms_p1em06_M8p0_R100p0_d0p0	rv	drms base 1e-06 8.0 100.0 0.0
+drms_p1em06_M8p0_R100p0_d0p05	rv	drms base 1e-06 8.0 100.0 0.05
+drms_p1em06_M8p0_R100p0_d1p0	rv	drms base 1e-06 8.0 100.0 1.0
+drms_p1em06_M8p0_R100000p0_d0p0	rv	drms base 1e-06 8.0 100000.0 0.0
+drms_p1em06_M8p0_R100000p0_d0p05	rv	drms base 1e-06 8.0 100000.0 0.05
+drms_p1em06_M8p0_R100000p0_d1p0	rv	drms base 1e-06 8.0 100000.0 1.0
+drms_p1em06_M10p0_R0p0_d0p0	rv	drms base 1e-06 10.0 0.0 0.0
+drms_p1em06_M10p0_R0p0_d0p05	rv	drms base 1e-06 10.0 0.0 0.05
+drms_p1em06_M10p0_R0p0_d1p0	rv	drms base 1e-06 10.0 0.0 1.0
+drms_p1em06_M10p0_R1p0_d0p0	rv	drms base 1e-06 10.0 1.0 0.0
+drms_p1em06_M10p0_R1p0_d0p05	rv	drms base 1e-06 10.0 1.0 0.05
+drms_p1em06_M10p0_R1p0_d1p0	rv	drms base 1e-06 10.0 1.0 1.0
+drms_p1em06_M10p0_R100p0_d0p0	rv	drms base 1e-06 10.0 100.0 0.0
+drms_p1em06_M10p0_R100p0_d0p05	rv	drms base 1e-06 10.0 100.0 0.05
+drms_p1em06_M10p0_R100p0_d1p0	rv	drms base 1e-06 10.0 100.0 1.0
+drms_p1em06_M10p0_R100000p0_d0p0	rv	drms base 1e-06 10.0 100000.0 0.0
+drms_p1em06_M10p0_R100000p0_d0p05	rv	drms base 1e-06 10.0 100000.0 0.05
+drms_p1em06_M10p0_R100000p0_d1p0	rv	drms base 1e-06 10.0 100000.0 1.0
+drms_p1p0_M3p0_R0p0_d0p0	rv	drms base 1.0 3.0 0.0 0.0
+drms_p1p0_M3p0_R0p0_d0p05	rv	drms base 1.0 3.0 0.0 0.05
+drms_p1p0_M3p0_R0p0_d1p0	rv	drms base 1.0 3.0 0.0 1.0
+drms_p1p0_M3p0_R1p0_d0p0	rv	drms base 1.0 3.0 1.0 0.0
+drms_p1p0_M3p0_R1p0_d0p05	rv	drms base 1.0 3.0 1.0 0.05
+drms_p1p0_M3p0_R1p0_d1p0	rv	drms base 1.0 3.0 1.0 1.0
+drms_p1p0_M3p0_R100p0_d0p0	rv	drms base 1.0 3.0 100.0 0.0
+drms_p1p0_M3p0_R100p0_d0p05	rv	drms base 1.0 3.0 100.0 0.05
+drms_p1p0_M3p0_R100p0_d1p0	rv	drms base 1.0 3.0 100.0 1.0
+drms_p1p0_M3p0_R100000p0_d0p0	rv	drms base 1.0 3.0 100000.0 0.0
+drms_p1p0_M3p0_R100000p0_d0p05	rv	drms base 1.0 3.0 100000.0 0.05
+drms_p1p0_M3p0_R100000p0_d1p0	rv	drms base 1.0 3.0 100000.0 1.0
+drms_p1p0_M5p0_R0p0_d0p0	rv	drms base 1.0 5.0 0.0 0.0
+drms_p1p0_M5p0_R0p0_d0p05	rv	drms base 1.0 5.0 0.0 0.05
+drms_p1p0_M5p0_R0p0_d1p0	rv	drms base 1.0 5.0 0.0 1.0
+drms_p1p0_M5p0_R1p0_d0p0	rv	drms base 1.0 5.0 1.0 0.0
+drms_p1p0_M5p0_R1p0_d0p05	rv	drms base 1.0 5.0 1.0 0.05
+drms_p1p0_M5p0_R1p0_d1p0	rv	drms base 1.0 5.0 1.0 1.0
+drms_p1p0_M5p0_R100p0_d0p0	rv	drms base 1.0 5.0 100.0 0.0
+drms_p1p0_M5p0_R100p0_d0p05	rv	drms base 1.0 5.0 100.0 0.05
+drms_p1p0_M5p0_R100p0_d1p0	rv	drms base 1.0 5.0 100.0 1.0
+drms_p1p0_M5p0_R100000p0_d0p0	rv	drms base 1.0 5.0 100000.0 0.0
+drms_p1p0_M5p0_R100000p0_d0p05	rv	drms base 1.0 5.0 100000.0 0.05
+drms_p1p0_M5p0_R100000p0_d1p0	rv	drms base 1.0 5.0 100000.0 1.0
+drms_p1p0_M8p0_R0p0_d0p0	rv	drms base 1.0 8.0 0.0 0.0
+drms_p1p0_M8p0_R0p0_d0p05	rv	drms base 1.0 8.0 0.0 0.05
+drms_p1p0_M8p0_R0p0_d1p0	rv	drms base 1.0 8.0 0.0 1.0
+drms_p1p0_M8p0_R1p0_d0p0	rv	drms base 1.0 8.0 1.0 0.0
+drms_p1p0_M8p0_R1p0_d0p05	rv	drms base 1.0 8.0 1.0 0.05
+drms_p1p0_M8p0_R1p0_d1p0	rv	drms base 1.0 8.0 1.0 1.0
+drms_p1p0_M8p0_R100p0_d0p0	rv	drms base 1.0 8.0 100.0 0.0
+drms_p1p0_M8p0_R100p0_d0p05	rv	drms base 1.0 8.0 100.0 0.05
+drms_p1p0_M8p0_R100p0_d1p0	rv	drms base 1.0 8.0 100.0 1.0
+drms_p1p0_M8p0_R100000p0_d0p0	rv	drms base 1.0 8.0 100000.0 0.0
+drms_p1p0_M8p0_R100000p0_d0p05	rv	drms base 1.0 8.0 100000.0 0.05
+drms_p1p0_M8p0_R100000p0_d1p0	rv	drms base 1.0 8.0 100000.0 1.0
+drms_p1p0_M10p0_R0p0_d0p0	rv	drms base 1.0 10.0 0.0 0.0
+drms_p1p0_M10p0_R0p0_d0p05	rv	drms base 1.0 10.0 0.0 0.05
+drms_p1p0_M10p0_R0p0_d1p0	rv	drms base 1.0 10.0 0.0 1.0
+drms_p1p0_M10p0_R1p0_d0p0	rv	drms base 1.0 10.0 1.0 0.0
+drms_p1p0_M10p0_R1p0_d0p05	rv	drms base 1.0 10.0 1.0 0.05
+drms_p1p0_M10p0_R1p0_d1p0	rv	drms base 1.0 10.0 1.0 1.0
+drms_p1p0_M10p0_R100p0_d0p0	rv	drms base 1.0 10.0 100.0 0.0
+drms_p1p0_M10p0_R100p0_d0p05	rv	drms base 1.0 10.0 100.0 0.05
+drms_p1p0_M10p0_R100p0_d1p0	rv	drms base 1.0 10.0 100.0 1.0
+drms_p1p0_M10p0_R100000p0_d0p0	rv	drms base 1.0 10.0 100000.0 0.0
+drms_p1p0_M10p0_R100000p0_d0p05	rv	drms base 1.0 10.0 100000.0 0.05
+drms_p1p0_M10p0_R100000p0_d1p0	rv	drms base 1.0 10.0 100000.0 1.0
+drms_p1000000p0_M3p0_R0p0_d0p0	rv	drms base 1000000.0 3.0 0.0 0.0
+drms_p1000000p0_M3p0_R0p0_d0p05	rv	drms base 1000000.0 3.0 0.0 0.05
+drms_p1000000p0_M3p0_R0p0_d1p0	rv	drms base 1000000.0 3.0 0.0 1.0
+drms_p1000000p0_M3p0_R1p0_d0p0	rv	drms base 1000000.0 3.0 1.0 0.0
+drms_p1000000p0_M3p0_R1p0_d0p05	rv	drms base 1000000.0 3.0 1.0 0.05
+drms_p1000000p0_M3p0_R1p0_d1p0	rv	drms base 1000000.0 3.0 1.0 1.0
+drms_p1000000p0_M3p0_R100p0_d0p0	rv	drms base 1000000.0 3.0 100.0 0.0
+drms_p1000000p0_M3p0_R100p0_d0p05	rv	drms base 1000000.0 3.0 100.0 0.05
+drms_p1000000p0_M3p0_R100p0_d1p0	rv	drms base 1000000.0 3.0 100.0 1.0
+drms_p1000000p0_M3p0_R100000p0_d0p0	rv	drms base 1000000.0 3.0 100000.0 0.0
+drms_p1000000p0_M3p0_R100000p0_d0p05	rv	drms base 1000000.0 3.0 100000.0 0.05
+drms_p1000000p0_M3p0_R100000p0_d1p0	rv	drms base 1000000.0 3.0 100000.0 1.0
+drms_p1000000p0_M5p0_R0p0_d0p0	rv	drms base 1000000.0 5.0 0.0 0.0
+drms_p1000000p0_M5p0_R0p0_d0p05	rv	drms base 1000000.0 5.0 0.0 0.05
+drms_p1000000p0_M5p0_R0p0_d1p0	rv	drms base 1000000.0 5.0 0.0 1.0
+drms_p1000000p0_M5p0_R1p0_d0p0	rv	drms base 1000000.0 5.0 1.0 0.0
+drms_p1000000p0_M5p0_R1p0_d0p05	rv	drms base 1000000.0 5.0 1.0 0.05
+drms_p1000000p0_M5p0_R1p0_d1p0	rv	drms base 1000000.0 5.0 1.0 1.0
+drms_p1000000p0_M5p0_R100p0_d0p0	rv	drms base 1000000.0 5.0 100.0 0.0
+drms_p1000000p0_M5p0_R100p0_d0p05	rv	drms base 1000000.0 5.0 100.0 0.05
+drms_p1000000p0_M5p0_R100p0_d1p0	rv	drms base 1000000.0 5.0 100.0 1.0
+drms_p1000000p0_M5p0_R100000p0_d0p0	rv	drms base 1000000.0 5.0 100000.0 0.0
+drms_p1000000p0_M5p0_R100000p0_d0p05	rv	drms base 1000000.0 5.0 100000.0 0.05
+drms_p1000000p0_M5p0_R100000p0_d1p0	rv	drms base 1000000.0 5.0 100000.0 1.0
+drms_p1000000p0_M8p0_R0p0_d0p0	rv	drms base 1000000.0 8.0 0.0 0.0
+drms_p1000000p0_M8p0_R0p0_d0p05	rv	drms base 1000000.0 8.0 0.0 0.05
+drms_p1000000p0_M8p0_R0p0_d1p0	rv	drms base 1000000.0 8.0 0.0 1.0
+drms_p1000000p0_M8p0_R1p0_d0p0	rv	drms base 1000000.0 8.0 1.0 0.0
+drms_p1000000p0_M8p0_R1p0_d0p05	rv	drms base 1000000.0 8.0 1.0 0.05
+drms_p1000000p0_M8p0_R1p0_d1p0	rv	drms base 1000000.0 8.0 1.0 1.0
+drms_p1000000p0_M8p0_R100p0_d0p0	rv	drms base 1000000.0 8.0 100.0 0.0
+drms_p1000000p0_M8p0_R100p0_d0p05	rv	drms base 1000000.0 8.0 100.0 0.05
+drms_p1000000p0_M8p0_R100p0_d1p0	rv	drms base 1000000.0 8.0 100.0 1.0
+drms_p1000000p0_M8p0_R100000p0_d0p0	rv	drms base 1000000.0 8.0 100000.0 0.0
+drms_p1000000p0_M8p0_R100000p0_d0p05	rv	drms base 1000000.0 8.0 100000.0 0.05
+drms_p1000000p0_M8p0_R100000p0_d1p0	rv	drms base 1000000.0 8.0 100000.0 1.0
+drms_p1000000p0_M10p0_R0p0_d0p0	rv	drms base 1000000.0 10.0 0.0 0.0
+drms_p1000000p0_M10p0_R0p0_d0p05	rv	drms base 1000000.0 10.0 0.0 0.05
+drms_p1000000p0_M10p0_R0p0_d1p0	rv	drms base 1000000.0 10.0 0.0 1.0
+drms_p1000000p0_M10p0_R1p0_d0p0	rv	drms base 1000000.0 10.0 1.0 0.0
+drms_p1000000p0_M10p0_R1p0_d0p05	rv	drms base 1000000.0 10.0 1.0 0.05
+drms_p1000000p0_M10p0_R1p0_d1p0	rv	drms base 1000000.0 10.0 1.0 1.0
+drms_p1000000p0_M10p0_R100p0_d0p0	rv	drms base 1000000.0 10.0 100.0 0.0
+drms_p1000000p0_M10p0_R100p0_d0p05	rv	drms base 1000000.0 10.0 100.0 0.05
+drms_p1000000p0_M10p0_R100p0_d1p0	rv	drms base 1000000.0 10.0 100.0 1.0
+drms_p1000000p0_M10p0_R100000p0_d0p0	rv	drms base 1000000.0 10.0 100000.0 0.0
+drms_p1000000p0_M10p0_R100000p0_d0p05	rv	drms base 1000000.0 10.0 100000.0 0.05
+drms_p1000000p0_M10p0_R100000p0_d1p0	rv	drms base 1000000.0 10.0 100000.0 1.0
+drms_p0p0_M3p0_R0p0_d0p0	rv	drms base 0.0 3.0 0.0 0.0
+drms_p0p0_M3p0_R0p0_d0p05	rv	drms base 0.0 3.0 0.0 0.05
+drms_p0p0_M3p0_R0p0_d1p0	rv	drms base 0.0 3.0 0.0 1.0
+drms_p0p0_M3p0_R1p0_d0p0	rv	drms base 0.0 3.0 1.0 0.0
+drms_p0p0_M3p0_R1p0_d0p05	rv	drms base 0.0 3.0 1.0 0.05
+drms_p0p0_M3p0_R1p0_d1p0	rv	drms base 0.0 3.0 1.0 1.0
+drms_p0p0_M3p0_R100p0_d0p0	rv	drms base 0.0 3.0 100.0 0.0
+drms_p0p0_M3p0_R100p0_d0p05	rv	drms base 0.0 3.0 100.0 0.05
+drms_p0p0_M3p0_R100p0_d1p0	rv	drms base 0.0 3.0 100.0 1.0
+drms_p0p0_M3p0_R100000p0_d0p0	rv	drms base 0.0 3.0 100000.0 0.0
+drms_p0p0_M3p0_R100000p0_d0p05	rv	drms base 0.0 3.0 100000.0 0.05
+drms_p0p0_M3p0_R100000p0_d1p0	rv	drms base 0.0 3.0 100000.0 1.0
+drms_p0p0_M5p0_R0p0_d0p0	rv	drms base 0.0 5.0 0.0 0.0
+drms_p0p0_M5p0_R0p0_d0p05	rv	drms base 0.0 5.0 0.0 0.05
+drms_p0p0_M5p0_R0p0_d1p0	rv	drms base 0.0 5.0 0.0 1.0
+drms_p0p0_M5p0_R1p0_d0p0	rv	drms base 0.0 5.0 1.0 0.0
+drms_p0p0_M5p0_R1p0_d0p05	rv	drms base 0.0 5.0 1.0 0.05
+drms_p0p0_M5p0_R1p0_d1p0	rv	drms base 0.0 5.0 1.0 1.0
+drms_p0p0_M5p0_R100p0_d0p0	rv	drms base 0.0 5.0 100.0 0.0
+drms_p0p0_M5p0_R100p0_d0p05	rv	drms base 0.0 5.0 100.0 0.05
+drms_p0p0_M5p0_R100p0_d1p0	rv	drms base 0.0 5.0 100.0 1.0
+drms_p0p0_M5p0_R100000p0_d0p0	rv	drms base 0.0 5.0 100000.0 0.0
+drms_p0p0_M5p0_R100000p0_d0p05	rv	drms base 0.0 5.0 100000.0 0.05
+drms_p0p0_M5p0_R100000p0_d1p0	rv	drms base 0.0 5.0 100000.0 1.0
+drms_p0p0_M8p0_R0p0_d0p0	rv	drms base 0.0 8.0 0.0 0.0
+drms_p0p0_M8p0_R0p0_d0p05	rv	drms base 0.0 8.0 0.0 0.05
+drms_p0p0_M8p0_R0p0_d1p0	rv	drms base 0.0 8.0 0.0 1.0
+drms_p0p0_M8p0_R1p0_d0p0	rv	drms base 0.0 8.0 1.0 0.0
+drms_p0p0_M8p0_R1p0_d0p05	rv	drms base 0.0 8.0 1.0 0.05
+drms_p0p0_M8p0_R1p0_d1p0	rv	drms base 0.0 8.0 1.0 1.0
+drms_p0p0_M8p0_R100p0_d0p0	rv	drms base 0.0 8.0 100.0 0.0
+drms_p0p0_M8p0_R100p0_d0p05	rv	drms base 0.0 8.0 100.0 0.05
+drms_p0p0_M8p0_R100p0_d1p0	rv	drms base 0.0 8.0 100.0 1.0
+drms_p0p0_M8p0_R100000p0_d0p0	rv	drms base 0.0 8.0 100000.0 0.0
+drms_p0p0_M8p0_R100000p0_d0p05	rv	drms base 0.0 8.0 100000.0 0.05
+drms_p0p0_M8p0_R100000p0_d1p0	rv	drms base 0.0 8.0 100000.0 1.0
+drms_p0p0_M10p0_R0p0_d0p0	rv	drms base 0.0 10.0 0.0 0.0
+drms_p0p0_M10p0_R0p0_d0p05	rv	drms base 0.0 10.0 0.0 0.05
+drms_p0p0_M10p0_R0p0_d1p0	rv	drms base 0.0 10.0 0.0 1.0
+drms_p0p0_M10p0_R1p0_d0p0	rv	drms base 0.0 10.0 1.0 0.0
+drms_p0p0_M10p0_R1p0_d0p05	rv	drms base 0.0 10.0 1.0 0.05
+drms_p0p0_M10p0_R1p0_d1p0	rv	drms base 0.0 10.0 1.0 1.0
+drms_p0p0_M10p0_R100p0_d0p0	rv	drms base 0.0 10.0 100.0 0.0
+drms_p0p0_M10p0_R100p0_d0p05	rv	drms base 0.0 10.0 100.0 0.05
+drms_p0p0_M10p0_R100p0_d1p0	rv	drms base 0.0 10.0 100.0 1.0
+drms_p0p0_M10p0_R100000p0_d0p0	rv	drms base 0.0 10.0 100000.0 0.0
+drms_p0p0_M10p0_R100000p0_d0p05	rv	drms base 0.0 10.0 100000.0 0.05
+drms_p0p0_M10p0_R100000p0_d1p0	rv	drms base 0.0 10.0 100000.0 1.0
+tdrv_Mm1p0_R0p0	rv	tdrv base -1.0 0.0
+tdrv_Mm1p0_R0p001	rv	tdrv base -1.0 0.001
+tdrv_Mm1p0_R1p0	rv	tdrv base -1.0 1.0
+tdrv_Mm1p0_R100p0	rv	tdrv base -1.0 100.0
+tdrv_Mm1p0_R1262p0	rv	tdrv base -1.0 1262.0
+tdrv_Mm1p0_R100000p0	rv	tdrv base -1.0 100000.0
+tdrv_M3p0_R0p0	rv	tdrv base 3.0 0.0
+tdrv_M3p0_R0p001	rv	tdrv base 3.0 0.001
+tdrv_M3p0_R1p0	rv	tdrv base 3.0 1.0
+tdrv_M3p0_R100p0	rv	tdrv base 3.0 100.0
+tdrv_M3p0_R1262p0	rv	tdrv base 3.0 1262.0
+tdrv_M3p0_R100000p0	rv	tdrv base 3.0 100000.0
+tdrv_M5p0_R0p0	rv	tdrv base 5.0 0.0
+tdrv_M5p0_R0p001	rv	tdrv base 5.0 0.001
+tdrv_M5p0_R1p0	rv	tdrv base 5.0 1.0
+tdrv_M5p0_R100p0	rv	tdrv base 5.0 100.0
+tdrv_M5p0_R1262p0	rv	tdrv base 5.0 1262.0
+tdrv_M5p0_R100000p0	rv	tdrv base 5.0 100000.0
+tdrv_M8p0_R0p0	rv	tdrv base 8.0 0.0
+tdrv_M8p0_R0p001	rv	tdrv base 8.0 0.001
+tdrv_M8p0_R1p0	rv	tdrv base 8.0 1.0
+tdrv_M8p0_R100p0	rv	tdrv base 8.0 100.0
+tdrv_M8p0_R1262p0	rv	tdrv base 8.0 1262.0
+tdrv_M8p0_R100000p0	rv	tdrv base 8.0 100000.0
+tdrv_M8p5_R0p0	rv	tdrv base 8.5 0.0
+tdrv_M8p5_R0p001	rv	tdrv base 8.5 0.001
+tdrv_M8p5_R1p0	rv	tdrv base 8.5 1.0
+tdrv_M8p5_R100p0	rv	tdrv base 8.5 100.0
+tdrv_M8p5_R1262p0	rv	tdrv base 8.5 1262.0
+tdrv_M8p5_R100000p0	rv	tdrv base 8.5 100000.0
+tdrv_M10p0_R0p0	rv	tdrv base 10.0 0.0
+tdrv_M10p0_R0p001	rv	tdrv base 10.0 0.001
+tdrv_M10p0_R1p0	rv	tdrv base 10.0 1.0
+tdrv_M10p0_R100p0	rv	tdrv base 10.0 100.0
+tdrv_M10p0_R1262p0	rv	tdrv base 10.0 1262.0
+tdrv_M10p0_R100000p0	rv	tdrv base 10.0 100000.0

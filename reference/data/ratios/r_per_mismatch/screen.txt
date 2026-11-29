@@ -1,0 +1,1 @@
+Enter name of control file (cr=ratios_of_loop_program_output.ctl; ctl-brk to quit):   ERROR:  per_f2, per_f1 not equal; QUIT

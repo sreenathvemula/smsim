@@ -1,0 +1,5 @@
+ Parameter file: x_base.params
+    M    Rrup   F_FF     Rps  Freq(Hz)    Per(s) fds:x_______ fvs:x_______ fas:x_______   ln_fas 
+ 5.00   20.00   2.10   20.11 1.000E+00 1.000E+00  5.85935E-02  3.68154E-01  2.31318E+00   0.8386 
+ 5.00   20.00   2.10   20.11       NaN       NaN          NaN          NaN          NaN      NaN 
+ 5.00   20.00   2.10   20.11-1.000E+01-1.000E-01          NaN          NaN          NaN      NaN 

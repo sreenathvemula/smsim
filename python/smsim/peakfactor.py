@@ -17,37 +17,34 @@ of about 1e-5, comparable to float32 round-off in A = 1 - exp(-a^2/2) at small a
 
 import numpy as np
 
+from .f32math import expf, logf, vexpf, vlogf, vpowf
 from .integrate import qromb
 
 _F = np.float32
 
 
 def _fexp(x):
-    """expf: the float64 exponential rounded to float32 (numpy's float32 exp can be one unit in the last place off,
-    and a difference there is amplified by 1 - exp(y) and by 1 - xi*exp(-z**2) when these are near 0 or 1)."""
-    with np.errstate(all="ignore"):
-        return np.exp(np.asarray(x, dtype=np.float64)).astype(_F)
+    """expf of the C runtime that the Fortran executable uses (a difference of one unit in the last place is amplified by
+    1 - exp(y) and by 1 - xi*exp(-z**2) when these are near 0 or 1, and moves the peak factor by a few float32 units)."""
+    return vexpf(x)
 
 
 def _flog(x):
-    """logf: the float64 logarithm rounded to float32."""
-    with np.errstate(all="ignore"):
-        return np.log(np.asarray(x, dtype=np.float64)).astype(_F)
+    """logf of the C runtime."""
+    return vlogf(x)
 
 
 def _fpow(x, y):
-    """powf with float32 numpy: this matches the C runtime on the tolerance-limited sums of pf_dk80eq2pdf better than the
-    float64 power rounded to float32 does (the exponential and logarithm are better as float64 rounded)."""
-    with np.errstate(all="ignore"):
-        return np.power(np.asarray(x, dtype=_F), _F(y))
+    """powf of the C runtime."""
+    return vpowf(x, _F(y))
 
 
 def cl68_integrand(z, xi, an):
     """2*(1 - (1 - xi*exp(-z**2))**an), computed as in the Mueller form (float32). Ports cl68_integrand."""
     z, xi, an = _F(z), _F(xi), _F(an)
     with np.errstate(all="ignore"):
-        y = an * _flog(_F(1.0) - xi * _fexp(-(z * z)))
-        return float(_F(2.0) * (_F(1.0) - _fexp(y)))
+        y = an * logf(_F(1.0) - xi * expf(-(z * z)))
+        return float(_F(2.0) * (_F(1.0) - expf(y)))
 
 
 def cl68_numrcl_int(an, xi, zup):

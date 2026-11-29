@@ -1,0 +1,2 @@
+ Enter name of input parameter file (cr = reff.ctl): 
+ The control file has the wrong version number; STOP!

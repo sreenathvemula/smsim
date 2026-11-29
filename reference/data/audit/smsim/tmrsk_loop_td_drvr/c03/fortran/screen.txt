@@ -1,0 +1,14 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: case.ctl
+ Desired summary file: case.sum
+ params file: case.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    2.19999999E-02   3.79999995       19.7000008       21.2608185       3.09889889       21.4854736       0.00000000       9.99999978E-03
+
++ Compute accelerogram #    1 of    5 and rs at    3 periods.
++ Compute accelerogram #    2 of    5 and rs at    3 periods.
++ Compute accelerogram #    3 of    5 and rs at    3 periods.
++ Compute accelerogram #    4 of    5 and rs at    3 periods.
++ Compute accelerogram #    5 of    5 and rs at    3 periods.

@@ -1,0 +1,22 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =           12   367.600006    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10    7.9    0.0   10.8  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10  155.5    0.0  155.7  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10    7.9    0.0   10.8  5.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10  155.5    0.0  155.7  5.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.28    7.9    0.0   10.8  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.28  155.5    0.0  155.7  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.28    7.9    0.0   10.8  5.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.28  155.5    0.0  155.7  5.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.76    7.9    0.0   10.8  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.76  155.5    0.0  155.7  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.76    7.9    0.0   10.8  5.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.76  155.5    0.0  155.7  5.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    2.10    7.9    0.0   10.8  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    2.10  155.5    0.0  155.7  4.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    2.10    7.9    0.0   10.8  5.10   367.60 0.028
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    2.10  155.5    0.0  155.7  5.10   367.60 0.028

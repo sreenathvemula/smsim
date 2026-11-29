@@ -53,11 +53,14 @@ def compare_text(py_text, ref_text, what, rtol=1e-5, rtol_of=None, skip=SKIP, at
 
 
 def stage(params_dir, fortran_dir, dest):
-    """Copy the params files the Fortran run used into dest."""
+    """Copy the params files the Fortran run used into dest, and the two pars files that they name without a folder
+    (the Fortran run folder held copies as well, which the harness removed after the run)."""
     for f in Path(params_dir).glob("*.params"):
+        shutil.copy(f, dest)
+    for f in (Path(params_dir).parent / "smsim_inputs" / "run_ena").glob("*.pars"):
         shutil.copy(f, dest)
 
 
 def output_names(folder):
-    """Names of the files a run left in folder, apart from params files and the screen log."""
-    return sorted(p.name for p in Path(folder).iterdir() if p.suffix != ".params" and p.name != "screen.txt")
+    """Names of the files a run left in folder, apart from params and pars files and the screen log."""
+    return sorted(p.name for p in Path(folder).iterdir() if p.suffix not in (".params", ".pars") and p.name != "screen.txt")

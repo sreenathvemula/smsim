@@ -1,0 +1,4 @@
+ Inside getInputParameters:
+   move_site, FaultStrike = 
+ T  -10.0000000    
+  WARNING: Cannot request move site if the fault strike /= 0.0; resetting move site to  F

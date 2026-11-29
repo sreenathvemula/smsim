@@ -1,0 +1,13 @@
+audit case
+case.params
+
+y
+n
+n
+0.05 0.041 9.79 6
+6.2
+8.4
+
+n
+n
+n

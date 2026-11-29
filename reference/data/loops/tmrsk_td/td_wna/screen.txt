@@ -1,0 +1,17 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_wna.ctl
+ Desired summary file: td_wna.sum
+ params file: wna_td3.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       15.0000000       15.6318512       4.41570425       16.2435589       250.000000       3.50000001E-02
+
++ Compute accelerogram #    1 of    3 and rs at    2 periods.
++ Compute accelerogram #    2 of    3 and rs at    2 periods.
++ Compute accelerogram #    3 of    3 and rs at    2 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       60.0000000       60.1610718       4.41570425       60.3229065       250.000000       3.50000001E-02
+
++ Compute accelerogram #    1 of    3 and rs at    2 periods.
++ Compute accelerogram #    2 of    3 and rs at    2 periods.
++ Compute accelerogram #    3 of    3 and rs at    2 periods.

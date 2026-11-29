@@ -1,0 +1,12 @@
+ log Sd(cm), T, damp =   0.3490  0.20
+ Date: 2026/11/29
+ Time Start: 02:36:52.950
+ file with input parameters: case.params         
+ maglow, maghigh, dmag, nmag:
+    3.90  5.70  0.90   3
+ rlow, rhigh, dlogr, ndist:
+      4.0   57.8    0.6   3
+     Rxh logRxh    h       R  logR   f_ff    rmod       3.90 logPSA       4.80 logPSA       5.70 logPSA
+    4.00   0.60  6.5    7.63  0.88    5.19    9.23  1.035E-02 -1.985  4.650E-02 -1.333  1.264E-01 -0.898
+   15.21   1.18  6.5   16.54  1.22    5.19   17.33  3.925E-03 -2.406  1.798E-02 -1.745  5.099E-02 -1.293
+   57.80   1.76  6.5   58.16  1.76    5.19   58.40  1.032E-03 -2.986  4.833E-03 -2.316  1.438E-02 -1.842

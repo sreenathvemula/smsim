@@ -1,0 +1,5 @@
+ Parameter file: case.params
+! Parameters for Rjb2Rrup conversion: m1, h1, c1, c2, c3, m2, h2 =   3.750E+00  8.000E+00  0.000E+00 -1.707E+00  3.034E-01  7.500E+00  0.000E+00
+  damp      T:tmrs      F:tmrs      M     Rjb     h    Rrup     F_FF     Rps     k0 numsource   S:tmrs gmim_V76(useDK80eq2)(g) gmim_V76(useDK80eq2)(cgs)
+ 0.050 3.40000E-02 2.94118E+01  7.200   60.00  0.15   60.00  380.943  385.64 0.0100         1    85.93            1.796882E-03              1.762741E+00
+ 0.050 4.70000E-02 2.12766E+01  7.200   60.00  0.15   60.00  380.943  385.64 0.0100         1    85.93            1.797342E-03              1.763193E+00

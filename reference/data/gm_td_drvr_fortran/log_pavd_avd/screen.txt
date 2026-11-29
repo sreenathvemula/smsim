@@ -1,0 +1,26 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = ena.gmtd.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping, perlow, perhigh, nper: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.m5.50r150.0_rs.td.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file for to contain pga, pgv, pgd ("Enter" = ena.m5.50r150.0_pavd.td.col):
+  tl, th, tdiv, t_pgd(1,2)=   5.00000007E-02   12.0000000       3.93597937       3.04879642       12.0000000    
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    3)? 
+    Enter file name for time series ("Enter" = ena.m5.50r150.0_avd.td.col):
+
++ Compute accelerogram #    1 of    3 and rs at    5 periods.
++ Compute accelerogram #    2 of    3 and rs at    5 periods.
++ Compute accelerogram #    3 of    3 and rs at    5 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 

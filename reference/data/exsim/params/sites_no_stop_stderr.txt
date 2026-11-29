@@ -1,0 +1,24 @@
+At line 991 of file test_exsim_params_full.for (unit = 99, file = 'sites_no_stop.params')
+Fortran runtime error: End of file
+
+Error termination. Backtrace:
+#0  0x750f6139 in read_sf
+	at ../../../libgfortran/io/transfer.c:473
+#1  0x750f5b11 in read_default_char1
+	at ../../../libgfortran/io/read.c:546
+#2  0x75112886 in formatted_transfer_scalar_read
+	at ../../../libgfortran/io/transfer.c:1866
+#3  0x75112083 in formatted_transfer
+	at ../../../libgfortran/io/transfer.c:2616
+#4  0x75060610 in wrap_scalar_transfer
+	at ../../../libgfortran/io/transfer.c:2659
+#5  0x78c0ae74 in ???
+#6  0x78c110be in ???
+#7  0x78c12688 in ???
+#8  0x78c012fd in __tmainCRTStartup
+	at crt/crtexe.c:267
+#9  0x78c01415 in mainCRTStartup
+	at crt/crtexe.c:188
+#10  0x1f4cdda6 in ???
+#11  0x20c99c5b in ???
+#12  0xffffffff in ???

@@ -1,0 +1,10 @@
+ena_osc0 data:variants/rv_ena_osc0.params
+ena_osc1 data:variants/rv_ena_osc1.params
+ena_osc2 data:variants/rv_ena_osc2.params
+ena_osc3 data:variants/rv_ena_osc3.params
+ena_osc4 data:variants/rv_ena_osc4.params
+ena_osc5 data:variants/rv_ena_osc5.params
+ena_eps3 data:variants/rv_ena_eps3.params
+stafford_opt data:variants/rv_stafford_opt.params
+wna_acr data:variants/rv_wna_acr.params
+ofr data:variants/rv_ofr.params

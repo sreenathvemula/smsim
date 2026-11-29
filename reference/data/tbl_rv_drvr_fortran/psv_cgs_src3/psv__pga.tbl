@@ -1,0 +1,11 @@
+ log pga(cm/s/s)
+ Date: 2026/11/29
+ Time Start: 02:50:06.346
+ file with input parameters: ena_src3.params     
+ maglow, maghigh, dmag, nmag:
+    5.50  6.50  1.00   2
+ rlow, rhigh, dlogr, ndist:
+     10.0  100.0    1.0   2
+     Rxh logRxh    h       R  logR   f_ff    rmod       5.50 logPSA       6.50 logPSA
+   10.00   1.00  0.0   10.00  1.00    0.01   10.00  3.656E+02  2.563  8.400E+02  2.924
+  100.00   2.00  0.0  100.00  2.00    8.70  100.38  9.317E+00  0.969  2.855E+01  1.456

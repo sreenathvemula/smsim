@@ -1,0 +1,11 @@
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+ Inside getInputParameters:
+   move_site, FaultStrike = 
+ T   13.2299995    
+  WARNING: Cannot request move site if the fault strike /= 0.0; resetting move site to  F
+  amag, stress =    6.61000013       145.800003    
+ Working on Site #           1   36.4760017      -119.116997    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           1   136.062531       24.5100002       0.00000000       0.00000000      -136.740646    
+  Working on hypocenter #            1
+  located at i0, j0 =            6           2

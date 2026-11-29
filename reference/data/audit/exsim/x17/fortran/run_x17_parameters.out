@@ -1,0 +1,78 @@
+         modeling parameters     
+Fault Strike              =   282.20
+Fault dip                 =    39.80
+Fault depth to upper edge =     1.09
+Fault Length              =    19.210
+Fault Width               =     8.010
+ratio of rupture to s-wave velocity =     0.82
+FaultLat                  =    35.00
+FaultLon                  =  -118.00
+No.of subs along strike   =        6
+No.of subs along dip      =        5
+subfault length           =     3.20
+subfault width            =     1.60
+i_rise_time (1=orig,2=1/f0) =  2
+iseed, nsims =       -46886    2
+-----------------------------------------------
+input hypocenter at position    =  -1.000E+00 -1.000E+00
+input hypocenter at subfault    =    0   0
+n_hypocenters    =    1
+Mag.                      =     6.29
+-----------------------------------------------
+dt (sec)                  =   0.0100
+beta (km/s)               =     3.55
+density (rho), gr/cm3     =     2.76
+prtitn                    =     0.71
+rtp                       =     0.55
+fs                        =     2.00
+pulsing Percentage        =    50.00
+iflagscalefactor (1=vel^2; 2=acc^2;  3=asymptotic acc^2 (dmb)) = 2
+flocut, nslope            =   0.000  8
+iflagfas_avg              = 3
+iflagpsa_avg_over_hypos   = 2
+iflagpsa_avg_over_sims   = 3
+stress parameter (bars)   =    69.20
+fmax                      =    11.19
+kappa                     =   0.0000
+-----------------------------------------------
+         Corner Frequency    
+Dynamic Corner Frequency Flag is  ON =    1
+-----------------------------------------------
+ fr1, qr1, s1q, ft1, ft2, fr2, qr2, s2q, c_q, qt1, stq  = 
+   1.00000000       581.000000      0.444599986       1.17200005       2.85999990       1.00000000       473.000000      0.146899998       3.75200009       623.478271     -0.136589423    
+ Path duration: ndur_hinges, rpathdur, pathdur, durslope: 
+  4
+   0.0   0.00
+  13.3   0.10
+  26.4   3.50
+ 171.2   4.20
+  0.026
+ gspread: i, nsprd_segs, r_ref, rlow, a_s, b_s, m_s
+           1           2   1.00000000       1.00000000      -1.17299998       0.00000000       6.50000000    
+           2           2   1.00000000       72.8000031     -0.444200009     -0.100000001       6.50000000    
+-----------------------------------------------
+window applied               = Saragoni-Hart
+-----------------------------------------------
+ Crustal amps from file crust.txt
+    freq     amp
+   0.010   1.150
+   0.050   1.234
+   0.246   1.408
+   1.220   1.430
+   6.049   1.554
+  30.000   1.744
+-----------------------------------------------
+ site amps from file siteamp.txt
+    freq     amp
+   0.010   1.163
+  30.000   1.211
+-----------------------------------------------
+-----------------------------------------------
+         Analytical Pulse parameters     
+-----------------------------------------------
+Analytical Flag is  OFF   =     0
+
+tpadl, tpadt, dt(sec)                     :     5.800     3.100     0.010
+For site   1 siteLocation coordinates 1&2 =     36.33  -119.30
+
+  For site   1 elapsed time (sec) =   0.09

@@ -1,0 +1,17 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_stafford.ctl
+ Desired summary file: td_stafford.sum
+ params file: stafford_td3.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.00000000       20.0000000       21.1777210      0.778379798       21.9561005       0.00000000       3.90000008E-02
+
++ Compute accelerogram #    1 of    3 and rs at    2 periods.
++ Compute accelerogram #    2 of    3 and rs at    2 periods.
++ Compute accelerogram #    3 of    3 and rs at    2 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.00000000       20.0000000       20.1271458       2.46095276       22.5880985       99.3848801       3.90000008E-02
+
++ Compute accelerogram #    1 of    3 and rs at    2 periods.
++ Compute accelerogram #    2 of    3 and rs at    2 periods.
++ Compute accelerogram #    3 of    3 and rs at    2 periods.

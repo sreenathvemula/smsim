@@ -1,0 +1,4 @@
+ Parameter file: ena_src11.params
+  damp      per     freq      M       R    F_FF    Rmod numsource  stress  sd:src11___ psv:src11___ psa:src11___ sem/psv:src11___  sdgm:src11___ psvgm:src11___ psagm:src11___ sem_psvgm:src11___
+ 0.020   0.3000    3.333  5.500    8.00    3.45    8.71        11  171.90    8.747E-01    1.832E+01    3.837E+02        2.504E-01      8.059E-01      1.688E+01      3.535E+02          1.356E+00
+ 0.020   3.0000    0.333  5.500    8.00    3.45    8.71        11  171.90    3.054E+00    6.396E+00    1.340E+01        3.151E-01      2.793E+00      5.849E+00      1.225E+01          1.335E+00

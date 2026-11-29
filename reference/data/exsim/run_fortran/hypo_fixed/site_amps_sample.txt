@@ -1,0 +1,2 @@
+1 ! no amplification
+ 1.0 1.00

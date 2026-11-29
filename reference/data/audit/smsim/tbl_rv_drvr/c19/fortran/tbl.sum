@@ -1,0 +1,135 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+!                                                                                                   
+!Name of Summary File:                                                                              
+tbl.sum
+!Comment:                                                                                           
+ audit
+!Name of File with Input Parameters:                                                                
+case.params
+!Tag:                                                                                               
+tbl_
+!V1 V2                                                                                              
+   760.00 1500.00
+!mag                                                                                                
+  5.20 1.00  3
+!r                                                                                                  
+    3.30  162.00   4
+ *** Results computed using tbl_rv_drvr ***
+
+ Date: 2026/11/29
+ Time Start: 02:36:56.282
+
+ file with parameters: case.params         
+ !Title:
+      audit case 19                                                       
+ !rho, beta, prtitn, rtp, fs:
+   2.88  3.75 0.710 0.55 2.00
+ !spectral shape: source number, pf_a, pd_a, pf_b, pd_b
+ !  (1=Single Corner;2=Joyner;3=A93;...;8=Jena;9=AS00;10=A05;11=Generalized multiplicative 2-corner; 12=Generalized additive 2-corner)
+ !  pf, pd (1-corner spectrum = 1/(1+(f/fc)**pf)**pd; 0.0 otherwise)
+ !  (usual model: pf=2.0,pd=1.0; Butterworth: pf=4.0,pd=0.5)
+ !  (Note: power of high freq decay --> pf*pd)
+ !  NOTE: see a params file for more complete description of parameters
+  11 2.00 0.50 2.00 0.50
+ ! stress specification:  istress_model, scoeff01, scoeff02, scoeff03, scoeff04, scoeff05
+ !  (see params file for meaning of params)
+  1  3.4320E+02  0.0000E+00  5.5790E+00  4.0000E+00  0.0000E+00
+ ! spectral scaling:  c1_fa, c2_fa, amagc4fa, c1_eps, c2_eps, amagc4eps, mag4eps1
+ !  (fbdfa, amagc for Joyner model, usually 4.0, 7.0)
+ !  (not used for srce 3, but placeholders still needed)
+ !  NOTE: see ofr.params for more complete description of parameters
+  1.181E+00 -3.249E-01  0.00  0.000E+00  0.000E+00  0.00 0.00
+ !
+ !finite_fault factor specification:
+DeltaM (0 0 0 0 0 0 0 if a finite-fault factor is not to be used)
+ !
+
+ !    If iflag_f_ff = 1: rps = sqrt(r^2 + f_ff^2))
+ !    If iflag_f_ff = 2: rps =  r + f_ff
+ !   Use rps in the calculations (this variable is called rmod in the code; it should be changed to rps to
+ !   reflect my current preferred terminology.  I do not have time to do this now).
+ !  Specification of the finite-fault factor h:
+ !    If nlines = 1
+ !      log10(f_ff) = c1 + c2*amag
+ !    If nlines = 2
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh
+ !      where Mh is determined by the intersection of the two lines
+ !      (this is computed in the program)
+ !    If nlines = 3
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh-DeltaM/2
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh+DeltaM/2
+ !      log10(f_ff) given by a cubic in amag between the two lines (this
+ !        produces a smooth transition over the magnitude range DeltaM
+ !    If nlines = 999, uses a single equation approximation of the nlines=3 spreading function, as discussed in generalize_boore-thompson_2015_finite-fault_factor.v3.pdf, included in the SMSIM distribution file
+ !    If nlines = 1000, implements Staffords equation, with h_a = c1, h_b = c2, h_g = c3, h_d = c4, and h_e = DeltaM
+           1         999  -1.72000003      0.430000007     -0.405000001      0.234999999       2.20900011    
+     mh_f_ff, m1t_f_ff, m2t_f_ff =   6.74  2.21  0.00
+     c0t_f_ff, c1t_f_ff, c2t_f_ff, c3t_f_ff =   0.000E+00  0.000E+00  0.000E+00  0.000E+00
+ i_gsprd_option =  5
+  r1_dmb_gsprd, pgsprd_r_le_r1_lf, pgsprd_r_le_r1_hf, pgsprd_r_gt_r1, ft1_dmb_gsprd, ft2_dmb_gsprd = 
+  11.82  0.00  0.00  0.00  0.00  0.00
+ gsprd: r_ref, nsegs, (rlow(i), a_s, b_s, m_s(i))  (Usually set r_ref = 1.0 km)
+    1.00
+    3
+     1.00 -1.262E+00  0.000E+00 6.50
+    68.50 -6.614E-01  1.000E-01 6.50
+   111.10 -7.791E-01  0.000E+00 6.50
+ q: fr1, Q0, eta_a, eta_b, eta_g, c_q
+ ******  243.50 0.7120 0.1829 4.6130 3.53
+ source duration: weights of 1/fa, 1/fb
+  1.00 0.00
+ path duration: nknots, (rdur(i), dur(i), slope of last segment
+    3
+     0.0   0.00
+   216.2  11.70
+   396.6  15.30
+   1.494E-01
+ site amplification: namps, (famp(i), amp(i))
+    6
+    0.001  1.010
+    0.007  1.105
+    0.045  1.345
+    0.302  1.447
+    2.027  1.457
+   13.605  1.592
+ site diminution parameters: fm, akappa, dkappadmag, amagkref
+    0.000  2.848E-02  0.000E+00 5.49
+ low-cut filter parameters: fcut, nslope
+    0.000  8
+ high-cut filter parameters: 
+   itype_hcfilt
+     0=no high-cut filter (but the other parameters are needed as placeholders)
+     1=raised half cycle of cosine
+     2= quarter cycle of a cosine
+     fhc1, fhc2 (low and high frequency
+     eta_hcfilt (power of cosine)
+           2   11.5900002       30.8099995       2.41799998    
+ parameters for rv calcs: zup, eps_int, amp_cutoff, osc_crrctn
+   10.00  1.000E-05  1.000E-02  4
+ WNA Trms4osc coefficients from file bt15_wna_acr_trms4osc.dk_rms2pk.pars
+ ENA Trms4osc coefficients from file bt15_ena_scr_trms4osc.dk_rms2pk.pars
+ fup calculated in driver =  5.147E+01
+!Units (0=cgs; 1=g):                                                                                
+           0
+!Type of Response Spectrum (0=Sd; 1=PSV; 2=PSA):                                                    
+           2
+!damp, nper                                                                                         
+  0.200   4
+!per, h                                                                                             
+
+ Writing results into table  tbl_0p18.tbl                                                                    
+ Perosc, h, V1, V2, AmpBJF:    0.184   3.60  760.01500.0  8.300E-01
+
+ Writing results into table  tbl__pgv.tbl                                                                    
+ Perosc, h, V1, V2, AmpBJF:   -1.000   0.70  760.01500.0  1.000E+00
+
+ Writing results into table  tbl_0p03.tbl                                                                    
+ Perosc, h, V1, V2, AmpBJF:    0.033   2.90  760.01500.0  8.659E-01
+
+ Writing results into table  tbl_0p99.tbl                                                                    
+ Perosc, h, V1, V2, AmpBJF:    0.987   5.20  760.01500.0  6.226E-01
+
+ Total elapsed time (sec):   6.430E-01

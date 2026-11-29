@@ -1,0 +1,18 @@
+!Control file for crustal_amps_interpolate:
+!
+! Revision date
+   02/10/15
+!Files with site amps:
+  amps_a.txt
+!vel, dens used for input site amps
+  3.7 2.8
+!vel, dens for modified site amps
+  2.0 2.6
+!log-spaced (0) or individual (1)
+ 0
+!freqs
+  50 0.005 100
+!Type of interpolation:
+ 3
+!File with output:
+  out_ca_09.txt

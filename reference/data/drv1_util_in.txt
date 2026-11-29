@@ -1,0 +1,5 @@
+  ! leading blank then bang
+!x
+|y
+   
+z

@@ -1,0 +1,30 @@
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+  amag, stress =    5.15999985       117.699997    
+ Working on Site #           1   35.3940010      -117.792999    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           9  -42.3466988       3.50999999       0.00000000       42.3466988       21.7814484    
+  Working on hypocenter #            1
+  located at i0, j0 =            4           1
+  Working on hypocenter #            2
+  located at i0, j0 =            4           1
+  Working on hypocenter #            3
+  located at i0, j0 =            7           1
+ Working on Site #           2   36.0449982      -117.672997    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           9  -96.6529236       3.50999999       0.00000000       96.6529236       70.6353073    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+  Working on hypocenter #            2
+  located at i0, j0 =            3           1
+  Working on hypocenter #            3
+  located at i0, j0 =            2           1
+ Working on Site #           3   35.4129982      -117.755997    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           9  -46.2947159       3.50999999       0.00000000       46.2947159       21.2658768    
+  Working on hypocenter #            1
+  located at i0, j0 =            7           1
+  Working on hypocenter #            2
+  located at i0, j0 =            1           1
+  Working on hypocenter #            3
+  located at i0, j0 =            2           1

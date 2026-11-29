@@ -1,0 +1,23 @@
+**********************************************
+*******  Average PSA and Fourier spectrum over      1 simulations and     1 hypocenters *******
+*******     Site #   1
+damping:   5%
+   4 samples
+Mag.                               =     5.60
+Type of site location (1=lat,long; 2=R,Az; 3=N,E): 2
+Site coordinates:   1.500E+01  4.500E+01
+depth                              =     1.00
+distance from fault origin to site =    15.00
+azimuth from fault origin to site  =    45.00
+fault Dis.(km)                     =    11.81
+Input Parameters file =  run_win_boxcar_taper0_parameters.out                                                                                    
+ data format: (1x,f10.3, 1p, 1x,e11.4, 5x,e11.4, 2x,e11.4, 1x,e11.4)
+   freq(Hz)     per(s) FAS(cm/sec) avgPSA(cm/s**2) avgPSV(cm/s)   avgSD(cm)        minY        maxY
+     -1.000        NaN         NaN             NaN   2.4656E+00         NaN
+    999.900      0.000         NaN      5.9772E+01          NaN         NaN  5.9772E+01  5.9772E+01
+      0.500      2.000  2.0085E+00      5.3996E+00   1.7188E+00  5.4710E-01
+      1.357      0.737  4.3642E+00      2.6920E+01   3.1569E+00  3.7019E-01
+      3.684      0.271  1.3661E+01      1.5550E+02   6.7180E+00  2.9022E-01
+     10.000      0.100  9.4679E+00      1.5565E+02   2.4773E+00  3.9427E-02
+
+

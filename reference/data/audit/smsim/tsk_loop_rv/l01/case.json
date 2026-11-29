@@ -1,0 +1,19 @@
+{
+ "rho": 3.08,
+ "beta": 3.07,
+ "numsource": 6,
+ "istress": 1,
+ "fff": 4,
+ "gsprd": 1,
+ "q": 1,
+ "osc_crrctn": 3,
+ "itype_hcfilt": 0,
+ "eps_int": "1.0E-3",
+ "window": 1,
+ "dt": 0.02,
+ "nsims": 4,
+ "seed": 26495,
+ "iran_type": 0,
+ "gsprd_q": 1,
+ "program": "tsk_loop_rv"
+}

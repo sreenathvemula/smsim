@@ -1,0 +1,4 @@
+ Parameter file: x_stress_lo.params
+  damp      per     freq      M       R    F_FF    Rmod numsource  stress  sd:x_______ psv:x_______ psa:x_______ psa/pga:x_______ domfrqpsv  dursource    durpath      durex       trms
+ 0.050   0.2000    5.000  9.500 1000.00   52.47 1001.38         1    0.00   -3.180E-01   -9.990E+00   -3.138E+02        3.142E+01    1.1501  7.128E+03  1.137E+02  7.242E+03  7.242E+03
+ 0.050   5.0000    0.200  9.500 1000.00   52.47 1001.38         1    0.00   -7.950E+00   -9.990E+00   -1.255E+01        1.257E+00    0.1884  7.128E+03  1.137E+02  7.242E+03  7.242E+03

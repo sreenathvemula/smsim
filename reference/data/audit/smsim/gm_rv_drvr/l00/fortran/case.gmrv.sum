@@ -1,0 +1,139 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+audit case                                                                      
+ output file: case.gmrv.sum
+ *** Results computed using GM_RV_DRVR ***
+
+ Date: 2026/11/29
+ Time Start: 02:36:44.458
+
+ file with parameters: case.params         
+ !Title:
+      audit case 32                                                       
+ !rho, beta, prtitn, rtp, fs:
+   2.42  3.90 0.710 0.55 2.00
+ !spectral shape: source number, pf_a, pd_a, pf_b, pd_b
+ !  (1=Single Corner;2=Joyner;3=A93;...;8=Jena;9=AS00;10=A05;11=Generalized multiplicative 2-corner; 12=Generalized additive 2-corner)
+ !  pf, pd (1-corner spectrum = 1/(1+(f/fc)**pf)**pd; 0.0 otherwise)
+ !  (usual model: pf=2.0,pd=1.0; Butterworth: pf=4.0,pd=0.5)
+ !  (Note: power of high freq decay --> pf*pd)
+ !  NOTE: see a params file for more complete description of parameters
+   1 2.00 1.00 0.00 0.00
+ ! stress specification:  istress_model, scoeff01, scoeff02, scoeff03, scoeff04, scoeff05
+ !  (see params file for meaning of params)
+  4  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00  0.0000E+00
+ ! spectral scaling:  c1_fa, c2_fa, amagc4fa, c1_eps, c2_eps, amagc4eps, mag4eps1
+ !  (fbdfa, amagc for Joyner model, usually 4.0, 7.0)
+ !  (not used for srce 3, but placeholders still needed)
+ !  NOTE: see ofr.params for more complete description of parameters
+  0.000E+00  0.000E+00  0.00  0.000E+00  0.000E+00  0.00 0.00
+ !
+ !finite_fault factor specification:
+DeltaM (0 0 0 0 0 0 0 if a finite-fault factor is not to be used)
+ !
+
+ !    If iflag_f_ff = 1: rps = sqrt(r^2 + f_ff^2))
+ !    If iflag_f_ff = 2: rps =  r + f_ff
+ !   Use rps in the calculations (this variable is called rmod in the code; it should be changed to rps to
+ !   reflect my current preferred terminology.  I do not have time to do this now).
+ !  Specification of the finite-fault factor h:
+ !    If nlines = 1
+ !      log10(f_ff) = c1 + c2*amag
+ !    If nlines = 2
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh
+ !      where Mh is determined by the intersection of the two lines
+ !      (this is computed in the program)
+ !    If nlines = 3
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh-DeltaM/2
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh+DeltaM/2
+ !      log10(f_ff) given by a cubic in amag between the two lines (this
+ !        produces a smooth transition over the magnitude range DeltaM
+ !    If nlines = 999, uses a single equation approximation of the nlines=3 spreading function, as discussed in generalize_boore-thompson_2015_finite-fault_factor.v3.pdf, included in the SMSIM distribution file
+ !    If nlines = 1000, implements Staffords equation, with h_a = c1, h_b = c2, h_g = c3, h_d = c4, and h_e = DeltaM
+           2           1 -0.805000007      0.247099996       0.00000000       0.00000000       0.00000000    
+     mh_f_ff, m1t_f_ff, m2t_f_ff =  99.90  0.00  0.00
+     c0t_f_ff, c1t_f_ff, c2t_f_ff, c3t_f_ff =   0.000E+00  0.000E+00  0.000E+00  0.000E+00
+ i_gsprd_option =  6
+  r1_dmb_gsprd, pgsprd_r_le_r1_lf, pgsprd_r_le_r1_hf, pgsprd_r_gt_r1, ft1_dmb_gsprd, ft2_dmb_gsprd = 
+  10.00  0.00  0.00  0.00  0.00  0.00
+ gsprd: r_ref, g1_gsprd, rt_gsprd, g2_gsprd, grat_gsprd, xi_gsprd  (Usually set r_ref = 1.0 km)
+    1.000
+      -1.26      30.11      -0.41       1.20
+       3.26
+ q: fr1, Q0, eta_a, eta_b, eta_g, c_q
+ ******  321.10 0.4020 0.2750 5.1290 3.71
+ source duration: weights of 1/fa, 1/fb
+  0.70 0.30
+ path duration: nknots, (rdur(i), dur(i), slope of last segment
+    2
+     0.0   0.00
+    14.4   0.00
+   3.089E-02
+ site amplification: namps, (famp(i), amp(i))
+    7
+    0.001  1.000
+    0.005  1.000
+    0.029  1.000
+    0.155  1.000
+    0.832  1.000
+    4.468  1.000
+   23.994  1.000
+ site diminution parameters: fm, akappa, dkappadmag, amagkref
+    0.000  1.755E-02  0.000E+00 5.01
+ low-cut filter parameters: fcut, nslope
+    0.000  8
+ high-cut filter parameters: 
+   itype_hcfilt
+     0=no high-cut filter (but the other parameters are needed as placeholders)
+     1=raised half cycle of cosine
+     2= quarter cycle of a cosine
+     fhc1, fhc2 (low and high frequency
+     eta_hcfilt (power of cosine)
+           2   21.8999996       34.0699997       1.06500006    
+ parameters for rv calcs: zup, eps_int, amp_cutoff, osc_crrctn
+   10.00  1.000E-04  1.000E-03  2
+ fup calculated in driver =  1.253E+02
+
+ *********** NEW R AND M ********** 
+ r, f_ff, rmod, amag, kappa =   9.280E+01  3.196E+00  9.600E+01  5.300E+00  1.755E-02
+  File with response spectra: case.m5.30r096.0_rs.rv.col    
+   const=   4.329E-24
+   amag, stress, fa, fb, dursource, durpath, durex=  5.300  9.25E+01  8.655E-01  8.655E-01  1.16E+00  2.52E+00  3.68E+00
+   am0, am0b_m0fa=   1.000E+24  0.000E+00
+                              pga(cm/s2)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                3.15E+00     7.45 0.8655  109.39   54.80   2.97  4.15568E+00  1.51674E+02  9.11415E+03  7.96555E+07
+                               pgv(cm/s)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                1.90E-01     2.27 0.9524   54.80   16.70   2.55  2.03972E-02  2.12170E-01  4.15573E+00  9.11429E+03
+                                 pgd(cm)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                3.94E-02     0.63 0.9614   16.70    4.60   2.08  1.32172E-03  3.59388E-03  2.03972E-02  4.15574E+00
+                  Arias intensity (cm/s)
+                                6.65E-03
+   Fractional oscillator damping =  0.010
+  per(s)    freq     sd(cm)  psv(cm/s) psa(cm/s2) domfreq    eps     nx     nz pk_rms zupusd     deltay deltay_prime anz_prime ane_psv ane_dur4n_trms anz_psv anz_prime anz_dur4n_trms pk_rms_cl_eq68 pk_rms_cl_eq68_dur4n_trms pk_rms_dk_2 pk_rms_dk_dur4n_trms pk_cl_eq68/w pk_cl_eq68_dur4n_trms/w  pk_dk_2/w pk_dk_dur4n_trms/w pk_cl_eq68 pk_cl_eq68_dur4n_trms    pk_dk_2 pk_dk_dur4n_trms pk_cl_eq68*w pk_cl_eq68_dur4n_trms*w  pk_dk_2*w pk_dk_dur4n_trms*w        amom0        amom1        amom2        amom4       avib  dursource    durpath      durex       trms    per/durex sqrt(durex/trms) sqrt(trms/durex)
+   0.151   6.623  6.590E-03  2.742E-01  1.141E+01    6.55 0.1691   48.8   48.1   2.36   4.20  1.059E-01    1.059E-01      10.3    48.8          -10.0    48.1      10.3          -10.0           2.96                     -9.99        2.43                -9.99    8.261E-03              -2.401E-01  6.773E-03         -2.401E-01  3.437E-01            -9.990E+00  2.818E-01       -9.990E+00    1.430E+01              -4.157E+02  1.173E+01         -4.157E+02  8.20426E-02  3.35511E+00  1.38762E+02  2.41601E+05  2.654E-01  1.155E+00  2.521E+00  3.676E+00  6.078E+00  4.10778E-02        7.777E-01        1.286E+00
+   7.520   0.133  5.916E-02  4.943E-02  4.130E-02    0.20 0.9928   12.3    1.5   1.68   3.90  6.317E-01    6.317E-01       1.4    12.3          -10.0     1.5       1.4          -10.0           1.20                     -9.99        1.52                -9.99    4.225E-02              -1.196E+01  5.374E-02         -1.196E+01  3.530E-02            -9.990E+00  4.490E-02       -9.990E+00    2.950E-02              -8.347E+00  3.752E-02         -8.347E+00  1.68427E-02  1.63942E-02  2.65553E-02  2.92998E+00  1.584E+00  1.155E+00  2.521E+00  3.676E+00  1.937E+01  2.04573E+00        4.357E-01        2.295E+00
+
+ Elapsed time (sec):   7.600E-02
+
+ *********** NEW R AND M ********** 
+ r, f_ff, rmod, amag, kappa =   4.420E+01  1.326E+01  5.746E+01  7.800E+00  1.755E-02
+  File with response spectra: case.m7.80r057.5_rs.rv.col    
+   const=   4.329E-24
+   amag, stress, fa, fb, dursource, durpath, durex=  7.800  4.44E+01  3.811E-02  3.811E-02  2.62E+01  1.33E+00  2.76E+01
+   am0, am0b_m0fa=   5.623E+27  0.000E+00
+                              pga(cm/s2)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                3.37E+01     9.10 0.8560  970.60  501.72   3.65  2.34810E+03  9.93286E+04  7.67350E+06  9.38498E+10
+                               pgv(cm/s)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                7.57E+00     0.54 0.9982  501.73   29.90   2.79  2.02298E+02  2.43592E+02  2.34800E+03  7.67360E+06
+                                 pgd(cm)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                2.14E+01     0.04 0.9978   29.90    2.00   1.80  3.88357E+03  5.73697E+02  2.02298E+02  2.34800E+03
+                  Arias intensity (cm/s)
+                                3.76E+00
+   Fractional oscillator damping =  0.010
+  per(s)    freq     sd(cm)  psv(cm/s) psa(cm/s2) domfreq    eps     nx     nz pk_rms zupusd     deltay deltay_prime anz_prime ane_psv ane_dur4n_trms anz_psv anz_prime anz_dur4n_trms pk_rms_cl_eq68 pk_rms_cl_eq68_dur4n_trms pk_rms_dk_2 pk_rms_dk_dur4n_trms pk_cl_eq68/w pk_cl_eq68_dur4n_trms/w  pk_dk_2/w pk_dk_dur4n_trms/w pk_cl_eq68 pk_cl_eq68_dur4n_trms    pk_dk_2 pk_dk_dur4n_trms pk_cl_eq68*w pk_cl_eq68_dur4n_trms*w  pk_dk_2*w pk_dk_dur4n_trms*w        amom0        amom1        amom2        amom4       avib  dursource    durpath      durex       trms    per/durex sqrt(durex/trms) sqrt(trms/durex)
+   0.151   6.623  8.670E-02  3.607E+00  1.501E+02    6.55 0.1856  367.7  361.3   3.17   4.20  1.149E-01    1.149E-01      85.1   367.7          -10.0   361.3      85.1          -10.0           3.58                     -9.99        3.17                -9.99    9.783E-02              -2.401E-01  8.675E-02         -2.401E-01  4.071E+00            -9.990E+00  3.610E+00       -9.990E+00    1.694E+02              -4.157E+02  1.502E+02         -4.157E+02  3.87500E+01  1.58484E+03  6.56847E+04  1.15312E+08  2.879E-01  2.624E+01  1.330E+00  2.757E+01  2.998E+01  5.47653E-03        9.591E-01        1.043E+00
+   7.520   0.133  1.126E+01  9.408E+00  7.861E+00    0.13 0.6333    9.5    7.4   1.61   4.20  9.255E-02    9.255E-02       2.1     9.5          -10.0     7.4       2.1          -10.0           2.23                     -9.99        1.69                -9.99    1.559E+01              -1.196E+01  1.182E+01         -1.196E+01  1.303E+01            -9.990E+00  9.878E+00       -9.990E+00    1.088E+01              -8.347E+00  8.254E+00         -8.347E+00  4.95022E+03  4.13196E+03  3.47875E+03  4.08193E+03  2.320E-01  2.624E+01  1.330E+00  2.757E+01  1.452E+02  2.72739E-01        4.357E-01        2.295E+00
+
+ Elapsed time (sec):   5.300E-02

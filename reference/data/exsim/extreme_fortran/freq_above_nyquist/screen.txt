@@ -1,0 +1,27 @@
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+  amag, stress =    5.59999990       120.000000    
+ Working on Site #           1   15.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           3   10.6066017       4.00000000       0.00000000       6.60660172       10.6066017    
+  Working on hypocenter #            1
+  located at i0, j0 =            1           1
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0xa62087f3
+#1  0xa6171cb3
+#2  0x508ef1e1
+#3  0x1e2f1d1e
+#4  0x20d3ab3e
+#5  0x20c96984
+#6  0x20d3a47d
+#7  0x508d6e26
+#8  0x508dd759
+#9  0x508ecef7
+#10  0x508ee72e
+#11  0x508d12fd
+#12  0x508d1415
+#13  0x1f4cdda6
+#14  0x20c99c5b
+#15  0xffffffff

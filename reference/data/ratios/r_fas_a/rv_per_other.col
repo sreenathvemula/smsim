@@ -1,0 +1,6 @@
+ Parameter file: ena.params
+! Use CY14 Ztor as h4rjb2rrup in Rjb to Rrup conversion
+  damp      T:tmrs      F:tmrs      M     Rjb     h    Rrup     F_FF     Rps     k0 numsource   S:tmrs gmim_V76(useDK80eq2)(g) gmim_V76(useDK80eq2)(cgs)
+ 0.050 2.00000E-01 5.00000E+00  5.000   10.00  6.96   12.19    2.101   12.37 0.0100         1   100.00            1.087015E-01              1.066362E+02
+ 0.050 1.05000E+00 9.52381E-01  5.000   10.00  6.96   12.19    2.101   12.37 0.0100         1   100.00            1.436877E-02              1.409577E+01
+ 0.050 3.00000E+00 3.33333E-01  5.000   10.00  6.96   12.19    2.101   12.37 0.0100         1   100.00            1.424081E-03              1.397023E+00

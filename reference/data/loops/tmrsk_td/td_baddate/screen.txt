@@ -1,0 +1,7 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_baddate.ctl
+ The control file has the wrong date (03/02/23); the proper date is 03/03/23
+ STOP!

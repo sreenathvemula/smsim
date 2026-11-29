@@ -1,0 +1,22 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =           10   0.00000000    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.05   28.2    3.6   28.9  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.05  112.8    3.6  113.0  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.05   28.2    9.7   29.9  6.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.05  112.8    9.7  113.2  6.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.11   28.2    3.6   28.9  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.11  112.8    3.6  113.0  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.11   28.2    9.7   29.9  6.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.11  112.8    9.7  113.2  6.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.30   28.2    3.6   28.9  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.30  112.8    3.6  113.0  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.30   28.2    9.7   29.9  6.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.30  112.8    9.7  113.2  6.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.20   28.2    3.6   28.9  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.20  112.8    3.6  113.0  5.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.20   28.2    9.7   29.9  6.30     0.00 0.055
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.20  112.8    9.7  113.2  6.30     0.00 0.055

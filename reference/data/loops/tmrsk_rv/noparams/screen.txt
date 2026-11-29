@@ -1,0 +1,5 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+ ******* PARAMS FILE does_not_exist.params DOES NOT EXIST, QUITTING !!! ******* 

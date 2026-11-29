@@ -1,0 +1,4 @@
+   Input file 1 = rv_short_b.col
+   Input file 2 = rv_short.col
+  damp          per         freq    m  Rjb_f1  Rjb_f2    h_f1    h_f2 Rrup_f1 Rrup_f2  FFF_f1  FFF_f2  Rps_f1  Rps_f2 k0_f1 k0_f2 numsrc_f1 numsrc_f2  stress_f1  stress_f2         y_f1         y_f2      f1/f2      f2/f1  (f1/f2)^2  (f2/f1)^2
+ 0.050  2.00000E-01  5.00000E+00 5.00   10.00   10.00    6.96    6.96   12.19   12.19    2.10    2.10   12.37   12.37 0.010 0.010         1         1     100.00     100.00  1.08701E-01  1.08701E-01     1.0000     1.0000     1.0000     1.0000

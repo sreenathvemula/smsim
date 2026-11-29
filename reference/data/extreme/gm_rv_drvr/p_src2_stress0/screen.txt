@@ -1,0 +1,22 @@
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_UNDERFLOW_FLAG
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = x_src2_stress0.gmrv.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods: 
+    Enter oscillator periods (space or comma separated, single or multiple lines): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = x_src2_stress0.m5.00r020.1_rs.rv.col):
+  Computing peak displacement
+  Too many steps in qromb

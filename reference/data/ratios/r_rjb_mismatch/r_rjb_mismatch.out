@@ -1,0 +1,3 @@
+   Input file 1 = rv_short.col
+   Input file 2 = rv_dist_other.col
+  damp          per         freq    m  Rjb_f1  Rjb_f2    h_f1    h_f2 Rrup_f1 Rrup_f2  FFF_f1  FFF_f2  Rps_f1  Rps_f2 k0_f1 k0_f2 numsrc_f1 numsrc_f2  stress_f1  stress_f2         y_f1         y_f2      f1/f2      f2/f1  (f1/f2)^2  (f2/f1)^2

@@ -1,0 +1,3 @@
+ The program is stopping because you are using an outdated *.params file.
+ The parameters file you specified (../data/variants/co_date_old.params) has the date 01/01/20
+  The proper date is 02/25/21

@@ -1,0 +1,4 @@
+! Interpolating crustal amps file: amps_a.txt
+! vel, dens for input amps =  3.70 2.80
+! vel, dens for modified amps =  3.70 2.80
+!  interp_type = 5; not valid--QUIT

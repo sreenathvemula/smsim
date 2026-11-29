@@ -1,0 +1,37 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" = fas_drvr.params; ctl-brk to quit): 
+ Enter name of summary file ("Enter" = fas_drvr.case.sum):
+ Enter individual frequencies? (y/n): 
+ Enter nfreqs: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+    Enter frequency for FAS: 
+ Compute response spectrum? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, perlow, perhigh, nperiods (max of   4): 
+ Rrup: 
+ amag: 
+ Enter name of column file for FAS results ("Enter" = case.m4.90rps0009.9_fs.col):
+  Patience! Computing displacement spectrum
+
++ Patience! Computing response spectra number   1 out of   3 periods.
++ Patience! Computing response spectra number   2 out of   3 periods.
++ Patience! Computing response spectra number   3 out of   3 periods.
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 
+ Rrup: 
+ amag: 
+ Enter name of column file for FAS results ("Enter" = case.m6.80rps0260.3_fs.col):
+  Patience! Computing displacement spectrum
+
++ Patience! Computing response spectra number   1 out of   3 periods.
++ Patience! Computing response spectra number   2 out of   3 periods.
++ Patience! Computing response spectra number   3 out of   3 periods.
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 

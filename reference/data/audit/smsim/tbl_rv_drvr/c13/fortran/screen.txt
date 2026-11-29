@@ -1,0 +1,9 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+ Enter name of control file (cr = tbl_rv_drvr.ctl; ctl-brk to quit): 
++ Compute rs: per, r, f_ff, rmod, m =    0.171   16.1  0.0   16.2  5.20
++ Compute rs: per, r, f_ff, rmod, m =    0.171   16.1  0.0   16.2  6.50
++ Compute rs: per, r, f_ff, rmod, m =    0.171   16.1  0.0   16.2  7.80
+  WARNING: for source 12, stress =    321.200012    
+  is less than the minimum stress of    415.998688    
+  for fa and eps =    6.98747560E-02   1.66747835E-03
+  QUITTING because fb is undefined!!!

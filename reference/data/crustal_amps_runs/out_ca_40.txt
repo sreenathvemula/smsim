@@ -1,0 +1,10 @@
+! Interpolating crustal amps file: amps_c.txt
+! vel, dens for input amps =  3.70 2.80
+! vel, dens for modified amps =  3.70 2.80
+!  interp_type =  2; linear f, log A
+! namps_in, namps_out =    30    4
+           f        logf         amp amp-modified
+  1.0000E-03 -3.0000E+00  1.0000E+00   1.0000E+00
+  3.0000E+00  4.7712E-01  1.6466E+00   1.6466E+00
+  1.2500E+01  1.0969E+00  1.9832E+00   1.9832E+00
+  5.0000E+02  2.6990E+00  2.2000E+00   2.2000E+00

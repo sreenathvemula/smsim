@@ -1,0 +1,8 @@
+ Output of program ratios_from_rv_td_loop_drvr:
+   Control file = r_f1_short.ctl
+   Output file = r_f1_short.out
+ Relative accuracy of periods for equality =   1.000E-03
+   Input file 1 = rv_short.col
+   Input file 2 = rv_less_a.col
+  ERROR:  per_f2, per_f1 not equal; QUIT
+  n_tmrs, per_f2, per_f1 =            2  0.200000003       1.00000000    

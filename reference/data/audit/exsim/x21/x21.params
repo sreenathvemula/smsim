@@ -1,0 +1,88 @@
+!Parameter file for program exsim_dmb
+! Revision of program involving a change in the control file on this date:
+   08/16/24
+!
+!Title
+  Small EXSIM_DMB test run 
+!rho, beta, prtitn, radpat, fs:
+    3.02 3.62 0.707 0.55 2.0
+!gsprd: r_ref, nsegs, (rlow(i), a_s, b_s, m_s(i))
+    1.0
+    2
+      1.0 -1.065 -0.1 6.5
+      50.0 -0.2651 0.1 6.5
+!q: fr1, Qr1, s1, ft1, ft2, fr2, qr2, s2, c_q
+   1.0 700 0.02926 1.4242 1.4242 1.0 893.0 0.32 3.841   
+!path duration (ndur_hinges, 
+! (rdur(i), dur(i), i = 1, ndur_hinges), durslope)
+    4
+    0.0 0.0
+    59.4 0.4
+    73.0 1.1
+    116.7 2.9
+  0.09024
+!site diminution parameters: fmax, kappa_0, dkappadmag, amagkref
+    0.0 0.008389 -0.0009835 5.979
+!low-cut filter corner, nslope
+ 0.2487 12
+!window params
+    0 0.095 0.1463 0.07691 1.866 1.596
+!tpadl, tpadt, dt, seed, nsims
+ 2.5 5.6 0.005 37208.0 2
+!M, Stress
+  4.77 67.9
+!lat and lon of corner on upper edge of fault
+  0.0 0.0
+!strike,dip, depth of corner on upper edge of fault: 
+  3.967 32.49 2.168
+!fault type
+  U
+!fault length and width, dl, dw, stress_ref
+  2.71  2.11  0.9 2.1 119.4
+!vrup/beta 
+  0.7356
+!hypo location information
+ -1.0 -1.0 -2
+!Enter type of risetime (1=original, 2=1/f0)
+ 1
+!DynamicFlag (0=no), PulsingPercent
+  1   20
+!iflagscalefactor
+  2
+!islipweight
+  1
+! Text file containing matrix of slip weights
+  slipw.txt
+!deterministic flag (0=no deterministic pulse),gama,nu,t0, impulse peak
+  0   1.0  90.0  4.0  10.
+!Name of crustal amplification file:
+  crust.txt
+!Name of site amplification file:
+  siteamp.txt
+!iflagfas_avg
+  2
+!iflagpsa_avg_over_sims
+  2
+!iflagpsa_avg_over_hypos
+  3
+!Write acc, psa, husid files for each site?
+ N
+!Output file names stem:
+ run_x21
+! %damping of response spectra
+ 4.832
+!# of f and Min and Max F for response spectra
+  3 0.3388   18.29
+!no. of frequencies for summary output (10 max):
+ 1 
+!frequency (-1.0, 99.0 for pgv, pga):
+ -1.0
+!Site coord flag (1=lat,long; 2=R,Az; 3=N,E)
+  3
+!Special purpose: site locations relative to midpoint or far end of a fault with a strike of 0.0.
+ N
+!Coordinates of each site (siteLocation(1), siteLocation(2)):
+  54.23 115
+  98.68 95.72
+  -79.17 -68.95
+ stop

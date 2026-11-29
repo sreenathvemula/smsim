@@ -1,0 +1,20 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+ Enter name of control file (cr = tbl_rv_drvr.ctl; ctl-brk to quit): 
++ Compute pga: per, r, f_ff, rmod, m =    0.000    3.4  0.0    3.4  6.00
++ Compute pga: per, r, f_ff, rmod, m =    0.000    3.4  0.0    3.4  6.50
++ Compute pga: per, r, f_ff, rmod, m =    0.000   10.5 11.1   15.3  6.00
++ Compute pga: per, r, f_ff, rmod, m =    0.000   10.5 11.1   15.3  6.50
++ Compute pga: per, r, f_ff, rmod, m =    0.000  100.1 11.1  100.7  6.00
++ Compute pga: per, r, f_ff, rmod, m =    0.000  100.1 11.1  100.7  6.50
++ Compute rs: per, r, f_ff, rmod, m =    0.300    1.0 11.1   11.2  6.00
++ Compute rs: per, r, f_ff, rmod, m =    0.300    1.0 11.1   11.2  6.50
++ Compute rs: per, r, f_ff, rmod, m =    0.300   10.0 11.1   15.0  6.00
++ Compute rs: per, r, f_ff, rmod, m =    0.300   10.0 11.1   15.0  6.50
++ Compute rs: per, r, f_ff, rmod, m =    0.300  100.0 11.1  100.6  6.00
++ Compute rs: per, r, f_ff, rmod, m =    0.300  100.0 11.1  100.6  6.50
++ Compute rs: per, r, f_ff, rmod, m =    3.000    5.1 11.1   12.3  6.00
++ Compute rs: per, r, f_ff, rmod, m =    3.000    5.1 11.1   12.3  6.50
++ Compute rs: per, r, f_ff, rmod, m =    3.000   11.2 11.1   15.8  6.00
++ Compute rs: per, r, f_ff, rmod, m =    3.000   11.2 11.1   15.8  6.50
++ Compute rs: per, r, f_ff, rmod, m =    3.000  100.1 11.1  100.7  6.00
++ Compute rs: per, r, f_ff, rmod, m =    3.000  100.1 11.1  100.7  6.50

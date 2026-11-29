@@ -1,0 +1,155 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+audit case                                                                      
+ output file: case.gmrv.sum
+ *** Results computed using GM_RV_DRVR ***
+
+ Date: 2026/11/29
+ Time Start: 02:36:41.828
+
+ file with parameters: case.params         
+ !Title:
+      audit case 17                                                       
+ !rho, beta, prtitn, rtp, fs:
+   2.80  3.59 0.710 0.55 2.00
+ !spectral shape: source number, pf_a, pd_a, pf_b, pd_b
+ !  (1=Single Corner;2=Joyner;3=A93;...;8=Jena;9=AS00;10=A05;11=Generalized multiplicative 2-corner; 12=Generalized additive 2-corner)
+ !  pf, pd (1-corner spectrum = 1/(1+(f/fc)**pf)**pd; 0.0 otherwise)
+ !  (usual model: pf=2.0,pd=1.0; Butterworth: pf=4.0,pd=0.5)
+ !  (Note: power of high freq decay --> pf*pd)
+ !  NOTE: see a params file for more complete description of parameters
+   2 2.00 1.00 0.00 0.00
+ ! stress specification:  istress_model, scoeff01, scoeff02, scoeff03, scoeff04, scoeff05
+ !  (see params file for meaning of params)
+  1  1.6720E+02 -7.0120E-02  7.0000E+00  4.0000E+00  0.0000E+00
+ ! spectral scaling:  c1_fa, c2_fa, amagc4fa, c1_eps, c2_eps, amagc4eps, mag4eps1
+ !  (fbdfa, amagc for Joyner model, usually 4.0, 7.0)
+ !  (not used for srce 3, but placeholders still needed)
+ !  NOTE: see ofr.params for more complete description of parameters
+  0.000E+00  0.000E+00  0.00  0.000E+00  0.000E+00  0.00 0.00
+ !
+ !finite_fault factor specification:
+DeltaM (0 0 0 0 0 0 0 if a finite-fault factor is not to be used)
+ !
+
+ !    If iflag_f_ff = 1: rps = sqrt(r^2 + f_ff^2))
+ !    If iflag_f_ff = 2: rps =  r + f_ff
+ !   Use rps in the calculations (this variable is called rmod in the code; it should be changed to rps to
+ !   reflect my current preferred terminology.  I do not have time to do this now).
+ !  Specification of the finite-fault factor h:
+ !    If nlines = 1
+ !      log10(f_ff) = c1 + c2*amag
+ !    If nlines = 2
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh
+ !      where Mh is determined by the intersection of the two lines
+ !      (this is computed in the program)
+ !    If nlines = 3
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh-DeltaM/2
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh+DeltaM/2
+ !      log10(f_ff) given by a cubic in amag between the two lines (this
+ !        produces a smooth transition over the magnitude range DeltaM
+ !    If nlines = 999, uses a single equation approximation of the nlines=3 spreading function, as discussed in generalize_boore-thompson_2015_finite-fault_factor.v3.pdf, included in the SMSIM distribution file
+ !    If nlines = 1000, implements Staffords equation, with h_a = c1, h_b = c2, h_g = c3, h_d = c4, and h_e = DeltaM
+           0           0   0.00000000       0.00000000       0.00000000       0.00000000       0.00000000    
+     mh_f_ff, m1t_f_ff, m2t_f_ff =   0.00  0.00  0.00
+     c0t_f_ff, c1t_f_ff, c2t_f_ff, c3t_f_ff =   0.000E+00  0.000E+00  0.000E+00  0.000E+00
+ i_gsprd_option =  0
+  r1_dmb_gsprd, pgsprd_r_le_r1_lf, pgsprd_r_le_r1_hf, pgsprd_r_gt_r1, ft1_dmb_gsprd, ft2_dmb_gsprd = 
+  10.00  0.00  0.00  0.00  0.00  0.00
+ gsprd: r_ref, nsegs, (rlow(i), a_s, b_s, m_s(i))  (Usually set r_ref = 1.0 km)
+    1.00
+    2
+     1.00 -7.058E-01  0.000E+00 6.50
+   109.80 -5.301E-01  0.000E+00 6.50
+ q: fr1, Qr1, s1, ft1, ft2, fr2, qr2, s2, c_q
+    0.500  561.00  0.000   1.000   1.000   1.000  236.00  0.000 3.41
+ source duration: weights of 1/fa, 1/fb
+  0.70 0.30
+ path duration: nknots, (rdur(i), dur(i), slope of last segment
+    2
+     0.0   0.00
+    19.9   3.40
+   6.829E-02
+ site amplification: namps, (famp(i), amp(i))
+    8
+    0.001  1.046
+    0.004  1.135
+    0.018  1.327
+    0.075  1.430
+    0.317  1.440
+    1.340  1.668
+    5.657  1.693
+   23.878  1.718
+ site diminution parameters: fm, akappa, dkappadmag, amagkref
+    0.000  4.145E-02  0.000E+00 6.26
+ low-cut filter parameters: fcut, nslope
+    0.099  8
+ high-cut filter parameters: 
+   itype_hcfilt
+     0=no high-cut filter (but the other parameters are needed as placeholders)
+     1=raised half cycle of cosine
+     2= quarter cycle of a cosine
+     fhc1, fhc2 (low and high frequency
+     eta_hcfilt (power of cosine)
+           1   24.9200001       41.0999985       2.20199990    
+ parameters for rv calcs: zup, eps_int, amp_cutoff, osc_crrctn
+   10.00  1.000E-05  1.000E-03  1
+ fup calculated in driver =  5.305E+01
+
+ *********** NEW R AND M ********** 
+ r, f_ff, rmod, amag, kappa =   1.908E+02  0.000E+00  1.908E+02  6.600E+00  4.145E-02
+  File with response spectra: case.m6.60r190.8_rs.rv.col    
+   const=   4.797E-24
+   amag, stress, fa, fb, dursource, durpath, durex=  6.600  1.78E+02  1.569E-01  6.278E-01  4.94E+00  1.51E+01  2.00E+01
+   am0, am0b_m0fa=   8.912E+25  0.000E+00
+                              pga(cm/s2)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                1.87E+01     1.08 0.8423   80.25   43.26   2.86  8.53485E+02  4.91404E+03  3.93694E+04  6.24977E+06
+                               pgv(cm/s)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                5.02E+00     0.54 0.8658   43.26   21.65   2.61  7.38498E+01  2.08812E+02  8.53390E+02  3.93733E+04
+                                 pgd(cm)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                2.69E+00     0.26 0.8723   21.65   10.59   2.33  2.67173E+01  3.79263E+01  7.38400E+01  8.53390E+02
+                  Arias intensity (cm/s)
+                                1.37E+00
+   Fractional oscillator damping =  0.085
+  per(s)    freq     sd(cm)  psv(cm/s) psa(cm/s2) domfreq    eps     nx     nz pk_rms zupusd     deltay deltay_prime anz_prime ane_psv ane_dur4n_trms anz_psv anz_prime anz_dur4n_trms pk_rms_cl_eq68 pk_rms_cl_eq68_dur4n_trms pk_rms_dk_2 pk_rms_dk_dur4n_trms pk_cl_eq68/w pk_cl_eq68_dur4n_trms/w  pk_dk_2/w pk_dk_dur4n_trms/w pk_cl_eq68 pk_cl_eq68_dur4n_trms    pk_dk_2 pk_dk_dur4n_trms pk_cl_eq68*w pk_cl_eq68_dur4n_trms*w  pk_dk_2*w pk_dk_dur4n_trms*w        amom0        amom1        amom2        amom4       avib  dursource    durpath      durex       trms    per/durex sqrt(durex/trms) sqrt(trms/durex)
+   0.075  13.333  2.677E-03  2.243E-01  1.879E+01    1.10 0.8494   83.4   44.0   2.87   4.10  5.367E-01    5.367E-01      37.5    83.4          -10.0    44.0      37.5          -10.0           2.93                     -9.99        2.91                -9.99    2.731E-03              -1.192E-01  2.713E-03         -1.192E-01  2.288E-01            -9.990E+00  2.273E-01       -9.990E+00    1.917E+01              -8.369E+02  1.904E+01         -8.369E+02  1.23221E-01  7.18471E-01  5.88387E+00  1.00894E+03  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.015E+01  3.74833E-03        9.965E-01        1.004E+00
+   0.138   7.263  9.264E-03  4.227E-01  1.929E+01    1.17 0.8858  101.3   47.0   2.90   4.10  5.661E-01    5.661E-01      41.5   101.3          -10.0    47.0      41.5          -10.0           2.95                     -9.99        2.94                -9.99    9.421E-03              -2.189E-01  9.396E-03         -2.189E-01  4.299E-01            -9.990E+00  4.287E-01       -9.990E+00    1.962E+01              -4.559E+02  1.956E+01         -4.559E+02  4.30735E-01  2.62131E+00  2.34771E+01  5.94070E+03  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.027E+01  6.88159E-03        9.936E-01        1.006E+00
+   0.253   3.956  3.604E-02  8.958E-01  2.227E+01    1.62 0.8426  120.2   64.8   3.02   4.10  6.128E-01    6.128E-01      60.1   120.2          -10.0    64.8      60.1          -10.0           3.06                     -9.99        3.06                -9.99    3.648E-02              -4.019E-01  3.656E-02         -4.019E-01  9.067E-01            -9.990E+00  9.086E-01       -9.990E+00    2.253E+01              -2.483E+02  2.258E+01         -2.483E+02  1.80173E+00  1.44756E+01  1.86228E+02  6.63579E+04  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.048E+01  1.26340E-02        9.884E-01        1.012E+00
+   0.464   2.155  1.675E-01  2.268E+00  3.070E+01    1.61 0.5912   80.0   64.5   2.95   4.20  4.127E-01    4.127E-01      46.1    80.0          -10.0    64.5      46.1          -10.0           3.06                     -9.99        2.98                -9.99    1.734E-01              -7.379E-01  1.688E-01         -7.379E-01  2.347E+00            -9.990E+00  2.286E+00       -9.990E+00    3.178E+01              -1.352E+02  3.095E+01         -1.352E+02  1.23118E+01  1.13635E+02  1.26415E+03  1.99536E+05  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.088E+01  2.31949E-02        9.790E-01        1.021E+00
+   0.852   1.174  6.785E-01  5.003E+00  3.690E+01    1.04 0.4247   46.1   41.7   2.65   4.20  2.520E-01    2.520E-01      20.7    46.1          -10.0    41.7      20.7          -10.0           2.91                     -9.99        2.70                -9.99    7.437E-01              -1.355E+00  6.893E-01         -1.355E+00  5.484E+00            -9.990E+00  5.083E+00       -9.990E+00    4.044E+01              -7.367E+01  3.748E+01         -7.367E+01  7.67482E+01  4.86682E+02  3.29547E+03  1.72641E+05  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.160E+01  4.25838E-02        9.624E-01        1.039E+00
+   1.564   0.639  2.056E+00  8.256E+00  3.316E+01    0.64 0.3696   27.4   25.5   2.34   4.20  1.850E-01    1.850E-01       9.8    27.4          -10.0    25.5       9.8          -10.0           2.73                     -9.99        2.40                -9.99    2.403E+00              -2.487E+00  2.114E+00         -2.487E+00  9.653E+00            -9.990E+00  8.491E+00       -9.990E+00    3.877E+01              -4.013E+01  3.411E+01         -4.013E+01  2.85948E+02  1.12471E+03  4.58053E+03  8.49855E+04  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.294E+01  7.81801E-02        9.340E-01        1.071E+00
+   2.872   0.348  3.694E+00  8.081E+00  1.768E+01    0.37 0.5271   17.2   14.6   2.18   4.20  2.190E-01    2.190E-01       6.5    17.2          -10.0    14.6       6.5          -10.0           2.52                     -9.99        2.23                -9.99    4.276E+00              -4.566E+00  3.785E+00         -4.566E+00  9.355E+00            -9.990E+00  8.282E+00       -9.990E+00    2.047E+01              -2.186E+01  1.812E+01         -2.186E+01  3.49474E+02  7.83149E+02  1.84341E+03  1.34645E+04  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.538E+01  1.43532E-01        8.879E-01        1.126E+00
+   5.273   0.190  5.136E+00  6.121E+00  7.294E+00    0.22 0.7545   13.1    8.6   2.07   4.20  2.926E-01    2.926E-01       4.8    13.1          -10.0     8.6       4.8          -10.0           2.30                     -9.99        2.10                -9.99    5.688E+00              -8.383E+00  5.195E+00         -8.383E+00  6.778E+00            -9.990E+00  6.190E+00       -9.990E+00    8.077E+00              -1.190E+01  7.377E+00         -1.190E+01  2.59759E+02  3.35981E+02  4.75257E+02  2.01847E+03  3.333E-01  4.938E+00  1.507E+01  2.001E+01  2.982E+01  2.63511E-01        8.191E-01        1.221E+00
+   9.680   0.103  4.013E+00  2.605E+00  1.691E+00    0.17 0.9133   16.3    6.6   2.13   4.10  4.877E-01    4.877E-01       5.3    16.3          -10.0     6.6       5.3          -10.0           2.17                     -9.99        2.14                -9.99    4.087E+00              -1.539E+01  4.039E+00         -1.539E+01  2.653E+00            -9.990E+00  2.622E+00       -9.990E+00    1.722E+00              -6.484E+00  1.702E+00         -6.484E+00  5.60602E+01  5.10617E+01  6.10240E+01  4.00290E+02  3.333E-01  4.938E+00  1.507E+01  2.001E+01  3.747E+01  4.83784E-01        7.307E-01        1.369E+00
+
+ Elapsed time (sec):   6.000E-02
+
+ *********** NEW R AND M ********** 
+ r, f_ff, rmod, amag, kappa =   5.700E+00  0.000E+00  5.700E+00  5.100E+00  4.145E-02
+  File with response spectra: case.m5.10r005.7_rs.rv.col    
+   const=   4.797E-24
+   amag, stress, fa, fb, dursource, durpath, durex=  5.100  2.27E+02  9.567E-01  3.827E+00  8.10E-01  9.74E-01  1.78E+00
+   am0, am0b_m0fa=   5.012E+23  0.000E+00
+                              pga(cm/s2)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                2.80E+02     6.62 0.8261   41.92   23.62   2.64  1.99961E+04  6.97282E+05  3.46069E+07  1.88610E+11
+                               pgv(cm/s)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                1.37E+01     2.89 0.8995   23.62   10.32   2.35  6.05110E+01  8.70687E+02  1.99966E+04  3.46080E+07
+                                 pgd(cm)  domfreq    eps      nx      nz pk_rms        amom0        amom1        amom2        amom4
+                                1.78E+00     1.03 0.9346   10.32    3.67   1.98  1.44669E+00  7.01786E+00  6.05035E+01  1.99963E+04
+                  Arias intensity (cm/s)
+                                3.20E+01
+   Fractional oscillator damping =  0.085
+  per(s)    freq     sd(cm)  psv(cm/s) psa(cm/s2) domfreq    eps     nx     nz pk_rms zupusd     deltay deltay_prime anz_prime ane_psv ane_dur4n_trms anz_psv anz_prime anz_dur4n_trms pk_rms_cl_eq68 pk_rms_cl_eq68_dur4n_trms pk_rms_dk_2 pk_rms_dk_dur4n_trms pk_cl_eq68/w pk_cl_eq68_dur4n_trms/w  pk_dk_2/w pk_dk_dur4n_trms/w pk_cl_eq68 pk_cl_eq68_dur4n_trms    pk_dk_2 pk_dk_dur4n_trms pk_cl_eq68*w pk_cl_eq68_dur4n_trms*w  pk_dk_2*w pk_dk_dur4n_trms*w        amom0        amom1        amom2        amom4       avib  dursource    durpath      durex       trms    per/durex sqrt(durex/trms) sqrt(trms/durex)
+   0.075  13.333  6.575E-02  5.508E+00  4.615E+02   10.06 0.5802   44.1   35.9   2.74   4.20  4.126E-01    4.126E-01      25.6    44.1          -10.0    35.9      25.6          -10.0           2.86                     -9.99        2.77                -9.99    6.853E-02              -1.192E-01  6.655E-02         -1.192E-01  5.741E+00            -9.990E+00  5.575E+00       -9.990E+00    4.810E+02              -8.369E+02  4.671E+02         -8.369E+02  7.77429E+00  4.47706E+02  3.10708E+04  1.87200E+08  3.333E-01  8.100E-01  9.739E-01  1.784E+00  1.924E+00  4.20425E-02        9.628E-01        1.039E+00
+   0.138   7.263  2.620E-01  1.195E+01  5.455E+02    6.60 0.4131   25.9   23.6   2.43   4.20  2.559E-01    2.559E-01      11.8    25.9          -10.0    23.6      11.8          -10.0           2.70                     -9.99        2.48                -9.99    2.914E-01              -2.189E-01  2.675E-01         -2.189E-01  1.330E+01            -9.990E+00  1.221E+01       -9.990E+00    6.068E+02              -4.559E+02  5.570E+02         -4.559E+02  4.93458E+01  1.97969E+03  8.49860E+04  1.76491E+08  3.333E-01  8.100E-01  9.739E-01  1.784E+00  2.042E+00  7.71863E-02        9.347E-01        1.070E+00
+   0.253   3.956  7.240E-01  1.799E+01  4.472E+02    3.86 0.3970   15.0   13.8   2.12   4.20  2.029E-01    2.029E-01       5.7    15.0          -10.0    13.8       5.7          -10.0           2.50                     -9.99        2.18                -9.99    8.519E-01              -4.019E-01  7.422E-01         -4.019E-01  2.117E+01            -9.990E+00  1.845E+01       -9.990E+00    5.263E+02              -2.483E+02  4.585E+02         -2.483E+02  1.62087E+02  3.85135E+03  9.54406E+04  6.67106E+07  3.333E-01  8.100E-01  9.739E-01  1.784E+00  2.257E+00  1.41707E-01        8.891E-01        1.125E+00
+   0.464   2.155  1.441E+00  1.950E+01  2.640E+02    2.21 0.4954    9.1    7.9   1.91   4.20  2.054E-01    2.054E-01       3.3     9.1          -10.0     7.9       3.3          -10.0           2.27                     -9.99        1.92                -9.99    1.708E+00              -7.379E-01  1.448E+00         -7.379E-01  2.312E+01            -9.990E+00  1.960E+01       -9.990E+00    3.130E+02              -1.352E+02  2.653E+02         -1.352E+02  2.75703E+02  3.75254E+03  5.33245E+04  1.36679E+07  3.333E-01  8.100E-01  9.739E-01  1.784E+00  2.648E+00  2.60162E-01        8.208E-01        1.218E+00
+   0.852   1.174  2.078E+00  1.532E+01  1.130E+02    1.29 0.7043    6.5    4.6   1.81   4.20  2.626E-01    2.626E-01       2.4     6.5          -10.0     4.6       2.4          -10.0           2.01                     -9.99        1.75                -9.99    2.312E+00              -1.355E+00  2.016E+00         -1.355E+00  1.705E+01            -9.990E+00  1.486E+01       -9.990E+00    1.257E+02              -7.367E+01  1.096E+02         -7.367E+01  2.38952E+02  1.87531E+03  1.58079E+04  2.07522E+06  3.333E-01  8.100E-01  9.739E-01  1.784E+00  3.323E+00  4.77634E-01        7.326E-01        1.365E+00
+   1.564   0.639  2.200E+00  8.837E+00  3.549E+01    0.82 0.9002    6.7    2.9   1.79   4.10  4.102E-01    4.102E-01       2.1     6.7          -10.0     2.9       2.1          -10.0           1.73                     -9.99        1.69                -9.99    2.131E+00              -2.487E+00  2.078E+00         -2.487E+00  8.558E+00            -9.990E+00  8.345E+00       -9.990E+00    3.437E+01              -4.013E+01  3.352E+01         -4.013E+01  1.01955E+02  4.80256E+02  2.71984E+03  3.82569E+05  3.333E-01  8.100E-01  9.739E-01  1.784E+00  4.175E+00  8.76894E-01        6.536E-01        1.530E+00
+   2.872   0.348  2.161E+00  4.728E+00  1.034E+01    0.64 0.9635    8.5    2.3   1.80   4.10  6.160E-01    6.160E-01       2.1     8.5          -10.0     2.3       2.1          -10.0           1.54                     -9.99        1.70                -9.99    1.844E+00              -4.566E+00  2.034E+00         -4.566E+00  4.034E+00            -9.990E+00  4.450E+00       -9.990E+00    8.825E+00              -2.186E+01  9.736E+00         -2.186E+01  2.77883E+01  8.75827E+01  4.44846E+02  9.92725E+04  3.333E-01  8.100E-01  9.739E-01  1.784E+00  4.033E+00  1.60990E+00        6.651E-01        1.504E+00
+   5.273   0.190  2.305E+00  2.747E+00  3.273E+00    0.63 0.9733    9.7    2.2   1.83   4.00  7.569E-01    7.569E-01       2.2     9.7          -10.0     2.2       2.2          -10.0           1.52                     -9.99        1.72                -9.99    1.908E+00              -8.383E+00  2.166E+00         -8.383E+00  2.274E+00            -9.990E+00  2.581E+00       -9.990E+00    2.709E+00              -1.190E+01  3.076E+00         -1.190E+01  6.31078E+00  1.62207E+01  9.76082E+01  2.86570E+04  3.333E-01  8.100E-01  9.739E-01  1.784E+00  2.812E+00  2.95564E+00        7.965E-01        1.255E+00
+   9.680   0.103  2.052E+00  1.332E+00  8.644E-01    0.81 0.9594   10.2    2.9   1.92   4.10  7.574E-01    7.574E-01       2.9    10.2          -10.0     2.9       2.9          -10.0           1.70                     -9.99        1.85                -9.99    1.814E+00              -1.539E+01  1.980E+00         -1.539E+01  1.178E+00            -9.990E+00  1.285E+00       -9.990E+00    7.644E-01              -6.484E+00  8.342E-01         -6.484E+00  1.02131E+00  3.37770E+00  2.62034E+01  8.44639E+03  3.333E-01  8.100E-01  9.739E-01  1.784E+00  2.118E+00  5.42628E+00        9.178E-01        1.090E+00
+
+ Elapsed time (sec):   6.800E-02

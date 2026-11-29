@@ -12,23 +12,26 @@ from pathlib import Path
 
 import pytest
 
-from _ref import REF
+from _ref import HARNESS, INPUTS, REF, RUN_ENA
 from smsim.fortran_io import at_col, es_, f_, i_, ld_int, ld_real
 from smsim.params import ParsFileMissing, read_params
 from smsim.paramsio import banner, write_params
 
 CASES = sorted(p.name[:-len("_td.txt")] for p in (REF / "write_params").glob("*_td.txt"))
-from _paths import SMSIM_FORTRAN_DIR as SMSIM_DIR  # noqa: E402
 
 # The label is the file stem (30 characters) for stock files, v_<stem> for variants; make_write_params_cases.py.
+# Returns the params file and the working folder of the Fortran run (test_write_params.cases): the copies of Boore's example
+# folders, or reference/harness for the rv_* variants, which name their pars files relative to it.
 def source(label):
     if label == "ena":
-        return SMSIM_DIR / "run_ena" / "ena.params", SMSIM_DIR / "run_ena"
+        return RUN_ENA / "ena.params", RUN_ENA
+    if label.startswith("v_rv_"):
+        return REF / "variants" / (label[2:] + ".params"), HARNESS
     if label.startswith("v_"):
-        return REF / "variants" / (label[2:] + ".params"), SMSIM_DIR / "run_ena"
-    for f in (SMSIM_DIR / "params_and_pars_files").glob("*.params"):
+        return REF / "variants" / (label[2:] + ".params"), RUN_ENA
+    for f in (INPUTS / "params_and_pars_files").glob("*.params"):
         if f.stem[:30] == label:
-            return f, SMSIM_DIR / "params_and_pars_files"
+            return f, INPUTS / "params_and_pars_files"
     raise KeyError(label)
 
 

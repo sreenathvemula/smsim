@@ -31,7 +31,10 @@ from smsim.util import trim_text, upstr
 from smsim.looprv import stress_from_control, update_stressc, write_case_h4  # noqa: E402
 from smsim.params import read_params  # noqa: E402
 from smsim.path import h4rjb2rrup_f, q  # noqa: E402
-from smsim.spectrum import setup_run, smsimfas  # noqa: E402
+from dataclasses import replace  # noqa: E402
+
+from smsim.path import const_am0_gsprd  # noqa: E402
+from smsim.spectrum import gsprd_freq_side_effects, setup_run, smsimfas  # noqa: E402
 from smsim.util import time_diff  # noqa: E402
 
 DATE_CTL_CORRECT = "01/24/21"
@@ -299,9 +302,16 @@ def write_fas_block(nu_col, p, run, freqs, rjb, h4, rrup):
 
 
 def compute_write_fas(nu_col, p, run, freq, rjb, h4, rrup):
-    """Compute_Write_FAS: one line of the column file for one frequency."""
+    """Compute_Write_FAS: one line of the column file for one frequency.
+
+    smsimfas runs const_am0_gsprd with the r_ref that COMMON holds at that moment, and spect_amp then sets r_ref = 1
+    for gsprd option 2 (smsim.spectrum.gsprd_freq_side_effects). So the first line of a params file with option 2 and
+    r_ref /= 1 has const for r_ref, and every later line has const for r_ref = 1.
+    """
     f_ = F32
+    run = replace(run, gs=const_am0_gsprd(p, run.scale.am0, run.amag, run.rmod, run.rrup))
     fds = float(f_(smsimfas(np.array([float(freq)]), run)[0]))
+    gsprd_freq_side_effects(run)
     fas = float(f_(f_(f_(TWOPI) * freq) ** 2) * f_(fds))
     per4output = 9999.0 if freq == 0.0 else float(f_(1.0) / freq)
     if freq <= 0:

@@ -1,0 +1,9 @@
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =            1   311.500000    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.03    4.3    2.0    7.5  5.80    91.61 0.034
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.03   41.7    2.0   43.8  5.80    91.61 0.034
+  Too many steps in qromb

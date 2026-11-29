@@ -34,6 +34,7 @@ illegal i_type_rs prints a message but the run continues with the previous unit 
 """
 
 import sys
+from contextlib import ExitStack
 from dataclasses import replace
 from pathlib import Path
 
@@ -75,6 +76,13 @@ def log10_f32(x):
 
 
 def run_driver(lines, workdir=".", echo=True):
+    """Run the program on the answers in lines. A Fortran STOP keeps the files with the lines written so far, so the files
+    are closed (and flushed) whatever stops the run."""
+    with ExitStack() as stack:
+        _run_driver(lines, workdir, echo, stack)
+
+
+def _run_driver(lines, workdir, echo, stack):
     con = Console(lines, echo)
     wd = Path(workdir)
 
@@ -97,7 +105,7 @@ def run_driver(lines, workdir=".", echo=True):
 
     cm = skipcmnt(ctl)
     f_sum = trim_text(ctl.read_a(80))
-    nu_sum = open(wd / f_sum, "w")
+    nu_sum = stack.enter_context(open(wd / f_sum, "w"))
 
     def wsum(text=""):
         nu_sum.write(text + "\n")
@@ -185,7 +193,7 @@ def run_driver(lines, workdir=".", echo=True):
             freq_osc = _f32(TWOPI) / perosc
 
         f_tbl = construct_fname(tag4fname, perosc)
-        nu_tbl = open(wd / f_tbl, "w")
+        nu_tbl = stack.enter_context(open(wd / f_tbl, "w"))
 
         def wtbl(text=""):
             nu_tbl.write(text + "\n")

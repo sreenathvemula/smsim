@@ -1,0 +1,36 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = case.gmtd.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+    Enter oscillator period: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m7.00r017.8_rs.td.col):
+ Save acc & vel time series? (y/n): 
+
++ Compute accelerogram #    1 of    3 and rs at    3 periods.
++ Compute accelerogram #    2 of    3 and rs at    3 periods.
++ Compute accelerogram #    3 of    3 and rs at    3 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m4.10r008.5_rs.td.col):
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    3)? 
+    Enter file name for time series ("Enter" = case.m4.10r008.5_avd.td.col):
+
++ Compute accelerogram #    1 of    3 and rs at    3 periods.
++ Compute accelerogram #    2 of    3 and rs at    3 periods.
++ Compute accelerogram #    3 of    3 and rs at    3 periods.
+
+
+ Compute results for another r and M? (y/n;"Enter"=quit): 

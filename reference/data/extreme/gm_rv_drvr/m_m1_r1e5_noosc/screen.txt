@@ -1,0 +1,19 @@
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = x_base.gmrv.sum):
+ Compute response spectra? (y/n): 
+ amag: 
+ dist: 
+  Computing peak displacement
+ !!! arg2 in eps_rv calc =   -Infinity; .lt. 0, so setting = 0.0
+  Too many steps in qromb

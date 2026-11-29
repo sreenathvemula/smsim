@@ -1,0 +1,10 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+Enter name of control file (cr = a_ts_drvr.ctl; ctl_brk to quit):  amag    r =
+  0.00   20.00
+
++ Patience! Computing accelerogram #      1 of      2
+  nu_out, Output file name =           99 , x_00001.smc
++ Patience! Computing accelerogram #      2 of      2
+  nu_out, Output file name =           99 , x_00002.smc

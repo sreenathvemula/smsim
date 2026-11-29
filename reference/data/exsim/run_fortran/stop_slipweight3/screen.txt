@@ -1,0 +1,3 @@
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+  islipweight =            3
+ NOT A LEGAL VALUE; STOPPING

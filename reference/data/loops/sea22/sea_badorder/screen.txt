@@ -1,0 +1,10 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr_for_random_samples_of_Sea22_Q_params.ctl; ctl-brk to quit): 
+i, q0(i), eta_a(i), eta_b(i), eta_g(i)
+           1   300.000000      0.300000012       5.00000007E-02   6.00000000    
+           2   250.000000      0.449999988      0.100000001       5.50000000    
+           3   420.000000      0.200000003       1.99999996E-02   6.50000000    
+  After call get_params: numsource, stressc =            1   0.00000000    
+  Loop order string QQQ not valid; QUITTING

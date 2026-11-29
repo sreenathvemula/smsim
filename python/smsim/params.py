@@ -5,6 +5,7 @@ same branch as in Fortran: the time-domain window and timing lines, or the rando
 Tables of any size are read: Bt12Pars arrays follow nm and nr of the pars file.
 """
 
+import copy
 import warnings
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -48,7 +49,16 @@ class Bt12Pars:
 
 @dataclass
 class Params:
-    """Everything get_params sets. Defaults are the zero-initialised Fortran COMMON values."""
+    """Everything get_params sets. Defaults are the zero-initialised Fortran COMMON values.
+
+    A Params object is the COMMON block of one program run, and the routines that Fortran runs on COMMON change it in the
+    same way. gsprd option 2 sets r_ref = 1 and option 1 sets r1_dmb_gsprd = min(rmod, 60) when spect_amp calls gsprd_freq
+    (spectrum.gsprd_freq_side_effects, called by acc_ts, gm_rv and the drivers that call smsimfas). With option 2 and
+    r_ref /= 1 the next const_am0_gsprd call then gives another const (a factor r_ref), so the second spectrum of a run, or a
+    second run on the same object, is not the first. The drivers read a new Params for every run, so no run sees the
+    changes of another. A program that calls acc_ts, gm_rv or smsimfas on one object for independent runs has to pass a
+    copy() for each of them.
+    """
 
     title: str = ""
     # /const_params/
@@ -178,6 +188,14 @@ class Params:
     seed: float = 0.0
     nsims: int = 0
     iran_type: int = 0
+
+
+def _params_copy(self):
+    """An independent copy (deep, arrays included): the COMMON block for another run."""
+    return copy.deepcopy(self)
+
+
+Params.copy = _params_copy
 
 
 def _resolve_pars_file(name, params_dir):

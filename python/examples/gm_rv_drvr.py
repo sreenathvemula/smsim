@@ -30,6 +30,7 @@ values that Fortran leaves in COMMON from one gm_rv call to the next.
 
 import math
 import sys
+from contextlib import ExitStack
 import time
 from datetime import datetime
 from pathlib import Path
@@ -104,6 +105,13 @@ PER_HEAD = ["per(s)", "freq", "sd(cm)", "psv(cm/s)", "psa(cm/s2)", "domfreq", "e
 
 
 def run_driver(lines, workdir=".", echo=True):
+    """Run the program on the answers in lines. A Fortran STOP keeps the files with the lines written so far, so the files
+    are closed (and flushed) whatever stops the run."""
+    with ExitStack() as stack:
+        _run_driver(lines, workdir, echo, stack)
+
+
+def _run_driver(lines, workdir, echo, stack):
     con = Console(lines, echo)
     wd = Path(workdir)
     per = list(STANDARD_PERIODS) + [0.001] * 309
@@ -131,7 +139,7 @@ def run_driver(lines, workdir=".", echo=True):
     con.prompt(' Enter name of summary file ("Enter" = ' + f_suggest + "):")
     f_sum = con.read_line()
     f_sum = f_suggest if is_blank4(f_sum) else trim_text(f_sum)
-    nu_sum = open(wd / f_sum, "w")
+    nu_sum = stack.enter_context(open(wd / f_sum, "w"))
 
     def wsum(text=""):
         nu_sum.write(text + NL)
@@ -199,7 +207,7 @@ def run_driver(lines, workdir=".", echo=True):
                        ' ("Enter" = ' + f_suggest + "):")
             f_col = con.read_line()
             f_col = f_suggest if is_blank4(f_col) else trim_text(f_col)
-            ncol = open(wd / f_col, "w")
+            ncol = stack.enter_context(open(wd / f_col, "w"))
             ncol.write(" Parameter file: " + f_params + NL)
             dot = f_col.find(".") + 1
             stem = f_col[:max(min(8, dot - 1), 0)]
@@ -219,7 +227,7 @@ def run_driver(lines, workdir=".", echo=True):
                                ' ("Enter" = ' + f_suggest + "):")
                     f_pavd = con.read_line()
                     f_pavd = f_suggest if is_blank4(f_pavd) else trim_text(f_pavd)
-                    npavd = open(wd / f_pavd, "w")
+                    npavd = stack.enter_context(open(wd / f_pavd, "w"))
                     tl, th = f32(per[0]), f32(per[nper - 1])
                     tdiv = f32(f32(th / tl) ** 0.25)
                     t_pga = f32list([tl, tl * tdiv])

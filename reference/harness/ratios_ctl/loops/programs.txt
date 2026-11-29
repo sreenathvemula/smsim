@@ -1,0 +1,17 @@
+rv_less_a rv
+rv_less_b rv
+rv_full_a rv
+rv_full_b rv
+rv_pga_a rv
+rv_pga_b rv
+rv_per_other rv
+rv_mag_other rv
+rv_dist_other rv
+rv_short rv
+rv_short_b rv
+rv_less_h rv
+td_a td
+td_b td
+fas_a fas
+fas_b fas
+fas_zero_a fas

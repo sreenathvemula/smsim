@@ -1,0 +1,3 @@
+ Parameter file: x_rv_zup_big.params
+  damp      per     freq      M       R    F_FF    Rmod numsource  stress  sd:x_______ psv:x_______ psa:x_______ psa/pga:x_______ domfrqpsv  dursource    durpath      durex       trms
+ 0.050   0.2000    5.000  5.000   20.00    2.10   20.11         1  171.90    7.324E-02    2.301E+00    7.228E+01        1.198E+00    5.0150  7.209E-01  6.407E+00  7.128E+00  6.916E+00

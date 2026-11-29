@@ -1,0 +1,23 @@
+**********************************************
+*******  Average PSA and Fourier spectrum over      1 simulations and     1 hypocenters *******
+*******     Site #   2
+damping:   5%
+   4 samples
+Mag.                               =     5.60
+Type of site location (1=lat,long; 2=R,Az; 3=N,E): 2
+Site coordinates:   4.000E+01  9.000E+01
+depth                              =     1.00
+distance from fault origin to site =    40.00
+azimuth from fault origin to site  =    90.00
+fault Dis.(km)                     =    38.67
+Input Parameters file =  run_vrup_tiny_rise1_parameters.out                                                                                      
+ data format: (1x,f10.3, 1p, 1x,e11.4, 5x,e11.4, 2x,e11.4, 1x,e11.4)
+   freq(Hz)     per(s) FAS(cm/sec) avgPSA(cm/s**2) avgPSV(cm/s)   avgSD(cm)        minY        maxY
+     -1.000        NaN         NaN             NaN   8.7808E-02         NaN
+    999.900      0.000         NaN      2.7801E+00          NaN         NaN  2.7801E+00  2.7801E+00
+      0.500      2.000  4.3558E-01      3.3135E-01   1.0547E-01  3.3572E-02
+      1.357      0.737  8.3318E-01      1.6379E+00   1.9207E-01  2.2523E-02
+      3.684      0.271  1.4852E+00      3.7639E+00   1.6261E-01  7.0248E-03
+     10.000      0.100  1.3328E+00      5.6774E+00   9.0359E-02  1.4381E-03
+
+

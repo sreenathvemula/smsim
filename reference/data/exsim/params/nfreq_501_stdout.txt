@@ -1,0 +1,3 @@
+  
+  nfreq =          501  but it cannot exceed          500
+  STOPPING!!!

@@ -1,0 +1,6 @@
+ Output of program ratios_from_rv_td_loop_drvr:
+   Control file = r_hm_edge.ctl
+   Output file = r_hm_edge.out
+ Relative accuracy of periods for equality =   1.000E-03
+   Input file 1 = hm_edge1.col
+   Input file 2 = hm_edge2.col

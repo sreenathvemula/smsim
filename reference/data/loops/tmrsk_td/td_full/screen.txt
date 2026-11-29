@@ -1,0 +1,21 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_full.ctl
+ Desired summary file: td_full.sum
+ params file: ena_td5.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       20.0000000       20.4781532       3.44667244       20.7661819       50.0000000       6.00000005E-03
+
++ Compute accelerogram #    1 of    5 and rs at    2 periods.
++ Compute accelerogram #    2 of    5 and rs at    2 periods.
++ Compute accelerogram #    3 of    5 and rs at    2 periods.
++ Compute accelerogram #    4 of    5 and rs at    2 periods.
++ Compute accelerogram #    5 of    5 and rs at    2 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       20.0000000       20.4781532       3.44667244       20.7661819       200.000031       6.00000005E-03
+
++ Compute accelerogram #    1 of    5 and rs at    2 periods.
++ Compute accelerogram #    2 of    5 and rs at    2 periods.
++ Compute accelerogram #    3 of    5 and rs at    2 periods.
++ Compute accelerogram #    4 of    5 and rs at    2 periods.
++ Compute accelerogram #    5 of    5 and rs at    2 periods.

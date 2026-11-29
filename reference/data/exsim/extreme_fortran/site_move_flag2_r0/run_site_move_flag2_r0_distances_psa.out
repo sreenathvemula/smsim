@@ -1,0 +1,9 @@
+ Average motions, where for each site the motions are averaged over     1 simulations and     1 random hypocenters.
+
+ move_site = .TRUE. and isitecoordflag = 2, so the sites are along a radial
+ line starting at the midpoint of the upper edge of the fault; isitecoordflag was reset to 3.
+ The site coordinates below, however, are relative to the fault origin.
+
+ isite sitecoord(1) sitecoord(2) isitecoordflag site_lat_degrees site_lon_degrees       Rx       Ry     d_jb   d_cd2f     Ravg       freq    FAS-1.00    psa-1.00       freq    FAS99.00    psa99.00       freq    FAS01.00    psa01.00
+     1        2.000        0.000              3            0.018            0.000     0.00     0.00     0.00     1.00     2.39 -1.000E+00 -9.9900E+02   2.209E+01  9.900E+01 -9.9900E+02   1.102E+03  1.000E+00  2.9628E+01   1.830E+02
+     2    -9998.000       -0.001              3          -90.424           -0.000    -0.00     0.00  9998.00  9998.00 10000.00 -1.000E+00 -9.9900E+02   2.603E-04  9.900E+01 -9.9900E+02   3.272E-04  1.000E+00  2.6265E-04   4.952E-04

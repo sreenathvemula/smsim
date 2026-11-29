@@ -1,0 +1,11 @@
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_OVERFLOW_FLAG
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =            1   171.899994    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =   -1.00   20.0    Inf    Inf  5.00   171.90 0.006
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.00   20.0    Inf    Inf  5.00   171.90 0.006
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.20   20.0    Inf    Inf  5.00   171.90 0.006
+  In drms_dex_f, logr is out of range: r, logr, k,  logr4bt12osc = 
+         Infinity         Infinity          15  0.301030010      0.501059294      0.700703740      0.900913060       1.10105932       1.30103004       1.50105929       1.70104969       1.90102220       2.10105944       2.30105162       2.50105929       2.70105839       2.90105486       3.10105944    

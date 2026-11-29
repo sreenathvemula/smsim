@@ -1,0 +1,2 @@
+Enter name of control file (cr=ratios_of_loop_program_output.ctl; ctl-brk to quit):   ERROR:  m_f2, m_f1  not equal; QUIT
+  n_tmrs, m_f2, m_f1 =            2   6.59999990       5.00000000    

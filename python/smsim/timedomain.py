@@ -59,10 +59,17 @@ def acc_ts(p, run, grid, rng, stages=None):
     If stages is a dict it receives the intermediate arrays: noise (samples nstart to nstop),
     windowed (the whole work array), fft (packed spectrum), spect (target amplitudes at bins
     1 ... npw2/2 - 1, then Nyquist), sqrt_avgsqamp, scaled (packed spectrum after shaping).
+
+    Like the Fortran routine it works on COMMON: it stores const_am0_gsprd in run.gs and, for gsprd option 2 (option 1),
+    sets p.r_ref = 1 (p.r1_dmb_gsprd) as spect_amp does. A second call on the same p and run therefore uses the changed
+    values; pass p.copy() and a new setup_run for an independent run (see params.Params).
     """
     # acc_ts calls const_am0_gsprd for every series, so a change that spect_amp made to r_ref in the
     # previous series (gsprd option 2, see spectrum.gsprd_freq_side_effects) enters const here.
     gs = const_am0_gsprd(p, run.scale.am0, run.amag, run.rmod, run.rrup)
+    # const stays in COMMON after the call: the caller's run holds it too, so what the drivers print as const
+    # (gm_td_drvr, fas_td_drvr) and what fs_td uses for the model spectrum is the value of the last series.
+    run.gs = gs
     run = replace(run, iaorins=1, idva=2, gs=gs)  # acc_ts sets ground-motion acceleration
     npw2, nstart, nstop = grid.npw2, grid.nstart, grid.nstop
     dt = _f32(p.dt)

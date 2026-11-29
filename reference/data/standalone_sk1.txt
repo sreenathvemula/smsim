@@ -1,0 +1,15 @@
+first line, taken whatever it is
+! comment 1
+|bar comment
+  ! indented comment
+! xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+! after blank
+data line one
+data line two
+! late comment
+!c
+  data after comments
+! trailing 1
+| trailing 2
+last data

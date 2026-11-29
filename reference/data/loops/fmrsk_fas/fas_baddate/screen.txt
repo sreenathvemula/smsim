@@ -1,0 +1,6 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = fmrsk_loop_fas_drvr.ctl; ctl-brk to quit): 
+ The control file has the wrong date (03/03/23); the proper date is 01/24/21
+ STOP!

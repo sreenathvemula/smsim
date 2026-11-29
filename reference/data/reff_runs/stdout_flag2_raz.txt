@@ -1,0 +1,12 @@
+ Enter name of input parameter file (cr = reff.ctl): 
+  Type of coordinates (1=lat,long; 2=R,Az; 3=N,E):           2
+  SiteLat,SiteLon for Site #           1  =    5.00000000       0.00000000    
+  SiteLat,SiteLon for Site #           2  =    5.00000000       90.0000000    
+  SiteLat,SiteLon for Site #           3  =    20.0000000       135.000000    
+  SiteLat,SiteLon for Site #           4  =    50.0000000       270.000000    
+  SiteLat,SiteLon for Site #           5  =    100.000000       359.000000    
+ Working on Site #           1   5.00000000       0.00000000    
+ Working on Site #           2   5.00000000       90.0000000    
+ Working on Site #           3   20.0000000       135.000000    
+ Working on Site #           4   50.0000000       270.000000    
+ Working on Site #           5   100.000000       359.000000    

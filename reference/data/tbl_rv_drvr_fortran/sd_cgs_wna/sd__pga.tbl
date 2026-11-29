@@ -1,0 +1,12 @@
+ log pga(cm/s/s)
+ Date: 2026/11/29
+ Time Start: 02:50:07.662
+ file with input parameters: wna.params          
+ maglow, maghigh, dmag, nmag:
+    6.00  6.50  0.50   2
+ rlow, rhigh, dlogr, ndist:
+      1.0  100.0    1.0   3
+     Rxh logRxh    h       R  logR   f_ff    rmod       6.00 logPSA       6.50 logPSA
+    1.00   0.00  3.2    3.35  0.53    0.02    3.35  1.629E+03  3.212  2.551E+03  3.407
+   10.00   1.00  3.2   10.50  1.02   11.15   15.31  2.433E+02  2.386  4.046E+02  2.607
+  100.00   2.00  3.2  100.05  2.00   11.15  100.67  1.643E+01  1.216  2.967E+01  1.472

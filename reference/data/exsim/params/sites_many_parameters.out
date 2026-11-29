@@ -1,0 +1,137 @@
+         modeling parameters     
+Fault Strike              =     0.00
+Fault dip                 =    50.00
+Fault depth to upper edge =     2.00
+ Fault length from Wells and Coppersmith for fault type R, using a reference stress of    70.0
+Fault Length              =    34.646
+ Fault width from Wells and Coppersmith for fault type R, using a reference stress of    70.0
+Fault Width               =    14.443
+ratio of rupture to s-wave velocity =     0.80
+FaultLat                  =     0.00
+FaultLon                  =     0.00
+No.of subs along strike   =       23
+No.of subs along dip      =        9
+subfault length           =     1.51
+subfault width            =     1.60
+i_rise_time (1=orig,2=1/f0) =  2
+iseed, nsims =         -309    5
+-----------------------------------------------
+input hypocenter at position    =  -1.000E+00 -1.000E+00
+input hypocenter at subfault    =    0   0
+n_hypocenters    =    2
+Mag.                      =     7.00
+-----------------------------------------------
+dt (sec)                  =   0.0020
+beta (km/s)               =     3.70
+density (rho), gr/cm3     =     2.80
+prtitn                    =     0.71
+rtp                       =     0.55
+fs                        =     2.00
+pulsing Percentage        =    50.00
+iflagscalefactor (1=vel^2; 2=acc^2;  3=asymptotic acc^2 (dmb)) = 2
+flocut, nslope            =   0.050  8
+iflagfas_avg              = 3
+iflagpsa_avg_over_hypos   = 2
+iflagpsa_avg_over_sims   = 1
+stress parameter (bars)   =   140.00
+fmax                      =     0.00
+kappa                     =   0.0050
+-----------------------------------------------
+         Corner Frequency    
+Dynamic Corner Frequency Flag is  ON =    1
+-----------------------------------------------
+ fr1, qr1, s1q, ft1, ft2, fr2, qr2, s2q, c_q, qt1, stq  = 
+   1.00000000       1000.00000       0.00000000       1.42420006       1.42420006       1.00000000       893.000000      0.319999993       3.70000005       1000.00000       0.00000000    
+ Path duration: ndur_hinges, rpathdur, pathdur, durslope: 
+  4
+   0.0   0.00
+  10.0   0.00
+  70.0   9.60
+ 130.0   7.80
+  0.040
+ gspread: i, nsprd_segs, r_ref, rlow, a_s, b_s, m_s
+           1           3   1.00000000       1.00000000      -1.29999995       0.00000000       6.50000000    
+           2           3   1.00000000       70.0000000      0.200000003       0.00000000       6.50000000    
+           3           3   1.00000000       140.000000     -0.500000000       0.00000000       6.50000000    
+-----------------------------------------------
+window applied               = Saragoni-Hart
+-----------------------------------------------
+ Crustal amps from file crustal_amps_sample.txt
+    freq     amp
+   0.500   1.000
+   1.000   1.130
+   2.000   1.220
+   5.000   1.360
+  10.000   1.410
+-----------------------------------------------
+ site amps from file site_amps_sample.txt
+    freq     amp
+   1.000   1.000
+-----------------------------------------------
+-----------------------------------------------
+         Analytical Pulse parameters     
+-----------------------------------------------
+Analytical Flag is  OFF   =     0
+
+tpadl, tpadt, dt(sec)                     :    50.000    20.000     0.002
+For site   1 siteLocation coordinates 1&2 =     18.03     0.71
+For site   2 siteLocation coordinates 1&2 =     18.74     1.41
+For site   3 siteLocation coordinates 1&2 =     19.44     2.12
+For site   4 siteLocation coordinates 1&2 =     20.15     2.83
+For site   5 siteLocation coordinates 1&2 =     20.86     3.54
+For site   6 siteLocation coordinates 1&2 =     21.57     4.24
+For site   7 siteLocation coordinates 1&2 =     22.27     4.95
+For site   8 siteLocation coordinates 1&2 =     22.98     5.66
+For site   9 siteLocation coordinates 1&2 =     23.69     6.36
+For site  10 siteLocation coordinates 1&2 =     24.39     7.07
+For site  11 siteLocation coordinates 1&2 =     25.10     7.78
+For site  12 siteLocation coordinates 1&2 =     25.81     8.49
+For site  13 siteLocation coordinates 1&2 =     26.52     9.19
+For site  14 siteLocation coordinates 1&2 =     27.22     9.90
+For site  15 siteLocation coordinates 1&2 =     27.93    10.61
+For site  16 siteLocation coordinates 1&2 =     28.64    11.31
+For site  17 siteLocation coordinates 1&2 =     29.34    12.02
+For site  18 siteLocation coordinates 1&2 =     30.05    12.73
+For site  19 siteLocation coordinates 1&2 =     30.76    13.44
+For site  20 siteLocation coordinates 1&2 =     31.47    14.14
+For site  21 siteLocation coordinates 1&2 =     32.17    14.85
+For site  22 siteLocation coordinates 1&2 =     32.88    15.56
+For site  23 siteLocation coordinates 1&2 =     33.59    16.26
+For site  24 siteLocation coordinates 1&2 =     34.29    16.97
+For site  25 siteLocation coordinates 1&2 =     35.00    17.68
+For site  26 siteLocation coordinates 1&2 =     35.71    18.38
+For site  27 siteLocation coordinates 1&2 =     36.42    19.09
+For site  28 siteLocation coordinates 1&2 =     37.12    19.80
+For site  29 siteLocation coordinates 1&2 =     37.83    20.51
+For site  30 siteLocation coordinates 1&2 =     38.54    21.21
+For site  31 siteLocation coordinates 1&2 =     39.24    21.92
+For site  32 siteLocation coordinates 1&2 =     39.95    22.63
+For site  33 siteLocation coordinates 1&2 =     40.66    23.33
+For site  34 siteLocation coordinates 1&2 =     41.36    24.04
+For site  35 siteLocation coordinates 1&2 =     42.07    24.75
+For site  36 siteLocation coordinates 1&2 =     42.78    25.46
+For site  37 siteLocation coordinates 1&2 =     43.49    26.16
+For site  38 siteLocation coordinates 1&2 =     44.19    26.87
+For site  39 siteLocation coordinates 1&2 =     44.90    27.58
+For site  40 siteLocation coordinates 1&2 =     45.61    28.28
+For site  41 siteLocation coordinates 1&2 =     46.31    28.99
+For site  42 siteLocation coordinates 1&2 =     47.02    29.70
+For site  43 siteLocation coordinates 1&2 =     47.73    30.41
+For site  44 siteLocation coordinates 1&2 =     48.44    31.11
+For site  45 siteLocation coordinates 1&2 =     49.14    31.82
+For site  46 siteLocation coordinates 1&2 =     49.85    32.53
+For site  47 siteLocation coordinates 1&2 =     50.56    33.23
+For site  48 siteLocation coordinates 1&2 =     51.26    33.94
+For site  49 siteLocation coordinates 1&2 =     51.97    34.65
+For site  50 siteLocation coordinates 1&2 =     52.68    35.36
+For site  51 siteLocation coordinates 1&2 =     53.39    36.06
+For site  52 siteLocation coordinates 1&2 =     54.09    36.77
+For site  53 siteLocation coordinates 1&2 =     54.80    37.48
+For site  54 siteLocation coordinates 1&2 =     55.51    38.18
+For site  55 siteLocation coordinates 1&2 =     56.21    38.89
+For site  56 siteLocation coordinates 1&2 =     56.92    39.60
+For site  57 siteLocation coordinates 1&2 =     57.63    40.31
+For site  58 siteLocation coordinates 1&2 =     58.34    41.01
+For site  59 siteLocation coordinates 1&2 =     59.04    41.72
+For site  60 siteLocation coordinates 1&2 =     59.75    42.43
+Site may have been moved to midpoint or end of surface projection of upper edge of fault

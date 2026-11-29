@@ -1,0 +1,55 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = case.gmrv.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping, perlow, perhigh, nper: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m4.80r209.2_rs.rv.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file for to contain pga, pgv, pgd ("Enter" = case.m4.80r0 209_pavd.rv.col):
+  tl, th, tdiv, t_pgd(1,2)=  0.101999998       8.82999992       3.05028296       2.89481330       8.82999992    
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of  10 periods.
++ Computing response spectra number   2 out of  10 periods.
++ Computing response spectra number   3 out of  10 periods.
++ Computing response spectra number   4 out of  10 periods.
++ Computing response spectra number   5 out of  10 periods.
++ Computing response spectra number   6 out of  10 periods.
++ Computing response spectra number   7 out of  10 periods.
++ Computing response spectra number   8 out of  10 periods.
++ Computing response spectra number   9 out of  10 periods.
++ Computing response spectra number  10 out of  10 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m4.20r003.2_rs.rv.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of  10 periods.
++ Computing response spectra number   2 out of  10 periods.
++ Computing response spectra number   3 out of  10 periods.
++ Computing response spectra number   4 out of  10 periods.
++ Computing response spectra number   5 out of  10 periods.
++ Computing response spectra number   6 out of  10 periods.
++ Computing response spectra number   7 out of  10 periods.
++ Computing response spectra number   8 out of  10 periods.
++ Computing response spectra number   9 out of  10 periods.
++ Computing response spectra number  10 out of  10 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 

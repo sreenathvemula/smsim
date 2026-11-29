@@ -1,0 +1,13 @@
+**********************************************
+*******  Acceleration Time Series ************
+*** Site #   1
+*** trial    1
+Input Parameters file =  run_dt_5_parameters.out                                                                                                 
+     1 samples
+dt:  5.000 sec
+data format: (1x,f8.3,1p,2x,e11.4)
+maximum absolute acceleration:   0.00
+fault Dis.(km)=   11.81
+Hypo  Dis.(km)=   14.13
+  time(s) acc(cm/s**2)
+    0.000   0.0000E+00

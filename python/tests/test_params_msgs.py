@@ -12,7 +12,7 @@ import warnings
 
 import pytest
 
-from _ref import REF, SMSIM
+from _ref import REF, RUN_ENA, SMSIM
 from smsim.fortran_io import FortranStop
 from smsim.params import ParamsStop, ParsFileMissing, read_params
 
@@ -24,9 +24,10 @@ def fortran(case):
     return (OUT / f"{case}.out").read_text().splitlines()
 
 
-def variant_path(case):
-    """The file name exactly as the Fortran driver received it (it appears in the date message)."""
-    return f"{HARNESS.as_posix()}/../data/variants/{case}.params"
+def variant_path(case, folder="../data/variants"):
+    """The file name exactly as the Fortran driver received it (it appears in the date message): relative to reference/harness,
+    the working folder of the run (conftest.py), or relative to the copy of run_ena for the cases that run there."""
+    return f"{folder}/{case}.params"
 
 
 @pytest.mark.parametrize("case,exc", [("co_date_old", ParamsStop), ("co_nlines7", ParamsStop),
@@ -43,9 +44,9 @@ def test_stops_with_message(case, exc, capsys):
 
 @pytest.mark.parametrize("case", ["co_wna_missing", "co_ena_missing"])
 def test_missing_pars_file(case, capsys, monkeypatch):
-    monkeypatch.chdir(SMSIM / "run_ena")
+    monkeypatch.chdir(RUN_ENA)
     with pytest.raises(ParsFileMissing) as err:
-        read_params(variant_path(case), tdflag=False)
+        read_params(variant_path(case, "../../variants"), tdflag=False)
     assert isinstance(err.value, FileNotFoundError) and isinstance(err.value, FortranStop)
     assert capsys.readouterr().out.splitlines() == fortran(case)
 

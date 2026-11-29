@@ -1,0 +1,6 @@
+ena_5.0 data:ena_abs_pars.params
+ena_6.0 data:ena_abs_pars.params
+box_5.0 data:variants/td_box.params
+uniform_5.0 data:variants/td_uniform.params
+lowcut_5.0 data:variants/td_exp_lowcut.params
+dt01_5.0 data:variants/td_dt01.params

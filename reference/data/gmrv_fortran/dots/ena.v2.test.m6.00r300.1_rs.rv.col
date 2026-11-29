@@ -1,0 +1,4 @@
+ Parameter file: ena.v2.test.params
+  damp      per     freq      M       R    F_FF    Rmod numsource  stress  sd:ena_____ psv:ena_____ psa:ena_____ psa/pga:ena_____ domfrqpsv  dursource    durpath      durex       trms
+ 0.050   0.2000    5.000  6.000  300.00    5.61  300.05         1  171.90    6.187E-03    1.944E-01    6.107E+00        2.273E+00    4.6245  2.280E+00  3.762E+01  3.990E+01  3.480E+01
+ 0.050   1.0000    1.000  6.000  300.00    5.61  300.05         1  171.90    9.908E-02    6.225E-01    3.911E+00        1.456E+00    1.0035  2.280E+00  3.762E+01  3.990E+01  3.792E+01

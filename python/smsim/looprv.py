@@ -69,8 +69,15 @@ def stress_from_control(p, stress):
 
 
 def update_stressc(p, amag):
-    """spect_scale stores the stress of stress models 3 and 4 (and of source 13, which forces model 4) in the
-    COMMON variable stressc, so the stressc that a driver prints after a call is that stress. Updates p.stressc."""
+    """The stressc and dlsdm that spect_scale leaves in COMMON after a call, as the drivers print them. Updates p.
+
+    Sources 3 to 10 set stressc = 0 and dlsdm = 0 in their CASE, after the stress model has run, so the stress of
+    stress models 3 and 4 is not kept for them (Fortran prints stressc = 0.0 in the summary line of the loop programs).
+    For the other sources the stress of stress models 3 and 4 (source 13 forces model 4) is stored in stressc."""
+    if 3 <= p.numsource <= 10:
+        p.stressc = f32(0.0)
+        p.dlsdm = 0.0
+        return
     model = 4 if p.numsource == 13 else p.istress_model
     if model in (3, 4):
         p.stressc = f32(spect_scale(replace(p, numsource=1, istress_model=model), amag).stress)

@@ -1,0 +1,4 @@
+ Average motions, where for each site the motions are averaged over     1 simulations and     1 random hypocenters.
+ isite sitecoord(1) sitecoord(2) isitecoordflag site_lat_degrees site_lon_degrees       Rx       Ry     d_jb   d_cd2f     Ravg       freq    FAS-1.00    psa-1.00       freq    FAS99.00    psa99.00       freq    FAS01.00    psa01.00
+     1        0.000        0.000              2            0.000            0.000     0.00     0.00     0.00     1.00     2.87 -1.000E+00 -9.9900E+02   2.585E+01  9.900E+01 -9.9900E+02   1.212E+03  1.000E+00  3.3378E+01   1.977E+02
+     2        0.000       90.000              2            0.000            0.000     0.00     0.00     0.00     1.00     2.87 -1.000E+00 -9.9900E+02   2.477E+01  9.900E+01 -9.9900E+02   1.041E+03  1.000E+00  3.2869E+01   1.587E+02

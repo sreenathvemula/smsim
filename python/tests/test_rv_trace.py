@@ -26,7 +26,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from _ref import REF
+from _ref import REF, stage_ena_rv_params
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "examples"))
 import gm_rv_drvr  # noqa: E402
@@ -88,7 +88,7 @@ def run_python(name):
     rv.derivs, integ.rkqs, rv.amom_rv = derivs, rkqs, amom_rv
     try:
         tmp = Path(tempfile.mkdtemp())
-        shutil.copy(REF / "ena_abs_pars.params", tmp / "ena.v2.test.params")
+        stage_ena_rv_params(tmp)
         gm_rv_drvr.run_driver((CTL / f"{name}.ctl").read_text().splitlines(), workdir=tmp, echo=False)
         shutil.rmtree(tmp, ignore_errors=True)
     finally:

@@ -88,3 +88,45 @@ def gfortran_bin_dir():
             pytest.fail(msg, pytrace=False)
         pytest.skip(msg)
     return str(Path(g).parent)
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Reference files over 20 MB are stored compressed so that no file of the repository is large: <name>.gz, or, when that is
+# still over 20 MB, two or more parts <name>.part1.gz, <name>.part2.gz ... (each the gzip of a run of whole lines; the
+# decompressed parts joined in order are the file). These helpers read a reference file under its plain name whether it
+# is stored plain or compressed.
+# ---------------------------------------------------------------------------------------------------------------
+import gzip  # noqa: E402
+import re as _re  # noqa: E402
+
+_PART = _re.compile(r"\.part\d+\.gz$")
+
+
+def ref_bytes(path):
+    p = Path(path)
+    if p.exists():
+        return p.read_bytes()
+    gz = Path(str(p) + ".gz")
+    if gz.exists():
+        return gzip.decompress(gz.read_bytes())
+    parts = sorted(p.parent.glob(p.name + ".part*.gz"), key=lambda q: int(_re.search(r"part(\d+)", q.name).group(1)))
+    if not parts:
+        raise FileNotFoundError(path)
+    return b"".join(gzip.decompress(q.read_bytes()) for q in parts)
+
+
+def ref_text(path, encoding="utf-8", errors="strict"):
+    return ref_bytes(path).decode(encoding, errors)
+
+
+def ref_names(folder):
+    """Names of the files of a reference folder, without the .gz or .partN.gz suffix (each name once)."""
+    out = []
+    for f in Path(folder).iterdir():
+        if not f.is_file():
+            continue
+        n = _PART.sub("", f.name)
+        n = n[:-3] if n.endswith(".gz") else n
+        if n not in out:
+            out.append(n)
+    return out

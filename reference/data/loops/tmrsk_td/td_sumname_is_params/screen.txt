@@ -1,0 +1,22 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: td_sumname_is_params.ctl
+ Desired summary file: ena_td5.params
+ params file: ena_td5.params
+
+ Desired name of summary file is the same as the params file; 
+ rename the summary file by appending ".sum" to the params file name.
+
+
+ Desired name of column file is the same as the params file; 
+ rename the column file by appending ".col" to the params file name.
+
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       20.0000000       20.4546585       3.44667244       20.7430134       171.899994       6.00000005E-03
+
++ Compute accelerogram #    1 of    5 and rs at    1 periods.
++ Compute accelerogram #    2 of    5 and rs at    1 periods.
++ Compute accelerogram #    3 of    5 and rs at    1 periods.
++ Compute accelerogram #    4 of    5 and rs at    1 periods.
++ Compute accelerogram #    5 of    5 and rs at    1 periods.

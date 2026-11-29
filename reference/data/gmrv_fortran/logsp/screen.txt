@@ -1,0 +1,48 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = ena.v2.test.gmrv.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping, perlow, perhigh, nper: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.v2.test.m6.00r100.2_rs.rv.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file for to contain pga, pgv, pgd ("Enter" = ena.v2.test.m6.00r0 100_pavd.rv.col):
+  tl, th, tdiv, t_pgd(1,2)=  0.100000001       10.0000000       3.16227770       3.16227770       10.0000000    
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   6 periods.
++ Computing response spectra number   2 out of   6 periods.
++ Computing response spectra number   3 out of   6 periods.
++ Computing response spectra number   4 out of   6 periods.
++ Computing response spectra number   5 out of   6 periods.
++ Computing response spectra number   6 out of   6 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = ena.v2.test.m5.00r005.4_rs.rv.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file for to contain pga, pgv, pgd ("Enter" = ena.v2.test.m5.00r005.4_pavd.rv.col):
+  tl, th, tdiv, t_pgd(1,2)=  0.100000001       10.0000000       3.16227770       3.16227770       10.0000000    
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   6 periods.
++ Computing response spectra number   2 out of   6 periods.
++ Computing response spectra number   3 out of   6 periods.
++ Computing response spectra number   4 out of   6 periods.
++ Computing response spectra number   5 out of   6 periods.
++ Computing response spectra number   6 out of   6 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 

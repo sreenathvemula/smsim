@@ -1,0 +1,20 @@
+At line 698 of file test_exsim_params_full.for (unit = 99, file = 'nsims_integer_token.params')
+Fortran runtime error: Bad integer for item 5 in list input
+
+Error termination. Backtrace:
+#0  0x752239a1 in read_integer
+	at ../../../libgfortran/io/list_read.c:1231
+#1  0x7511830c in list_formatted_read_scalar
+	at ../../../libgfortran/io/list_read.c:2402
+#2  0x75060a3b in wrap_scalar_transfer
+	at ../../../libgfortran/io/transfer.c:2659
+#3  0xd82f8895 in ???
+#4  0xd83010be in ???
+#5  0xd8302688 in ???
+#6  0xd82f12fd in __tmainCRTStartup
+	at crt/crtexe.c:267
+#7  0xd82f1415 in mainCRTStartup
+	at crt/crtexe.c:188
+#8  0x1f4cdda6 in ???
+#9  0x20c99c5b in ???
+#10  0xffffffff in ???

@@ -1,0 +1,4 @@
+ Parameter file: case.params
+  damp      per     freq      M       R    F_FF    Rmod numsource  stress  sd:case____ psv:case____ psa:case____ psa/pga:case____ domfrqpsv  dursource    durpath      durex       trms
+ 0.050   0.0670   14.925  6.500   20.00    4.37   24.37        10    0.00    8.597E-03    8.062E-01    7.560E+01        1.296E+00    7.8106  6.430E+00  1.050E+00  7.480E+00  7.693E+00
+ 0.050   5.9120    0.169  6.500   20.00    4.37   24.37        10    0.00    4.277E-01    4.546E-01    4.831E-01        8.283E-03    0.9547  6.430E+00  1.050E+00  7.480E+00  2.364E+01

@@ -1,0 +1,37 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+
+ ****** NOTE ******
+ This program uses the Vanmarcke/Der Kiureghian
+ rms-to-peak factor.
+ ****** NOTE ******
+
+ Enter name of file with parameters (press "Enter" to quit): 
+ Enter name of summary file ("Enter" = case.gmrv.sum):
+ Compute response spectra? (y/n): 
+ Enter individual periods? (y/n): 
+ Enter fractional damping, nperiods: 
+    Enter oscillator periods (space or comma separated, single or multiple lines): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m6.30r007.7_rs.rv.col):
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   3 periods.
++ Computing response spectra number   2 out of   3 periods.
++ Computing response spectra number   3 out of   3 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra ("Enter" = case.m5.20r122.9_rs.rv.col):
+  Computing peak displacement
+  Computing peak velocity
+  Computing peak acceleration
++ Computing response spectra number   1 out of   3 periods.
++ Computing response spectra number   2 out of   3 periods.
++ Computing response spectra number   3 out of   3 periods.
+ Compute results for another r and M? (y/n;"Enter"=quit): 

@@ -1,0 +1,38 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =            1   95.2300034    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   24.2    0.5   25.7  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   96.8    0.5   97.5  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   24.2    1.6   26.1  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   96.8    1.6   98.4  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   24.2    0.5   25.7  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   96.8    0.5   97.5  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   24.2    1.6   26.1  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   96.8    1.6   98.4  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   24.2    0.5   25.7  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   96.8    0.5   97.5  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   24.2    1.6   26.1  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   96.8    1.6   98.4  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   24.2    0.5   25.7  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   96.8    0.5   97.5  4.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   24.2    1.6   26.1  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   96.8    1.6   98.4  5.60    83.02 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   24.2    0.5   25.7  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   96.8    0.5   97.5  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   24.2    1.6   26.1  5.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   96.8    1.6   98.4  5.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   24.2    0.5   25.7  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   96.8    0.5   97.5  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   24.2    1.6   26.1  5.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.33   96.8    1.6   98.4  5.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   24.2    0.5   25.7  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   96.8    0.5   97.5  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   24.2    1.6   26.1  5.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.11   96.8    1.6   98.4  5.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   24.2    0.5   25.7  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   96.8    0.5   97.5  4.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   24.2    1.6   26.1  5.60   142.80 0.056
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.70   96.8    1.6   98.4  5.60   142.80 0.056

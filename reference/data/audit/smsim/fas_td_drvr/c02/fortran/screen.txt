@@ -1,0 +1,40 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" to quit): 
+ Enter name of summary file ("Enter" = case.fas_td_drvr.sum):
+ Compute response spectrum? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping, perlow, perhigh, nper: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra: ("Enter" = case.fas_td_drvr_rs.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file to contain pga, pgv, pgd: (cr = case.fas_td_drvr_pga_pgv_pgd.col):
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    2)? 
+    Enter file name for time series (cr=fas_td_drvr_avd_time_series.col): 
+
++ Patience! Computing accelerogram #     1 of     2 and rs at     8 periods.
++ Patience! Computing accelerogram #     2 of     2 and rs at     8 periods.
+ Enter name of column file to contain Fourier spectra (cr = case.m5.70r036.7_fs.td.col):
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra: ("Enter" = case.fas_td_drvr_rs.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file to contain pga, pgv, pgd: (cr = case.fas_td_drvr_pga_pgv_pgd.col):
+ Save acc & vel time series? (y/n): 
+    Save which simulation (out of    2)? 
+    Enter file name for time series (cr=fas_td_drvr_avd_time_series.col): 
+
++ Patience! Computing accelerogram #     1 of     2 and rs at     8 periods.
++ Patience! Computing accelerogram #     2 of     2 and rs at     8 periods.
+ Enter name of column file to contain Fourier spectra (cr = case.m4.80r008.1_fs.td.col):
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 

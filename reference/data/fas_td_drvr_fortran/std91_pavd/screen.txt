@@ -1,0 +1,24 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter a message, if desired: 
+ Enter name of file with parameters ("Enter" to quit): 
+ Enter name of summary file ("Enter" = ena.fas_td_drvr.sum):
+ Compute response spectrum? (y/n): 
+ Enter individual periods? (y/n): 
+ Use standard set of 91 periods? (y/n): 
+ Enter fractional damping: 
+ amag: 
+ dist: 
+ Enter name of column file to contain response spectra: ("Enter" = ena.fas_td_drvr_rs.col):
+ Write pga, pgv, pgd to a column file? (y/n): 
+ Enter name of column file to contain pga, pgv, pgd: (cr = ena.fas_td_drvr_pga_pgv_pgd.col):
+ Save acc & vel time series? (y/n): 
+
++ Patience! Computing accelerogram #     1 of     3 and rs at    91 periods.
++ Patience! Computing accelerogram #     2 of     3 and rs at    91 periods.
++ Patience! Computing accelerogram #     3 of     3 and rs at    91 periods.
+ Enter name of column file to contain Fourier spectra (cr = ena.m6.00r030.5_fs.td.col):
+
+
+ Compute results for another r and M (y/n;"Enter"=quit)? 

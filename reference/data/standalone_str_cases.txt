@@ -1,0 +1,100 @@
+  0 abc
+  1 abc
+  3 abc
+ 60 abc
+  0   abc
+  1   abc
+  3   abc
+ 60   abc
+  0 abc  
+  1 abc  
+  3 abc  
+ 60 abc  
+  0   abc  
+  1   abc  
+  3   abc  
+ 60   abc  
+  0 a b c
+  1 a b c
+  3 a b c
+ 60 a b c
+  0 	abc
+  1 	abc
+  3 	abc
+ 60 	abc
+  0 abc	
+  1 abc	
+  3 abc	
+ 60 abc	
+  0 	 abc 	
+  1 	 abc 	
+  3 	 abc 	
+ 60 	 abc 	
+  0  	 a	b 	 
+  1  	 a	b 	 
+  3  	 a	b 	 
+ 60  	 a	b 	 
+  0 
+  1 
+  3 
+ 60 
+  0     
+  1     
+  3     
+ 60     
+  0 x
+  1 x
+  3 x
+ 60 x
+  0  x
+  1  x
+  3  x
+ 60  x
+  0 x 
+  1 x 
+  3 x 
+ 60 x 
+  0 AbC-dEf_123 xyz{|}[]`@
+  1 AbC-dEf_123 xyz{|}[]`@
+  3 AbC-dEf_123 xyz{|}[]`@
+ 60 AbC-dEf_123 xyz{|}[]`@
+  0 wa
+  1 wa
+  3 wa
+ 60 wa
+  0 WwSsN-sp
+  1 WwSsN-sp
+  3 WwSsN-sp
+ 60 WwSsN-sp
+  0  usgs-sp 
+  1  usgs-sp 
+  3  usgs-sp 
+ 60  usgs-sp 
+  0 !comment
+  1 !comment
+  3 !comment
+ 60 !comment
+  0 |bar
+  1 |bar
+  3 |bar
+ 60 |bar
+  0   !c
+  1   !c
+  3   !c
+ 60   !c
+  0 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  3 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ 60 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  0   bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+  1   bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+  3   bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+ 60   bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+  0 mixed Case	TAB
+  1 mixed Case	TAB
+  3 mixed Case	TAB
+ 60 mixed Case	TAB
+  0 az AZ 09 /:@[`{~
+  1 az AZ 09 /:@[`{~
+  3 az AZ 09 /:@[`{~
+ 60 az AZ 09 /:@[`{~

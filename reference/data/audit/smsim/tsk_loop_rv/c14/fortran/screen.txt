@@ -1,0 +1,22 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = TSKfromLoop.MRfromFile.rv_drvr.ctl; ctl-brk to quit): 
+  After call get_params: numsource, stressc =            2   197.300003    
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   27.7    2.6   28.3  5.20   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10   27.7    2.6   28.3  5.20   197.30 0.040
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.32   27.7    2.6   28.3  5.20   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.32   27.7    2.6   28.3  5.20   197.30 0.040
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.05   27.7    2.6   28.3  5.20   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.05   27.7    2.6   28.3  5.20   197.30 0.040
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.40   27.7    2.6   28.3  5.20   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.40   27.7    2.6   28.3  5.20   197.30 0.040
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10    3.0   15.5   15.8  7.30   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.10    3.0   15.5   15.8  7.30   197.30 0.040
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.32    3.0   15.5   15.8  7.30   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    0.32    3.0   15.5   15.8  7.30   197.30 0.040
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.05    3.0   15.5   15.8  7.30   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    1.05    3.0   15.5   15.8  7.30   197.30 0.040
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.40    3.0   15.5   15.8  7.30   197.30 0.014
++ Compute psa for per, rjb, f_ff, rmod, m, stress, k0 =    3.40    3.0   15.5   15.8  7.30   197.30 0.040

@@ -1,0 +1,6 @@
+Note: The following floating-point exceptions are signalling: IEEE_UNDERFLOW_FLAG IEEE_DENORMAL
+ Enter name of control file (cr = tbl_rv_drvr.ctl; ctl-brk to quit): 
++ Compute rs: per, r, f_ff, rmod, m =    1.409    7.4  0.0    7.4  4.80
++ Compute rs: per, r, f_ff, rmod, m =    1.409   20.6  2.2   20.8  4.80
++ Compute rs: per, r, f_ff, rmod, m =    1.409   58.8  2.2   58.8  4.80
++ Compute rs: per, r, f_ff, rmod, m =    1.409  167.9  2.2  167.9  4.80

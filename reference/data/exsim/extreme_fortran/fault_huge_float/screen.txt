@@ -1,0 +1,13 @@
+ Enter name of input parameter file (Enter = exsim_dmb.params): 
+  amag, stress =    5.59999990       120.000000    
+ Working on Site #           1   15.0000000       45.0000000    
+ In dist_3df, icase_jb, rx_jb, s2_jb, s1_jb, ry0_nga, rx_nga = 
+           6   10.6066017       1.00000002E+30   0.00000000       0.00000000       10.6066017    
+  Working on hypocenter #            1
+  located at i0, j0 =            5           1
+ PROGRAM STOPS: subsource duration too long.
+ Options to fix the problem:
+ 1) Increase iFFTsub or dt, or
+ 2) Reduce distance to observation point, or
+ 3) Change parameters of duration model
+Note: The following floating-point exceptions are signalling: IEEE_INVALID_FLAG IEEE_DIVIDE_BY_ZERO IEEE_OVERFLOW_FLAG

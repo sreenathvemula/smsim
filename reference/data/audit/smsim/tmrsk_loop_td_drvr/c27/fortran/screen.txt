@@ -1,0 +1,31 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+ Enter name of control file ("Enter" = tmrsk_loop_td_drvr.ctl; ctl-brk to quit): 
+ Control file: case.ctl
+ Desired summary file: case.sum
+ params file: case.params
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       115.000000       115.084122       0.00000000       115.084122       191.699997       1.70000009E-02
+
++ Compute accelerogram #    1 of    4 and rs at    2 periods.
++ Compute accelerogram #    2 of    4 and rs at    2 periods.
++ Compute accelerogram #    3 of    4 and rs at    2 periods.
++ Compute accelerogram #    4 of    4 and rs at    2 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.50000000       115.000000       115.008560       0.00000000       115.008560       191.699997       1.70000009E-02
+
++ Compute accelerogram #    1 of    4 and rs at    2 periods.
++ Compute accelerogram #    2 of    4 and rs at    2 periods.
++ Compute accelerogram #    3 of    4 and rs at    2 periods.
++ Compute accelerogram #    4 of    4 and rs at    2 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   5.50000000       115.000000       115.084122       0.00000000       115.084122       191.699997       2.72799991E-02
+
++ Compute accelerogram #    1 of    4 and rs at    2 periods.
++ Compute accelerogram #    2 of    4 and rs at    2 periods.
++ Compute accelerogram #    3 of    4 and rs at    2 periods.
++ Compute accelerogram #    4 of    4 and rs at    2 periods.
+  damp, amag, rjb, rrup, f_ff, rmod, stress, k0 =    5.00000007E-02   6.50000000       115.000000       115.008560       0.00000000       115.008560       191.699997       2.72799991E-02
+
++ Compute accelerogram #    1 of    4 and rs at    2 periods.
++ Compute accelerogram #    2 of    4 and rs at    2 periods.
++ Compute accelerogram #    3 of    4 and rs at    2 periods.
++ Compute accelerogram #    4 of    4 and rs at    2 periods.

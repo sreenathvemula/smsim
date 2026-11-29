@@ -1,0 +1,6 @@
+ Parameter file: staffordc_td3.params
+! Use CY14 Ztor as h4rjb2rrup in Rjb to Rrup conversion
+  damp      T:_mrs      F:_mrs      M     Rjb     h    Rrup    F_FF     Rps     k0 numsource   S:_mrs  gmim_dk80(g) gmim_dk80(cgs)
+ 0.050 -1.0000E+00 -1.0000E+00  6.000   20.00  2.26   20.13    3.84   23.97 0.0390         1   159.17  4.361742E+00   4.361742E+00
+ 0.050 0.00000E+00 9.99990E+02  6.000   20.00  2.26   20.13    3.84   23.97 0.0390         1   159.17  5.373846E-02   5.271743E+01
+ 0.050 5.00000E-01 2.00000E+00  6.000   20.00  2.26   20.13    3.84   23.97 0.0390         1   159.17  9.084191E-02   8.911591E+01

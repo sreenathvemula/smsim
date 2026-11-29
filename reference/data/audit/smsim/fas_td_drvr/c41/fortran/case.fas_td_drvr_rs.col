@@ -1,0 +1,4 @@
+ Program file: FAS_TD_DRVR
+ Parameter file: case.params
+    M      r   f_ff   rmod      per     freq sd:case.fas psv:case.fas psa:case.fas psa(g):case.fas sem/psv:case.fas
+ 7.60  75.40  50.62  90.82   1.555    0.643   5.056E+00    2.043E+01    8.255E+01       8.415E-02        1.470E-01

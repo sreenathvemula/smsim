@@ -1,0 +1,8 @@
+PAUSE root must be bracketed for zbrent
+To resume execution, type go.  Other input will terminate the job.
+ Enter name of input parameter file (cr = reff.ctl): 
+  Type of coordinates (1=lat,long; 2=R,Az; 3=N,E):           2
+  SiteLat,SiteLon for Site #           1  =    1.00000000       0.00000000    
+  SiteLat,SiteLon for Site #           2  =    1.00000000       90.0000000    
+  SiteLat,SiteLon for Site #           3  =    5.00000000       45.0000000    
+ Working on Site #           1   1.00000000       0.00000000    

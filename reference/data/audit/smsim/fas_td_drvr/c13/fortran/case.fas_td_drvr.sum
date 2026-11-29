@@ -1,0 +1,124 @@
+
+   ***************** SMSIM, 08Jul22 Version  ************************
+
+audit case                                                                      
+ summary file: case.fas_td_drvr.sum
+ *** Results computed using fas_td_drvr ***
+
+ Date: 2026/11/29
+ Time Start: 02:39:14.149
+
+ file with parameters: case.params
+ !Title:
+      audit case 13                                                       
+ !rho, beta, prtitn, rtp, fs:
+   2.60  3.41 0.710 0.55 2.00
+ !spectral shape: source number, pf_a, pd_a, pf_b, pd_b
+ !  (1=Single Corner;2=Joyner;3=A93;...;8=Jena;9=AS00;10=A05;11=Generalized multiplicative 2-corner; 12=Generalized additive 2-corner)
+ !  pf, pd (1-corner spectrum = 1/(1+(f/fc)**pf)**pd; 0.0 otherwise)
+ !  (usual model: pf=2.0,pd=1.0; Butterworth: pf=4.0,pd=0.5)
+ !  (Note: power of high freq decay --> pf*pd)
+ !  NOTE: see a params file for more complete description of parameters
+  12 2.00 1.00 2.00 1.00
+ ! stress specification:  istress_model, scoeff01, scoeff02, scoeff03, scoeff04, scoeff05
+ !  (see params file for meaning of params)
+  1  3.6560E+02  0.0000E+00  6.5000E+00  4.0000E+00  0.0000E+00
+ ! spectral scaling:  c1_fa, c2_fa, amagc4fa, c1_eps, c2_eps, amagc4eps, mag4eps1
+ !  (fbdfa, amagc for Joyner model, usually 4.0, 7.0)
+ !  (not used for srce 3, but placeholders still needed)
+ !  NOTE: see ofr.params for more complete description of parameters
+  2.469E+00 -5.413E-01  0.00  2.533E+00 -6.510E-01  0.00 3.89
+ !
+ !finite_fault factor specification:
+DeltaM (0 0 0 0 0 0 0 if a finite-fault factor is not to be used)
+ !
+
+ !    If iflag_f_ff = 1: rps = sqrt(r^2 + f_ff^2))
+ !    If iflag_f_ff = 2: rps =  r + f_ff
+ !   Use rps in the calculations (this variable is called rmod in the code; it should be changed to rps to
+ !   reflect my current preferred terminology.  I do not have time to do this now).
+ !  Specification of the finite-fault factor h:
+ !    If nlines = 1
+ !      log10(f_ff) = c1 + c2*amag
+ !    If nlines = 2
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh
+ !      where Mh is determined by the intersection of the two lines
+ !      (this is computed in the program)
+ !    If nlines = 3
+ !      log10(f_ff) = c1 + c2*amag  for amag<Mh-DeltaM/2
+ !      log10(f_ff) = c3 + c4*amag  for amag>=Mh+DeltaM/2
+ !      log10(f_ff) given by a cubic in amag between the two lines (this
+ !        produces a smooth transition over the magnitude range DeltaM
+ !    If nlines = 999, uses a single equation approximation of the nlines=3 spreading function, as discussed in generalize_boore-thompson_2015_finite-fault_factor.v3.pdf, included in the SMSIM distribution file
+ !    If nlines = 1000, implements Staffords equation, with h_a = c1, h_b = c2, h_g = c3, h_d = c4, and h_e = DeltaM
+           1           3  -1.82760000      0.430000007     -0.512600005      0.234999999       1.06599998    
+     mh_f_ff, m1t_f_ff, m2t_f_ff =   6.74  6.21  7.28
+     c0t_f_ff, c1t_f_ff, c2t_f_ff, c3t_f_ff =   8.430E-01  4.300E-01 -9.146E-02  1.967E-08
+ i_gsprd_option =  4
+  r1_dmb_gsprd, pgsprd_r_le_r1_lf, pgsprd_r_le_r1_hf, pgsprd_r_gt_r1, ft1_dmb_gsprd, ft2_dmb_gsprd = 
+  10.82  0.00  0.00  0.00  0.00  0.00
+ gsprd: r_ref, nsegs, (rlow(i), a_s, b_s, m_s(i))  (Usually set r_ref = 1.0 km)
+    1.00
+    1
+     1.00 -7.844E-01  0.000E+00 6.50
+ q: fr1, Qr1, s1, ft1, ft2, fr2, qr2, s2, c_q
+    1.000  439.00  0.467   2.977   8.221   1.000  618.00  0.134 3.33
+ source duration: weights of 1/fa, 1/fb
+  0.70 0.30
+ path duration: nknots, (rdur(i), dur(i), slope of last segment
+    5
+     0.0   0.00
+    16.0   7.40
+    38.3   5.30
+   237.7  16.00
+   407.6  26.10
+   1.126E-01
+ site amplification: namps, (famp(i), amp(i))
+    9
+    0.001  1.000
+    0.003  1.000
+    0.011  1.000
+    0.038  1.000
+    0.127  1.000
+    0.427  1.000
+    1.433  1.000
+    4.810  1.000
+   16.151  1.000
+ site diminution parameters: fm, akappa, dkappadmag, amagkref
+    0.000  3.212E-02 -6.355E-03 5.70
+ low-cut filter parameters: fcut, nslope
+    0.485  4
+ high-cut filter parameters: 
+   itype_hcfilt
+     0=no high-cut filter (but the other parameters are needed as placeholders)
+     1=raised half cycle of cosine
+     2= quarter cycle of a cosine
+     fhc1, fhc2 (low and high frequency
+     eta_hcfilt (power of cosine)
+           1   21.0900002       39.5099983       1.44900000    
+ window params: indxwind(0=box,1=exp),  taper, eps_w, eta_w, f_tb2te, f_te_xtnd
+  1 0.05  0.14  0.066  2.9  1.2
+ timing stuff: dur_fctr, dt, tshift, seed, nsims, iran_type
+  1.05 0.0200   0.00 ******    4 1
+
+ *********** NEW R AND M ***********
+ r, f_ff, rmod, amag, kappa =   2.800E+00  4.639E+00  5.418E+00  5.800E+00  3.150E-02
+   Time Start: 023914.305
+   Column file with RS: case.fas_td_drvr_rs.col
+   const=   6.028E-24
+   amag, fa, fb, durex=  5.800 2.135E-01 2.676E+00 5.90E+00
+   am0, am0b_m0fa=   5.623E+24  5.717E-02
+   npw2, dt, total duration =   2048 0.02000  41.0
+    pgd(cm)    sem/pgd  pgv(cm/s)    sem/pgv pga(cm/s2)    sem/pga
+   5.87E-01   6.28E-02   6.77E+00   1.93E-02   1.42E+02   4.44E-02
+ Arias intensity(cm/s)  sem/Arias
+              2.67E+01   3.56E-02
+   Fractional oscillator damping =  0.010
+    M      r   f_ff   rmod     per     freq  psv(cm/s)    sem/psv psa(cm/s2)     psa(g)    psd(cm)
+ 5.80   2.80   4.64   5.42   0.0670   14.925  5.170E+00  8.885E-02  4.848E+02  4.942E-01  5.513E-02
+ 5.80   2.80   4.64   5.42   4.7190    0.212  8.777E-01  9.477E-02  1.169E+00  1.191E-03  6.592E-01
+
+
+ Time Stop: 02:39:14.747
+ Elapsed time (sec):   4.420E-01
